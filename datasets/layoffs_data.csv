@@ -1,0 +1,3643 @@
+company,industry,total_laid_off,layoff_date,country
+Oda,Food,150,05-06-2024,Norway
+Pagaya,Finance,100,05-06-2024,Israel
+Aleph Farms,Food,30,05-06-2024,Israel
+MoonPay,Crypto,30,05-06-2024,United States
+Yext,Marketing,132,05-06-2024,United States
+Microsoft,Other,1000,03-06-2024,United States
+OrCam,Healthcare,100,03-06-2024,Israel
+Google,Consumer,100,31-05-2024,United States
+Tropic,Finance,40,31-05-2024,United States
+Gro Intelligence,Food,100,31-05-2024,United States
+Jasper Health,Healthcare,48,31-05-2024,United States
+FlightStats,Travel,73,30-05-2024,United States
+ICANN,Infrastructure,33,30-05-2024,United States
+Walnut,Sales,15,29-05-2024,United States
+Fisker,Transportation,150,29-05-2024,United States
+Funding Circle,Finance,120,29-05-2024,United Kingdom
+Lucid Motors,Transportation,400,24-05-2024,United States
+Foursquare,Marketing,105,23-05-2024,United States
+Guild,Education,300,22-05-2024,United States
+Cue Health,Healthcare,180,22-05-2024,United States
+Silo,Food,,22-05-2024,United States
+Joonko,HR,,19-05-2024,United States
+Toshiba,Manufacturing,4000,16-05-2024,Japan
+Wefox,Finance,60,16-05-2024,Germany
+Replit,Product,30,16-05-2024,United States
+Gopuff,Food,,16-05-2024,United States
+Karhoo,Transportation,,16-05-2024,United Kingdom
+SeekOut,Recruiting,,16-05-2024,United States
+Atmosphere,Other,100,15-05-2024,United States
+Singularity 6,Other,36,15-05-2024,United States
+Mainvest,Finance,,14-05-2024,United States
+Indeed,HR,1000,13-05-2024,United States
+Motional,Transportation,550,10-05-2024,United States
+Rivian,Transportation,120,10-05-2024,United States
+Google,Consumer,57,10-05-2024,United States
+Vacasa,Travel,800,09-05-2024,United States
+Sight Diagnostics,Healthcare,40,09-05-2024,Israel
+PrepLadder,Education,145,08-05-2024,India
+Simpl,Finance,100,08-05-2024,India
+Arkane Studios,Consumer,96,08-05-2024,United States
+Brilliant,Hardware,,08-05-2024,United States
+Kinaxis,Other,,08-05-2024,Canada
+Hopin,Other,,07-05-2024,United Kingdom
+Enovix,Energy,170,06-05-2024,United States
+Cue Health,Healthcare,230,03-05-2024,United States
+Rivian,Transportation,150,03-05-2024,United States
+Luminar,Transportation,140,03-05-2024,United States
+Sprinklr,Support,116,03-05-2024,United States
+Bakkt,Crypto,28,03-05-2024,United States
+Peloton,Fitness,400,02-05-2024,United States
+Cabify,Transportation,29,02-05-2024,Spain
+Google,Consumer,200,01-05-2024,United States
+Assurance,Finance,112,01-05-2024,United States
+Sproutt,Finance,,01-05-2024,United States
+Tesla,Transportation,500,30-04-2024,United States
+RiseUp,Finance,50,30-04-2024,Israel
+Akili Interactive,Healthcare,,30-04-2024,United States
+Google,Consumer,,30-04-2024,United States
+Getir,Food,3300,29-04-2024,United Kingdom
+Ola,Transportation,180,29-04-2024,India
+ComplYant,Finance,,29-04-2024,United States
+Fisker,Transportation,,29-04-2024,United States
+HealthifyMe,Healthcare,150,27-04-2024,India
+True Anomaly,Aerospace,30,25-04-2024,United States
+Grin,Marketing,,25-04-2024,United States
+Expedia,Travel,,24-04-2024,United States
+Freenome,Healthcare,100,23-04-2024,United States
+Heureka Group,Retail,100,23-04-2024,Czech Republic
+98point6,Healthcare,,23-04-2024,United States
+OutSystems,Product,150,19-04-2024,United States
+Homie,Real Estate,,19-04-2024,United States
+The Good Glamm Group,Retail,150,18-04-2024,India
+Showpad,Marketing,50,18-04-2024,Belgium
+Stability AI,AI,20,18-04-2024,United Kingdom
+Pax8,Infrastructure,,18-04-2024,United States
+ConnectWise,Other,,17-04-2024,United States
+Google,Consumer,,17-04-2024,United States
+Rivian,Transportation,,17-04-2024,United States
+Take-Two,Consumer,579,16-04-2024,United States
+Tome,AI,12,16-04-2024,United States
+Tesla,Transportation,14000,15-04-2024,United States
+Criteo,Marketing,140,12-04-2024,France
+Glovo,Food,25,12-04-2024,Spain
+TikTok,Consumer,250,11-04-2024,Ireland
+Fabric,Logistics,30,11-04-2024,United States
+Hinge Health,Healthcare,,11-04-2024,United States
+Zoe,Healthcare,,11-04-2024,United Kingdom
+Cornershop,Food,200,10-04-2024,Chile
+Scaler,Education,150,10-04-2024,India
+Checkr,HR,382,09-04-2024,United States
+Intel,Hardware,62,09-04-2024,United States
+Trendsales,Retail,79,08-04-2024,Denmark
+Singularity 6,Other,49,08-04-2024,United States
+Fission,Other,,07-04-2024,Canada
+Bolt.Earth,Energy,70,06-04-2024,India
+Apple,Hardware,614,04-04-2024,United States
+Agility Robotics,Other,,04-04-2024,United States
+Lightspeed Commerce,Retail,280,03-04-2024,Canada
+Ghost Autonomy,Transportation,100,03-04-2024,United States
+Vivian Health,Healthcare,13,03-04-2024,United States
+Amazon,Retail,,03-04-2024,United States
+CoRover,AI,,03-04-2024,India
+Kaseya,Security,,03-04-2024,United States
+New Relic,Infrastructure,,03-04-2024,United States
+Yummly,Food,,03-04-2024,United States
+Byju's,Education,500,02-04-2024,India
+Lentra,Finance,,02-04-2024,India
+Thepeer,Finance,,02-04-2024,Nigeria
+Osso VR,Healthcare,67,01-04-2024,United States
+Identiq,Security,20,01-04-2024,Israel
+Ranger Insurance,Finance,,01-04-2024,United States
+Rezi,Real Estate,,01-04-2024,United States
+ChowNow,Food,60,28-03-2024,United States
+Synctera,Finance,17,26-03-2024,United States
+GoPro,Consumer,,26-03-2024,United States
+Dell,Hardware,6000,25-03-2024,United States
+Verily,Healthcare,,22-03-2024,United States
+Cybereason,Security,,20-03-2024,United States
+ShopBack,Retail,195,19-03-2024,Singapore
+Orbotech,Manufacturing,100,19-03-2024,Israel
+Airmeet,Marketing,,19-03-2024,India
+Singular Genomics,Healthcare,,19-03-2024,United States
+Longi,Energy,,18-03-2024,China
+Flock Freight,Logistics,54,16-03-2024,United States
+Chipper Cash,Finance,20,15-03-2024,United States
+Blueboard,HR,,15-03-2024,United States
+Ancestry,Consumer,81,14-03-2024,United States
+Textio,Recruiting,14,14-03-2024,United States
+Stash,Finance,80,13-03-2024,United States
+Phantom Auto,Transportation,100,12-03-2024,United States
+IBM,Hardware,,12-03-2024,United States
+Deadspin,Media,11,11-03-2024,United States
+Niche,Education,24,08-03-2024,United States
+Inscribe,Finance,,08-03-2024,United States
+Turnitin,Education,15,07-03-2024,United States
+Totango,Support,,07-03-2024,United States
+Sorare,Crypto,22,06-03-2024,United States
+Meta,Consumer,,06-03-2024,United States
+PlanetScale,Data,,06-03-2024,United States
+MessageBird,Other,90,05-03-2024,Netherlands
+Form Energy,Energy,,05-03-2024,United States
+Verbit,Data,,05-03-2024,United States
+Edgio,Infrastructure,80,04-03-2024,United States
+Melio,Finance,40,04-03-2024,United States
+Our Next Energy,Transportation,40,04-03-2024,United States
+Project Ronin,Healthcare,150,01-03-2024,United States
+Pristyn Care,Healthcare,120,01-03-2024,India
+Gro Intelligence,Food,90,01-03-2024,United States
+Tonik,Finance,,01-03-2024,Singapore
+Fisker,Transportation,,29-02-2024,United States
+Kevin,Finance,,29-02-2024,Lithuania
+Electronic Arts,Consumer,670,28-02-2024,United States
+Vacasa,Travel,320,28-02-2024,United States
+OrCam,Healthcare,50,28-02-2024,Israel
+Treasury Prime,Finance,40,28-02-2024,United States
+Motional,Transportation,,28-02-2024,United States
+Sony Interactive,Consumer,900,27-02-2024,United States
+Bumble,Consumer,350,27-02-2024,United States
+PropertyGuru,Real Estate,79,27-02-2024,Singapore
+Apple,Transportation,,27-02-2024,United States
+Expedia,Travel,1500,26-02-2024,United States
+WayCool,Food,70,26-02-2024,India
+Daraz,Retail,,26-02-2024,Singapore
+Redesign Health,Healthcare,77,23-02-2024,United States
+Carbon Health,Healthcare,56,23-02-2024,United States
+Vice Media,Media,,22-02-2024,United States
+Affirm,Finance,60,21-02-2024,United States
+Finder,Retail,60,21-02-2024,Australia
+BuzzFeed,Media,,21-02-2024,United States
+Rivian,Transportation,,21-02-2024,United States
+Aptiv,Transportation,250,20-02-2024,Poland
+Tails.com,Retail,55,20-02-2024,United Kingdom
+Auctane,Retail,,20-02-2024,United States
+KnownOrigin,Crypto,,20-02-2024,United Kingdom
+Meati,Food,,20-02-2024,United States
+Farfetch,Retail,2000,16-02-2024,United Kingdom
+Voi,Transportation,120,16-02-2024,United States
+Toast,Food,550,15-02-2024,United States
+Sonder,Travel,106,15-02-2024,United States
+Storytel,Consumer,80,15-02-2024,Sweden
+Gro Intelligence,Food,20,15-02-2024,United States
+CodeSee,Data,,15-02-2024,United States
+May Mobility,Transportation,,15-02-2024,United States
+Cisco,Infrastructure,4250,14-02-2024,United States
+Wint Wealth,Finance,19,14-02-2024,India
+Away,Retail,,14-02-2024,United States
+Instacart,Food,250,13-02-2024,United States
+Redesign Health,Healthcare,77,13-02-2024,United States
+Mozilla,Consumer,60,13-02-2024,United States
+Impinj,Other,50,13-02-2024,United States
+Riskified,Retail,40,13-02-2024,United States
+Everybuddy,Consumer,,13-02-2024,Israel
+Popcore,Consumer,,13-02-2024,Germany
+Wisense,Transportation,,13-02-2024,Israel
+SiriusXM,Media,160,12-02-2024,United States
+Licious,Food,80,09-02-2024,India
+BlissClub,Retail,21,09-02-2024,India
+Kandji,Other,,09-02-2024,United States
+Pure Storage,Data,275,08-02-2024,United States
+Otovo,Energy,65,08-02-2024,Norway
+Getaround,Transportation,,08-02-2024,United States
+Journera,Travel,,08-02-2024,United States
+Grammarly,Consumer,230,07-02-2024,United States
+Fireblocks,Crypto,20,07-02-2024,United States
+Tenable,Security,,07-02-2024,United States
+Workfellow,HR,,07-02-2024,Finland
+DocuSign,Sales,440,06-02-2024,United States
+Amazon,Retail,400,06-02-2024,United States
+Glowforge,Manufacturing,,06-02-2024,United States
+Snap,Consumer,500,05-02-2024,United States
+Drizly,Retail,168,05-02-2024,United States
+BillGO,Finance,80,05-02-2024,United States
+Impact.com,Sales,40,05-02-2024,United States
+Astrate Medical,Healthcare,,05-02-2024,United States
+Meetup,Consumer,,05-02-2024,United States
+Muvin,Finance,,05-02-2024,India
+Nomad Health,Healthcare,,05-02-2024,United States
+Zwift,Fitness,,05-02-2024,United States
+Cue Health,Healthcare,245,02-02-2024,United States
+Top Hat,Education,35,02-02-2024,Canada
+Cake Bikes,Transportation,,02-02-2024,Sweden
+Small Robot Company,Food,,02-02-2024,United Kingdom
+Twig,Finance,,02-02-2024,United Kingdom
+Okta,Security,400,01-02-2024,United States
+Zoom,Other,150,01-02-2024,United States
+Illumina,Healthcare,111,01-02-2024,United States
+Polygon,Crypto,60,01-02-2024,Cayman Islands
+Indigo,Other,,01-02-2024,United States
+Proofpoint,Security,280,31-01-2024,United States
+Trove Recommerce,Retail,130,31-01-2024,United States
+CircleCI,Product,100,31-01-2024,United States
+Thinx,Retail,95,31-01-2024,United States
+Innoviz,Transportation,60,31-01-2024,Israel
+The Messenger,Media,,31-01-2024,United States
+Zuora,Finance,,31-01-2024,United States
+PayPal,Finance,2500,30-01-2024,United States
+Block,Finance,1000,30-01-2024,United States
+Kiwi.com,Travel,216,30-01-2024,Czech Republic
+Aurora Solar,Energy,111,30-01-2024,United States
+Wattpad,Media,20,30-01-2024,Canada
+TechCrunch,Media,7,30-01-2024,United States
+Noom,Fitness,,30-01-2024,United States
+Procore,Construction,,30-01-2024,United States
+Vipps,Finance,,30-01-2024,Lithuania
+iRobot,Consumer,350,29-01-2024,United States
+DispatchHealth,Healthcare,88,29-01-2024,United States
+Loopio,Sales,,29-01-2024,Canada
+Salesforce,Sales,700,26-01-2024,United States
+Flexport,Logistics,,26-01-2024,United States
+Productboard,Product,,26-01-2024,United States
+Microsoft,Other,1900,25-01-2024,United States
+Swiggy,Food,400,25-01-2024,India
+Veho,Logistics,65,25-01-2024,United States
+Amperity,Marketing,20,25-01-2024,United States
+MVPindex,Marketing,12,25-01-2024,United States
+Business Insider,Media,,25-01-2024,United States
+Cova,Finance,,25-01-2024,Nigeria
+Jamf,Other,,25-01-2024,United States
+Cult.fit,Fitness,100,24-01-2024,India
+Personio,HR,100,24-01-2024,Germany
+Storytel,Media,80,24-01-2024,Sweden
+Aurora,Transportation,,24-01-2024,United States
+Desktop Metal,Other,,24-01-2024,United States
+HubSpot,Marketing,,24-01-2024,United States
+SAP,Other,8000,23-01-2024,Germany
+eBay,Retail,1000,23-01-2024,United States
+Vroom,Transportation,800,23-01-2024,United States
+Brex,Finance,282,23-01-2024,United States
+Cure.fit,Fitness,120,23-01-2024,India
+GoStudent,Education,100,23-01-2024,Austria
+GoTo,Other,29,23-01-2024,United States
+Seedr,Finance,15,23-01-2024,United Kingdom
+Riot Games,Consumer,530,22-01-2024,United States
+Xendit,Finance,200,22-01-2024,Indonesia
+TikTok,Consumer,60,22-01-2024,United States
+2U,Education,,22-01-2024,United States
+Google,Consumer,,22-01-2024,United States
+Xendit,Finance,,22-01-2024,Indonesia
+SolarEdge,Energy,900,21-01-2024,Israel
+Wayfair,Retail,1650,19-01-2024,United States
+Amazon,Retail,30,18-01-2024,United States
+Fashinza,Retail,,18-01-2024,United States
+Stitch Fix,Retail,,18-01-2024,United States
+YouTube,Media,100,17-01-2024,United States
+Sirplus,Food,60,17-01-2024,Germany
+SonderMind,Healthcare,49,16-01-2024,United States
+First Mode,Transportation,48,16-01-2024,United States
+ALI Technologies,Transportation,,16-01-2024,Japan
+Google,Consumer,,16-01-2024,United States
+Thursday,Consumer,,16-01-2024,United Kingdom
+Veeam,Data,300,12-01-2024,United States
+GrabCAD,Other,13,12-01-2024,Estonia
+Artifact,Media,,12-01-2024,United States
+Dastgyr,Retail,,12-01-2024,Pakistan
+Hologram,Infrastructure,,12-01-2024,United States
+Vendr,Other,,12-01-2024,United States
+New Work SE,Consumer,400,11-01-2024,Germany
+Playtika,Consumer,300,11-01-2024,Israel
+Discord,Consumer,170,11-01-2024,United States
+Inmobi,Marketing,125,11-01-2024,India
+Audible,Media,100,11-01-2024,United States
+7Shifts,Food,68,11-01-2024,Canada
+Sisense,Data,60,11-01-2024,United States
+Cloudflare,Security,40,11-01-2024,United States
+888,Consumer,,11-01-2024,Israel
+Certinia,Other,,11-01-2024,United States
+Chief,HR,,11-01-2024,United States
+Dextrous Robotics,Logistics,,11-01-2024,United States
+Citrix,Infrastructure,1000,10-01-2024,United States
+Google,Consumer,1000,10-01-2024,United States
+IAC,Consumer,330,10-01-2024,United States
+FreshDirect,Food,100,10-01-2024,United States
+Beam Benefits,Healthcare,74,10-01-2024,United States
+Instagram,Consumer,60,10-01-2024,United States
+Amazon,Retail,,10-01-2024,United States
+ChargePoint,Manufacturing,,10-01-2024,United States
+SoFi,Finance,,10-01-2024,United States
+Twitch,Consumer,500,09-01-2024,United States
+Branch,Finance,85,09-01-2024,United States
+Nevro,Healthcare,63,09-01-2024,United States
+FullStory,Marketing,50,09-01-2024,United States
+Uber Freight,Logistics,40,09-01-2024,United States
+Rent the Runway,Retail,37,09-01-2024,United States
+Treasure Financial,Finance,14,09-01-2024,United States
+Humane,Hardware,10,09-01-2024,United States
+EVBox,Energy,,09-01-2024,Netherlands
+Morning Consult,Data,,09-01-2024,United States
+Trend Micro,Security,,09-01-2024,Japan
+Unity,Other,1800,08-01-2024,United States
+Flipkart,Retail,1100,08-01-2024,India
+NuScale Power,Energy,154,08-01-2024,United States
+Flexe,Logistics,99,08-01-2024,United States
+Pitch,Other,80,08-01-2024,Germany
+BenchSci,Healthcare,70,08-01-2024,Canada
+Here,Real Estate,,08-01-2024,United States
+Ledger Investing,Finance,,08-01-2024,United States
+Lendio,Finance,,08-01-2024,United States
+MeridianLink,Finance,,08-01-2024,United States
+LiveVox,Support,,07-01-2024,United States
+NanoString Technologies,Healthcare,50,06-01-2024,United States
+Cue Health,Healthcare,94,05-01-2024,United States
+Lever,Recruiting,,05-01-2024,United States
+Trigo,Retail,30,04-01-2024,Israel
+InVision,Product,,04-01-2024,United States
+VideoAmp,Marketing,,04-01-2024,United States
+Xerox,Hardware,3000,03-01-2024,United States
+Lazada Group ,Retail,100,03-01-2024,Singapore
+Orca Security,Security,60,03-01-2024,Israel
+Frontdesk,Travel,200,02-01-2024,United States
+The Messenger,Media,24,02-01-2024,United States
+Bolt.Earth,Energy,,29-12-2023,India
+Strake,Infrastructure,,28-12-2023,United States
+Paytm,Finance,1000,25-12-2023,India
+Intel,Hardware,311,21-12-2023,United States
+Hyperloop One,Transportation,,21-12-2023,United States
+Palmetto Clean Technology,Energy,,21-12-2023,United States
+ShareChat,Consumer,200,20-12-2023,India
+InSightec,Healthcare,100,19-12-2023,United States
+Kaspien,Retail,,19-12-2023,United States
+Enphase Energy,Energy,350,18-12-2023,United States
+Udaan,Retail,100,18-12-2023,India
+Checkout.com,Finance,80,18-12-2023,United Kingdom
+Arm Holdings,Hardware,70,18-12-2023,China
+Delivery Hero,Food,,18-12-2023,Germany
+eBay,Retail,20,17-12-2023,United States
+Glowforge,Manufacturing,30,15-12-2023,United States
+Jellysmack,Media,,15-12-2023,France
+Superpedestrian,Transportation,,15-12-2023,United States
+Cruise,Transportation,900,14-12-2023,United States
+Solarisbank,Finance,20,14-12-2023,Germany
+Bolt,Finance,,14-12-2023,United States
+Curalie,Healthcare,,14-12-2023,Germany
+Curbio,Real Estate,,14-12-2023,United States
+Flyhomes,Real Estate,,14-12-2023,United States
+Stellar Pizza,Food,,14-12-2023,United States
+Invitae,Healthcare,235,13-12-2023,United States
+Etsy,Retail,225,13-12-2023,United States
+Analog Devices,Manufacturing,111,13-12-2023,United States
+ForgeRock,Other,109,13-12-2023,United States
+Flex,Manufacturing,31,13-12-2023,United States
+FourKites,Logistics,,13-12-2023,United States
+Sojern,Marketing,,13-12-2023,United States
+TomTom,Transportation,45,12-12-2023,Poland
+Chipper Cash,Finance,15,11-12-2023,United States
+Jungle Scout,Retail,,09-12-2023,United States
+SmileDirectClub,Healthcare,,09-12-2023,United States
+Sunfolding,Energy,,09-12-2023,United States
+Zulily,Retail,839,08-12-2023,United States
+D2iQ,Infrastructure,,08-12-2023,United States
+Simplilearn,Education,200,07-12-2023,India
+Rivian,Transportation,20,07-12-2023,United States
+Atmosphere,Other,,07-12-2023,United States
+Navan,Travel,145,06-12-2023,United States
+Tidal,Consumer,40,06-12-2023,United States
+ZestMoney,Finance,150,05-12-2023,India
+Navan,Finance,145,05-12-2023,United States
+Incredibuild,Product,40,05-12-2023,Israel
+Bill.com,Finance,,05-12-2023,United States
+Contentful,Marketing,,05-12-2023,Germany
+Course Hero,Education,,05-12-2023,United States
+Pivo,Finance,,05-12-2023,Nigeria
+Yahoo,Consumer,,05-12-2023,United States
+Spotify,Media,1500,04-12-2023,Sweden
+TuSimple,Transportation,150,04-12-2023,United States
+Meow Wolf,Media,8,04-12-2023,United States
+DwellWell,Real Estate,,04-12-2023,United States
+Twilio,Other,,04-12-2023,United States
+Filmic,Other,,01-12-2023,United States
+Loco,Consumer,40,30-11-2023,India
+Zepz,Finance,30,30-11-2023,United Kingdom
+Domo,Data,,30-11-2023,United States
+Mojo,Consumer,,30-11-2023,United States
+Pipedrive,Sales,,30-11-2023,Estonia
+Vox Media,Media,,30-11-2023,United States
+Unity,Other,265,28-11-2023,United States
+Dataminr,AI,150,28-11-2023,United States
+Multiverse,Education,,28-11-2023,United Kingdom
+Tier Mobility,Transportation,,28-11-2023,Germany
+VMware,Infrastructure,2837,27-11-2023,United States
+Bytedance,Consumer,1000,27-11-2023,China
+Our Next Energy,Transportation,128,27-11-2023,United States
+Veev,Construction,,26-11-2023,United States
+Anar,Marketing,,25-11-2023,India
+Alerzo,Retail,100,21-11-2023,Nigeria
+McMakler,Real Estate,60,21-11-2023,Germany
+Tulip Retail,Retail,25,21-11-2023,Canada
+Jodo,Finance,100,20-11-2023,India
+C3.ai,AI,,20-11-2023,United States
+Presto,Food,,20-11-2023,United States
+Physics Wallah,Education,120,19-11-2023,India
+NextGen Healthcare,Healthcare,84,17-11-2023,United States
+Amazon,Retail,,17-11-2023,United States
+Buildertrend,Construction,,17-11-2023,United States
+Jane,Retail,,17-11-2023,United States
+Zazuu,Finance,,17-11-2023,United Kingdom
+Sierra Space,Aerospace,115,16-11-2023,United States
+Paystack,Finance,33,16-11-2023,Nigeria
+Beamery,HR,,16-11-2023,United Kingdom
+Sonos,Consumer,,16-11-2023,United States
+FintechOS,Finance,,15-11-2023,Romania
+FreshBooks,Finance,,15-11-2023,Canada
+Landing,Real Estate,,15-11-2023,United States
+Singular Genomics,Healthcare,,15-11-2023,United States
+Uleet,Healthcare,,15-11-2023,United States
+Chewy,Retail,200,14-11-2023,United States
+Sarcos,Aerospace,150,14-11-2023,United States
+Cake Group,Crypto,50,14-11-2023,Singapore
+Halodoc,Healthcare,,14-11-2023,India
+Markforged,Manufacturing,,14-11-2023,United States
+Ping Identity,Security,,14-11-2023,United States
+Amazon,Retail,180,13-11-2023,United States
+TripAdvisor,Travel,125,12-11-2023,United States
+Bowery Farming,Food,,10-11-2023,United States
+Carta,HR,,09-11-2023,United States
+Commure,Healthcare,,09-11-2023,United States
+OSlash,Other,,09-11-2023,India
+Snap,Consumer,20,08-11-2023,United States
+Amazon,Retail,,08-11-2023,United States
+BigCommerce,Retail,,08-11-2023,United States
+CloudKitchens,Real Estate,,08-11-2023,United States
+Google,Consumer,,08-11-2023,United States
+Oportun,Finance,185,07-11-2023,United States
+Zillow,Real Estate,23,07-11-2023,United States
+Nextdoor,Consumer,,07-11-2023,United States
+Zeus Living,Real Estate,,07-11-2023,United States
+Ava Labs,Crypto,,06-11-2023,United States
+Homie,Real Estate,,06-11-2023,United States
+Moore Threads,Hardware,,06-11-2023,China
+Pico Interactive,Other,,06-11-2023,United States
+F5,Security,120,03-11-2023,United States
+NIO,Transportation,,03-11-2023,China
+OpenSea,Crypto,,03-11-2023,United States
+Viasat,Other,800,02-11-2023,United States
+Beyond Meat,Food,65,02-11-2023,United States
+OpenSpace,Construction,,02-11-2023,United States
+Orchard,Real Estate,,02-11-2023,United States
+Sportradar,Data,,02-11-2023,Switzerland
+Informatica,Data,545,01-11-2023,United States
+Splunk,Data,500,01-11-2023,United States
+Faire,Retail,250,01-11-2023,United States
+Sana Benefits,HR,73,01-11-2023,United States
+Olive,Healthcare,,31-10-2023,United States
+StepStone,Recruiting,215,30-10-2023,Germany
+Hubilo,Other,50,30-10-2023,United States
+Karat Financial,Finance,,27-10-2023,United States
+Hippo Insurance,Finance,120,26-10-2023,United States
+Graphy,Education,50,26-10-2023,India
+Salsify,Retail,110,25-10-2023,United States
+ F-Secure ,Security,70,25-10-2023,Finland
+Virgio,Retail,20,25-10-2023,India
+Exabeam,Security,,25-10-2023,United States
+Multiverse,Education,,25-10-2023,United Kingdom
+Slync,Logistics,,25-10-2023,United States
+SiFive,Hardware,130,24-10-2023,United States
+Pebble,Consumer,,24-10-2023,United States
+Shipt,Retail,,24-10-2023,United States
+Parity Technologies,Crypto,100,23-10-2023,United Kingdom
+Roblox China,Consumer,15,23-10-2023,China
+Nomad Health,Healthcare,119,20-10-2023,United States
+Tropic,Finance,26,20-10-2023,United States
+Nomad Health,Healthcare,,20-10-2023,United States
+Convoy,Logistics,500,19-10-2023,United States
+Bullhorn,Sales,140,19-10-2023,United States
+LegalZoom,Legal,100,19-10-2023,United States
+StellarAlgo,Data,21,19-10-2023,Canada
+ManoMano,Retail,230,18-10-2023,France
+Google,Consumer,40,18-10-2023,United States
+WeTransfer,Other,35,18-10-2023,Netherlands
+Plume,Healthcare,24,18-10-2023,United States
+Belora Paris,Retail,,18-10-2023,India
+Made Renovation,Construction,,18-10-2023,United States
+Volta Trucks,Transportation,,18-10-2023,Sweden
+Expedia,Travel,100,17-10-2023,United States
+Waymo,Transportation,,17-10-2023,United States
+LinkedIn,Recruiting,660,16-10-2023,United States
+CityMall,Retail,90,16-10-2023,India
+C2FO,Finance,80,16-10-2023,United States
+Kayak / OpenTable,Travel,80,16-10-2023,United States
+Bandcamp,Other,58,16-10-2023,United States
+Stack Overflow,Recruiting,,16-10-2023,United States
+PokerStars,Consumer,,15-10-2023,United Kingdom
+Adda247,Education,300,14-10-2023,India
+Flexport,Logistics,,13-10-2023,United States
+Uno Health,Healthcare,,13-10-2023,United States
+Qualcomm,Hardware,1258,12-10-2023,United States
+Lending Club,Finance,172,12-10-2023,United States
+MariaDB,Data,84,12-10-2023,United States
+Deepgram,AI,20,11-10-2023,United States
+Acronis,Security,,11-10-2023,Switzerland
+Neon,Finance,180,10-10-2023,Brazil
+Stitch Fix,Retail,558,09-10-2023,United States
+Carbon Health,Healthcare,114,09-10-2023,United States
+Blue Origin,Aerospace,40,09-10-2023,United States
+Braid,Finance,,09-10-2023,United States
+Product Hunt,Consumer,,09-10-2023,United States
+VTrips,Travel,75,07-10-2023,United States
+Juniper Networks,Hardware,440,06-10-2023,United States
+InvestCloud,Finance,80,06-10-2023,United States
+Brave,Consumer,,06-10-2023,United States
+Dash,Finance,,06-10-2023,United States
+Shift,Transportation,,06-10-2023,United States
+Yuga Labs,Crypto,,06-10-2023,United States
+Enovix,Energy,185,05-10-2023,United States
+Bizongo,Retail,50,05-10-2023,India
+SchoolMint,Education,29,05-10-2023,United States
+SeekOut,Recruiting,16,05-10-2023,United States
+Arrival,Transportation,,05-10-2023,United Kingdom
+Ledger,Crypto,,05-10-2023,France
+Qualtrics,Other,780,04-10-2023,United States
+Hopper,Travel,250,04-10-2023,Canada
+Bird,Transportation,,04-10-2023,United States
+Block,Finance,,04-10-2023,United States
+Meta,Consumer,,04-10-2023,United States
+Dare,Energy,,03-10-2023,United Kingdom
+Sendoso,Marketing,,03-10-2023,United States
+Twitch,Consumer,,03-10-2023,United States
+Chainalysis,Crypto,150,02-10-2023,United States
+Synapse,Finance,86,02-10-2023,United States
+Chia Network,Crypto,26,02-10-2023,United States
+IronNet,Security,,02-10-2023,United States
+Sono Motors,Transportation,,02-10-2023,Germany
+Cowbell,Finance,28,29-09-2023,United States
+N26,Finance,14,29-09-2023,Germany
+Andgo,HR,9,29-09-2023,Canada
+Vendasta,Marketing,,29-09-2023,Canada
+Epic Games,Consumer,870,28-09-2023,United States
+Lululemon Studio,Fitness,120,28-09-2023,United States
+2U,Education,,28-09-2023,United States
+Fit Analytics,Retail,,28-09-2023,United States
+Snap,Consumer,170,27-09-2023,United States
+Fi.Money,Finance,30,27-09-2023,India
+Dunzo,Food,150,26-09-2023,India
+Flexe,Logistics,131,26-09-2023,United States
+Talkdesk,Support,,26-09-2023,United States
+Lucid Software,Other,75,25-09-2023,United States
+Eat Just,Food,40,22-09-2023,United States
+Appsmith,Unknown,35,22-09-2023,United States
+Roblox,Consumer,30,22-09-2023,United States
+Foodpanda,Food,,22-09-2023,Singapore
+Recast,Media,,22-09-2023,United Kingdom
+DealShare,Retail,130,21-09-2023,India
+Merative,Healthcare,100,21-09-2023,United States
+Robinhood,Finance,,21-09-2023,United States
+Akudo,Finance,,20-09-2023,India
+Outreach,Sales,,20-09-2023,United States
+Truss Works,Real Estate,,20-09-2023,United States
+Nowadays,Food,,18-09-2023,United States
+Cisco,Infrastructure,350,17-09-2023,United States
+Hooray Foods,Food,,17-09-2023,United States
+Sage Therapeutics copy,Healthcare,290,15-09-2023,United States
+7shifts,Food,30,15-09-2023,Canada
+Velocity,Finance,,15-09-2023,India
+Airtable,Product,237,14-09-2023,United States
+Project44,Logistics,116,14-09-2023,United States
+VideoAmp,Marketing,40,14-09-2023,United States
+R3,Crypto,,14-09-2023,United States
+Google,Consumer,75,13-09-2023,United States
+Akili Labs,Healthcare,,13-09-2023,United States
+Evolve,Travel,175,12-09-2023,United States
+Binance.US,Crypto,100,12-09-2023,United States
+Paper,Education,87,12-09-2023,Canada
+Homeday,Real Estate,40,12-09-2023,Germany
+At-Bay,Security,27,12-09-2023,United States
+Eurora,Other,111,11-09-2023,Estonia
+Chargebee,Finance,100,11-09-2023,United States
+Divvy Homes,Real Estate,94,11-09-2023,United States
+Grabango,Food,34,11-09-2023,United States
+Bonterra ,Other,,11-09-2023,United States
+Mollie,Finance,,11-09-2023,Netherlands
+Oyster,HR,,11-09-2023,United States
+ChargePoint,Manufacturing,,08-09-2023,United States
+Sensor Tower,Marketing,,08-09-2023,United States
+Drift,Marketing,100,07-09-2023,United States
+Hijra,Finance,,07-09-2023,Indonesia
+Roku,Media,360,06-09-2023,United States
+ForeScout,Security,40,06-09-2023,United States
+Better.com,Real Estate,,06-09-2023,United States
+Blue Origin,Aerospace,,06-09-2023,United States
+iSpecimen,Healthcare,,06-09-2023,United States
+MaxMilhas,Travel,82,05-09-2023,Brazil
+Absci,Healthcare,30,05-09-2023,United States
+Hodinkee,Retail,24,05-09-2023,United States
+Talent.com,Recruiting,,05-09-2023,Canada
+mPharma,Healthcare,150,04-09-2023,Ghana
+Xolo,Finance,24,04-09-2023,Estonia
+Nexar,Transportation,17,04-09-2023,United States
+Khatabook,Finance,42,01-09-2023,India
+Clearcover,Finance,,01-09-2023,United States
+Gated,Other,,01-09-2023,United States
+Lunchtime,Food,,01-09-2023,Czech Republic
+Pegasystems,HR,240,31-08-2023,United States
+Biofourmis,Healthcare,120,31-08-2023,United States
+Malwarebytes,Security,100,31-08-2023,United States
+Expedia,Travel,,31-08-2023,United States
+Productboard,Product,,31-08-2023,United States
+SkyKick,Other,140,30-08-2023,United States
+Omuni,Retail,60,30-08-2023,India
+Kenko Health,Healthcare,50,30-08-2023,India
+Huma,Healthcare,45,30-08-2023,United Kingdom
+Zeplin,Product,37,30-08-2023,United States
+Kenko Health,Healthcare,50,29-08-2023,India
+123Milhas,Travel,,29-08-2023,Brazil
+Zebra Technologies,Manufacturing,700,28-08-2023,United States
+CoinSwitch,Crypto,44,28-08-2023,India
+Clockwork,Crypto,,28-08-2023,United States
+SenseTime,AI,,28-08-2023,Hong Kong
+HackerRank,Recruiting,53,27-08-2023,United States
+Cuemath,Education,100,26-08-2023,India
+Fortinet,Security,,25-08-2023,United States
+Captiv8,Marketing,8,24-08-2023,United States
+Chingari,Media,,24-08-2023,India
+Atlas,HR,150,23-08-2023,United States
+Veriff,Security,101,23-08-2023,Estonia
+BlackLine,Finance,95,23-08-2023,United States
+Rivos,Hardware,24,23-08-2023,United States
+Cellulant,Finance,,23-08-2023,Kenya
+JOIN,Recruiting,,23-08-2023,Germany
+Getir,Food,2500,22-08-2023,United Kingdom
+CoinDCX,Crypto,,22-08-2023,India
+Datagen,AI,,22-08-2023,Israel
+Hypefast,Retail,,22-08-2023,Indonesia
+Tempo Automation,Other,,22-08-2023,United States
+Recur,Crypto,,21-08-2023,United States
+Unite Us,Healthcare,,21-08-2023,United States
+Twiga,Food,283,20-08-2023,Kenya
+Spartan Poker,Consumer,125,19-08-2023,India
+Times Internet ,Media,100,18-08-2023,India
+Detectify,Security,30,18-08-2023,Sweden
+Embrace,Product,,18-08-2023,United States
+Zylo,Other,,18-08-2023,United States
+Illumina,Healthcare,151,17-08-2023,United States
+AppFolio,Real Estate,149,17-08-2023,United States
+Intel,Hardware,140,17-08-2023,United States
+StreamElements,Media,60,17-08-2023,Israel
+CircleCI,Product,,17-08-2023,United States
+FlexCar,Transportation,20,16-08-2023,United States
+Xendit,Finance,,16-08-2023,Indonesia
+Noice,Consumer,,15-08-2023,Finland
+SecureWorks,Security,300,14-08-2023,United States
+Easee,Energy,200,14-08-2023,Norway
+CoinDesk,Crypto,,14-08-2023,United States
+iQiyi Smart,Other,,14-08-2023,China
+LingoAce,Education,,11-08-2023,Singapore
+Shutterfly,Manufacturing,246,10-08-2023,United States
+SHINE Technologies,Other,59,10-08-2023,United States
+Hike,Consumer,55,10-08-2023,India
+NCC Group,Security,,10-08-2023,United Kingdom
+Blend,Finance,150,09-08-2023,United States
+Niantic,Other,100,09-08-2023,United States
+Babylon Health,Healthcare,94,09-08-2023,United Kingdom
+Dealtale,Sales,70,09-08-2023,United States
+Bukalapak,Retail,,09-08-2023,Indonesia
+Podium,Support,,09-08-2023,United States
+Quizy,Consumer,,09-08-2023,India
+StyleSeat,Consumer,,09-08-2023,United States
+Thoughtworks,Other,579,08-08-2023,United States
+Rapid7,Security,470,08-08-2023,United States
+MPL,Consumer,350,08-08-2023,India
+Doximity,Healthcare,100,08-08-2023,United States
+23andMe,Healthcare,71,08-08-2023,United States
+Caliva,Retail,54,08-08-2023,United States
+Sendy,Logistics,,08-08-2023,Kenya
+Dell,Hardware,,07-08-2023,United States
+Verse,Finance,,07-08-2023,Spain
+Qomplx,AI,60,04-08-2023,United States
+CodeClan,Education,57,04-08-2023,United Kingdom
+Top Hat,Education,42,04-08-2023,Canada
+Astra,Aerospace,,04-08-2023,United States
+Big Cabal Media,Media,,04-08-2023,Nigeria
+Discord,Consumer,37,03-08-2023,United States
+Bardee,Food,30,03-08-2023,Australia
+Aware,Security,,03-08-2023,United States
+Ayoconnect,Finance,,03-08-2023,Indonesia
+Finastra,Finance,,03-08-2023,Israel
+Spinny,Transportation,300,02-08-2023,India
+Tekion,Other,300,02-08-2023,India
+BetterUp,HR,100,02-08-2023,United States
+Augury,Manufacturing,70,02-08-2023,United States
+Gem,Recruiting,70,02-08-2023,United States
+Gupy,HR,58,02-08-2023,Brazil
+Salesforce,Sales,50,02-08-2023,Ireland
+FamPay,Finance,18,02-08-2023,India
+Actyv.ai,Finance,,02-08-2023,India
+ConnectedH,Healthcare,,02-08-2023,India
+DICE,Consumer,,02-08-2023,United Kingdom
+HackerOne,Security,,02-08-2023,United States
+Silofit,Fitness,,02-08-2023,Canada
+TripAdvisor,Travel,,02-08-2023,United States
+Vesttoo,Finance,150,01-08-2023,Israel
+Planet,Aerospace,117,01-08-2023,United States
+Paper,Education,106,01-08-2023,Canada
+Archipelago,Real Estate,40,01-08-2023,United States
+Increff,Retail,,01-08-2023,India
+Indigo,Other,,01-08-2023,United States
+inDrive,Transportation,,01-08-2023,United States
+Outreach ,Sales,,01-08-2023,United States
+Qoala,Finance,80,31-07-2023,Indonesia
+Fable,Other,13,31-07-2023,Canada
+Nexar,Transportation,12,31-07-2023,United States
+Cambricon,Hardware,,31-07-2023,China
+Kape Technologies,Security,200,30-07-2023,United Kingdom
+Eroad,Transportation,200,28-07-2023,New Zealand
+Kape,Security,180,28-07-2023,United Kingdom
+Homology,Healthcare,,28-07-2023,United States
+Milkbasket,Food,400,27-07-2023,India
+Wish,Retail,255,27-07-2023,United States
+Point,Real Estate,61,27-07-2023,United States
+Akseleran,Finance,60,27-07-2023,Indonesia
+Verbit,Data,60,27-07-2023,United States
+Datree,Other,,27-07-2023,United States
+Degreed,Education,,27-07-2023,United States
+Copia,Retail,350,26-07-2023,Kenya
+Figure,Crypto,90,26-07-2023,United States
+Calendly,Other,60,26-07-2023,United States
+Myntra,Retail,50,26-07-2023,India
+Kleos Space,Aerospace,,26-07-2023,Luxembourg
+Ripl,Marketing,,26-07-2023,United States
+Deep Instict,Security,46,25-07-2023,United States
+Pluralsight,Education,,25-07-2023,United States
+AppHarvest,Food,,24-07-2023,United States
+Arive,Retail,,24-07-2023,Germany
+Onfido,Finance,,24-07-2023,United Kingdom
+PathAI,Healthcare,87,21-07-2023,United States
+Bundle Africa,Crypto,,21-07-2023,Nigeria
+Viaplay,Media,450,20-07-2023,Sweden
+Stoa,Real Estate,80,20-07-2023,United States
+Dunzo,Food,,20-07-2023,India
+MiQ,Marketing,,20-07-2023,United Kingdom
+Phunware,Other,,20-07-2023,United States
+Saarthi.ai,Support,,20-07-2023,India
+AgentSync,Finance,67,19-07-2023,United States
+Inspirato,Travel,50,19-07-2023,United States
+Tilia,Finance,28,19-07-2023,United States
+Blue Apron,Food,,19-07-2023,United States
+Microsoft,Other,1000,18-07-2023,United States
+Cameo,Consumer,80,18-07-2023,United States
+Square Roots,Food,,18-07-2023,United States
+Sarcos,Aerospace,75,17-07-2023,United States
+Code42,Security,,17-07-2023,United States
+Ezoic,Infrastructure,,17-07-2023,United States
+IBM,Hardware,,17-07-2023,United States
+Lamudi Indonesia,Real Estate,,17-07-2023,Indonesia
+Binance,Crypto,1000,14-07-2023,Cayman Islands
+PayScale,HR,14,14-07-2023,United States
+Navi Technologies,Finance,200,13-07-2023,India
+Skill Lync,Education,200,13-07-2023,India
+Amazon,Retail,80,13-07-2023,United States
+AudioCodes,Other,80,13-07-2023,Israel
+Tempo Automation,Other,62,13-07-2023,United States
+Uber Freight,Logistics,40,13-07-2023,United States
+Deepwatch,Security,30,13-07-2023,United States
+Centr,Fitness,22,13-07-2023,Australia
+Factorial,HR,20,13-07-2023,Spain
+Peloton,Fitness,11,13-07-2023,United States
+Bark,Retail,,13-07-2023,United States
+Khoros,Sales,,13-07-2023,United States
+Netlify,Other,,13-07-2023,United States
+SAS,Data,,13-07-2023,United States
+Stitch Fix,Retail,400,12-07-2023,United States
+Dapper Labs,Crypto,51,12-07-2023,Canada
+DeepVerge,Healthcare,50,12-07-2023,Ireland
+Freightos,Logistics,50,12-07-2023,United States
+Circle,Crypto,,12-07-2023,United States
+CyberGRX,Security,,12-07-2023,United States
+Duck Creek Technologies,Finance,,12-07-2023,United States
+Expedia,Travel,,12-07-2023,United States
+WayCool,Food,300,11-07-2023,India
+Matterport,Data,170,11-07-2023,United States
+Everquote,Finance,100,11-07-2023,United States
+Sisense,Data,100,11-07-2023,United States
+Built Technologies,Construction,,11-07-2023,United States
+Butterfly Network copy,Healthcare,,11-07-2023,United States
+Dukaan,Retail,,11-07-2023,India
+Jasper,AI,,11-07-2023,Canada
+Shift,Transportation,,11-07-2023,United States
+FrontRow,Education,,10-07-2023,India
+IntelyCare,Healthcare,,10-07-2023,United States
+Latch,Security,,10-07-2023,United States
+Motive,Transportation,,10-07-2023,United States
+Medsaf,Healthcare,30,07-07-2023,Nigeria
+Evernote,Consumer,,07-07-2023,United States
+PaulCamper,Travel,,07-07-2023,Germany
+Trellix,Security,,07-07-2023,United States
+Amdocs,Support,2000,06-07-2023,United States
+FNZ,Finance,1000,06-07-2023,United Kingdom
+Perfect Day,Food,134,06-07-2023,United States
+Solidigm,Hardware,98,06-07-2023,United States
+TytoCare,Healthcare,20,06-07-2023,United States
+Circles.Life,Marketing,,06-07-2023,Singapore
+ConnectRN,Healthcare,,06-07-2023,United States
+Crunchbase,Sales,,06-07-2023,United States
+DayTwo,Healthcare,,06-07-2023,United States
+Athennian,Legal,30,05-07-2023,Canada
+Vista Group,Data,,05-07-2023,New Zealand
+Highsnobiety,Media,24,03-07-2023,Germany
+Zip,Finance,300,02-07-2023,Australia
+Buzzer,Consumer,,30-06-2023,United States
+Lunya,Retail,,30-06-2023,United States
+MediaMath,Marketing,,30-06-2023,United States
+Petal,Finance,,30-06-2023,United States
+Niantic,Other,230,29-06-2023,United States
+Headspace,Healthcare,181,29-06-2023,United States
+Artsy,Retail,35,29-06-2023,United States
+Candy Digital,Crypto,30,29-06-2023,United States
+Xiaomi India,Other,30,29-06-2023,India
+Torii,Other,28,29-06-2023,Israel
+Insider Intelligence,Media,20,29-06-2023,United States
+Merama,Retail,,29-06-2023,Mexico
+Qyuki,Other,,29-06-2023,India
+Stripe,Finance,,29-06-2023,United States
+Vowel,Other,,29-06-2023,United States
+ClickUp,Other,90,28-06-2023,United States
+Ludia,Consumer,55,28-06-2023,United States
+Karat,HR,47,28-06-2023,United States
+Plex,Media,37,28-06-2023,United States
+Starburst,Data,,28-06-2023,United States
+Zapier,Other,,28-06-2023,United States
+Selina,Travel,350,27-06-2023,United Kingdom
+New Relic,Infrastructure,255,27-06-2023,United States
+Tibber,Energy,50,27-06-2023,Norway
+ClearPay,Finance,,27-06-2023,United Kingdom
+Eyowo,Finance,,27-06-2023,Nigeria
+Honor,Healthcare,,27-06-2023,United States
+Loopio,Sales,,27-06-2023,Canada
+Lordstown Motors,Transportation,,27-06-2023,United States
+Waze,Transportation,,27-06-2023,United States
+Payoneer,Finance,200,26-06-2023,United States
+Robinhood,Finance,150,26-06-2023,United States
+Convoy,Logistics,30,26-06-2023,United States
+Joonko,Recruiting,,25-06-2023,United States
+IRL,Consumer,,23-06-2023,United States
+Retool,Other,,22-06-2023,United States
+Anaplan,Other,300,21-06-2023,United States
+Uber,Transportation,200,21-06-2023,United States
+Tackle.io,Infrastructure,75,21-06-2023,United States
+Ritual,Food,38,21-06-2023,Canada
+Friday Health Plans,Healthcare,,21-06-2023,United States
+Illumina,Healthcare,,21-06-2023,United States
+Mutiny,Marketing,,21-06-2023,United States
+Grab,Transportation,1000,20-06-2023,Singapore
+OLX Group,Marketing,800,20-06-2023,Netherlands
+AvantStay,Travel,37,20-06-2023,United States
+Karakuki,Food,,20-06-2023,United Kingdom
+Chingari,Media,48,19-06-2023,India
+Panther,HR,,19-06-2023,United States
+Fuzzy,Healthcare,,18-06-2023,United States
+Mojocare,Healthcare,170,17-06-2023,India
+Nikola,Transportation,270,16-06-2023,United States
+Qualcomm,Hardware,84,16-06-2023,United States
+Pilot,Finance,45,16-06-2023,United States
+Karshare,Transportation,,16-06-2023,United Kingdom
+Zulily,Retail,,16-06-2023,United States
+CareRev,Healthcare,100,15-06-2023,United States
+TADA,Transportation,45,15-06-2023,South Korea
+Binance.US,Crypto,,15-06-2023,United States
+Cerner,Healthcare,,15-06-2023,United States
+FrontRow,Education,,15-06-2023,India
+Bitwise,Crypto,900,14-06-2023,United States
+Sonos,Consumer,130,14-06-2023,United States
+TrueCar,Transportation,102,14-06-2023,United States
+Olo,Food,81,14-06-2023,United States
+Mamaearth,Retail,80,14-06-2023,India
+Synapse,Finance,,14-06-2023,United States
+Western Digital,Hardware,211,13-06-2023,United States
+JupiterOne,Security,8,13-06-2023,United States
+Zalando,Retail,,13-06-2023,Germany
+Grubhub,Food,400,12-06-2023,United States
+GoCardless,Finance,150,12-06-2023,United Kingdom
+Pendo,Product,100,12-06-2023,United States
+Chegg,Education,80,12-06-2023,United States
+dot.LA,Media,,12-06-2023,United States
+TaxBit,Crypto,80,11-06-2023,United States
+Tiki,Consumer,,11-06-2023,Singapore
+Trybe,Education,128,09-06-2023,Brazil
+23andMe,Healthcare,75,09-06-2023,United States
+Expel,Security,60,09-06-2023,United States
+Branch,Finance,186,08-06-2023,United States
+Cityblock Health,Healthcare,155,08-06-2023,United States
+Highspot,Sales,140,08-06-2023,United States
+Cohesity,Data,,08-06-2023,United States
+Freshworks,Support,,08-06-2023,United States
+Opora,Security,,08-06-2023,United States
+Byju's,Education,1000,07-06-2023,India
+Nubank,Finance,296,07-06-2023,Brazil
+Sumo Logic,Data,79,07-06-2023,United States
+Flatiron Health,Healthcare,39,07-06-2023,United States
+Better.com,Real Estate,,07-06-2023,United States
+HashiCorp,Infrastructure,,07-06-2023,United States
+Ursa Major,Aerospace,,07-06-2023,United States
+Coherent,Manufacturing,196,06-06-2023,United States
+Edgio,Infrastructure,134,06-06-2023,United States
+Reddit,Consumer,90,06-06-2023,United States
+Linktree,Consumer,60,06-06-2023,Australia
+Dragos,Security,50,06-06-2023,United States
+Unity,Other,50,06-06-2023,United States
+Mara,Crypto,6,06-06-2023,Kenya
+Bunnii,Healthcare,,06-06-2023,United States
+Spotify,Media,200,05-06-2023,Sweden
+Azibo,Finance,,05-06-2023,United States
+Flyhomes,Real Estate,,05-06-2023,United States
+Meati Foods,Food,,03-06-2023,United States
+ZoomInfo,Sales,120,02-06-2023,United States
+Staffbase,Other,90,02-06-2023,Germany
+Zume,Food,,02-06-2023,United States
+Haven Technologies,Finance,280,01-06-2023,United States
+Mural,Product,170,01-06-2023,United States
+Glamyo Health,Healthcare,160,01-06-2023,India
+Outbrain,Marketing,90,01-06-2023,United States
+CloudTrucks,Logistics,,01-06-2023,United States
+CoachHub,HR,,01-06-2023,Germany
+Fractal Software,Other,,01-06-2023,United States
+SentinelOne,Security,,01-06-2023,United States
+SmartAsset,Finance,,01-06-2023,United States
+Zendesk,Support,320,31-05-2023,United States
+ZipRecruiter,Recruiting,270,31-05-2023,United States
+Vendr,Other,100,31-05-2023,United States
+McMakler,Real Estate,60,31-05-2023,Germany
+Mux,Infrastructure,40,31-05-2023,United States
+Away,Retail,22,31-05-2023,United States
+Taxfix,Finance,120,30-05-2023,Germany
+Mensa Brands,Retail,30,30-05-2023,India
+Coupa,Finance,,30-05-2023,United States
+Nansen,Crypto,,30-05-2023,Singapore
+PacketFabric,Infrastructure,,30-05-2023,United States
+Evolve,Travel,164,29-05-2023,United States
+Project44,Logistics,130,26-05-2023,United States
+DHI Group,Recruiting,53,26-05-2023,United States
+BenevolentAI,Healthcare,180,25-05-2023,United Kingdom
+Airmeet,Marketing,75,25-05-2023,India
+Circus Kitchens,Food,35,25-05-2023,Germany
+Jellysmack,Media,13,25-05-2023,France
+Kabam,Consumer,,25-05-2023,United States
+Guild,Education,172,24-05-2023,United States
+WillowTree,Marketing,120,24-05-2023,United States
+Flink,Food,100,24-05-2023,Germany
+Western Digital,Hardware,60,24-05-2023,Israel
+Alibaba Cloud,Data,,24-05-2023,China
+Brainly,Education,,24-05-2023,Poland
+Reliance JioMart,Food,1000,23-05-2023,India
+Qualcomm,Hardware,30,23-05-2023,Israel
+SoundCloud,Consumer,,23-05-2023,Germany
+Tractable,Finance,,23-05-2023,United States
+AppFolio,Real Estate,62,22-05-2023,United States
+Daylight,Finance,,22-05-2023,United States
+FemTech Health,Healthcare,,22-05-2023,United States
+Paperless Parts,Manufacturing,,22-05-2023,United States
+Nuance Communications,Healthcare,,20-05-2023,United States
+Moss,Finance,30,19-05-2023,Germany
+Pie Insurance,Finance,63,18-05-2023,United States
+Clearbit,Sales,,18-05-2023,United States
+dbt Labs,Data,,18-05-2023,United States
+L1ght,Other,,18-05-2023,Israel
+Nextbite,Food,,18-05-2023,United States
+TuSimple,Transportation,,18-05-2023,United States
+Stash,Finance,40,17-05-2023,United States
+Formstack,Other,,17-05-2023,United States
+Cerner,Healthcare,3000,16-05-2023,United States
+Zepz,Finance,420,16-05-2023,United Kingdom
+Lemonade,Finance,45,16-05-2023,United States
+DroneUp,Logistics,,16-05-2023,United States
+Quanto,Finance,,16-05-2023,Brazil
+Cana,Food,,13-05-2023,United States
+Nuro,Transportation,340,12-05-2023,United States
+Telenav,Transportation,172,12-05-2023,Romania
+Happay,Finance,160,12-05-2023,India
+Slickdeals,Retail,79,12-05-2023,United States
+Toothsi,Healthcare,20,12-05-2023,India
+Everlaw,Legal,,12-05-2023,United States
+Tessera,Crypto,,12-05-2023,United States
+Cornershop,Food,250,11-05-2023,Chile
+Varo,Finance,97,11-05-2023,United States
+CS Disco,Legal,,11-05-2023,United States
+Microsoft,Other,158,10-05-2023,United States
+Redbubble,Retail,70,10-05-2023,Australia
+Similarweb,Other,60,10-05-2023,United States
+Stack Overflow,Recruiting,58,10-05-2023,United States
+Akamai,Security,290,09-05-2023,United States
+Sonatype,Security,100,09-05-2023,United States
+AudioCodes,Other,80,09-05-2023,Israel
+Buzzer,Media,,09-05-2023,United States
+Marqeta,Finance,,09-05-2023,United States
+LinkedIn,Recruiting,716,08-05-2023,United States
+Cuemath,Education,100,08-05-2023,India
+Momentis Surgical,Healthcare,70,08-05-2023,Israel
+Glean AI,Finance,5,08-05-2023,United States
+Everledger,Crypto,,08-05-2023,Australia
+Twist Bioscience,Healthcare,270,05-05-2023,United States
+Meesho,Retail,251,05-05-2023,India
+Teachmint,Education,70,05-05-2023,India
+Eventus,Finance,,05-05-2023,United States
+Shopify,Retail,2300,04-05-2023,Canada
+Sabre,Travel,1100,04-05-2023,United States
+Scribe Media,Marketing,90,04-05-2023,United States
+Autograph,Crypto,30,04-05-2023,United States
+Earnix,Finance,30,04-05-2023,Israel
+Karma,Retail,20,04-05-2023,Israel
+Glassbox,Data,,04-05-2023,United Kingdom
+Unity,Other,600,03-05-2023,United States
+Upwork,Other,137,03-05-2023,United States
+Cars24,Transportation,100,03-05-2023,Indonesia
+Brightcove,Marketing,70,03-05-2023,United States
+Healthy.io,Healthcare,70,03-05-2023,United States
+Zymergen,Other,27,03-05-2023,United States
+TheSkimm,Media,22,03-05-2023,United States
+Brightline,Healthcare,,03-05-2023,United States
+Bishop Fox,Security,50,02-05-2023,United States
+Zoomo,Transportation,27,02-05-2023,Australia
+Vallai,Data,,02-05-2023,France
+SAS,Data,250,01-05-2023,United States
+Lev,Real Estate,34,01-05-2023,United States
+PharmEasy,Healthcare,,01-05-2023,India
+Vah Vah!,Education,150,30-04-2023,India
+Cogito,Data,177,29-04-2023,India
+Cue Health,Healthcare,326,28-04-2023,United States
+N26,Finance,71,28-04-2023,United States
+Embark Vet,Healthcare,28,28-04-2023,United States
+Poparazzi,Consumer,,28-04-2023,United States
+Providoor,Food,,28-04-2023,Australia
+Dropbox,Other,500,27-04-2023,United States
+Alteryx,Data,320,27-04-2023,United States
+Vroom,Transportation,120,27-04-2023,United States
+Greenhouse,Recruiting,100,27-04-2023,United States
+Rebellion Defense,Data,90,27-04-2023,United States
+Poppulo,HR,85,27-04-2023,United States
+Megaport,Infrastructure,50,27-04-2023,Australia
+Airtasker,Retail,45,27-04-2023,Australia
+Chief,Other,43,27-04-2023,United States
+Tickertape,Finance,29,27-04-2023,India
+Clubhouse,Consumer,,27-04-2023,United States
+Oddle,Food,,27-04-2023,Singapore
+Extramarks,Education,300,26-04-2023,India
+Teampay,Finance,30,26-04-2023,United States
+RenoRun,Construction,,26-04-2023,Canada
+Skill Lync,Education,400,25-04-2023,India
+Rapid,Finance,115,25-04-2023,United States
+Rapid,Finance,70,25-04-2023,United States
+Flink,Food,8000,24-04-2023,Germany
+Red Hat,Other,760,24-04-2023,United States
+BigPanda,Infrastructure,40,24-04-2023,United States
+Lyft,Transportation,1072,21-04-2023,United States
+Benchling,Other,74,21-04-2023,United States
+Pluralsight,Education,,21-04-2023,United States
+BuzzFeed,Media,180,20-04-2023,United States
+Koo,Consumer,78,20-04-2023,India
+Open,Finance,47,20-04-2023,India
+Gloat,HR,35,20-04-2023,United States
+Insider,Media,,20-04-2023,United States
+Iress,Finance,,20-04-2023,Australia
+Lenovo,Hardware,,20-04-2023,United States
+F5,Security,623,19-04-2023,United States
+WalkMe,Other,112,19-04-2023,United States
+Opendoor,Real Estate,560,18-04-2023,United States
+Noon,Retail,340,18-04-2023,Saudi Arabia
+Culture Amp,HR,90,18-04-2023,Australia
+TRM Labs,Crypto,16,18-04-2023,United States
+CoLab,Food,,18-04-2023,Australia
+Ten Square Games,Consumer,120,17-04-2023,Poland
+Clearcover,Finance,81,17-04-2023,United States
+Paper,Education,81,17-04-2023,Canada
+Ynsect,Food,17,17-04-2023,France
+FamPay,Finance,,17-04-2023,India
+Kumu,Media,,17-04-2023,Philippines
+Utopia Music,Other,,17-04-2023,Switzerland
+Quadream,Security,,16-04-2023,Israel
+Drip Capital,Finance,75,14-04-2023,United States
+Community Gaming,Crypto,17,14-04-2023,United States
+Calibrate,Healthcare,,14-04-2023,United States
+OpenClassrooms,Education,,14-04-2023,France
+Sayurbox,Food,,14-04-2023,Indonesia
+Snyk,Security,128,13-04-2023,United States
+Astronomer,Data,100,13-04-2023,United States
+Bluepad,Media,,13-04-2023,India
+Heygo,Travel,,13-04-2023,United Kingdom
+Lazerpay,Crypto,,13-04-2023,Nigeria
+Mediafly,Sales,,13-04-2023,United States
+Viasat,Other,300,12-04-2023,United States
+Science 37,Healthcare,140,12-04-2023,United States
+Medtronic,Healthcare,59,12-04-2023,United States
+Milkrun,Food,400,11-04-2023,Australia
+Redfin,Real Estate,201,11-04-2023,United States
+Permutive,Marketing,80,11-04-2023,United Kingdom
+Examedi,Healthcare,45,11-04-2023,Chile
+Acxiom,Marketing,,11-04-2023,United States
+Euler Motors,Transportation,,11-04-2023,India
+Reforge,Education,,11-04-2023,United States
+Flock Freight,Logistics,45,10-04-2023,United States
+Nori,Energy,10,10-04-2023,United States
+Simpl,Finance,150,09-04-2023,India
+Practo,Healthcare,41,08-04-2023,India
+Pear Therapeutics,Healthcare,170,07-04-2023,United States
+Workit Health,Healthcare,100,07-04-2023,United States
+ZestMoney,Finance,100,07-04-2023,India
+Absolute Software,Security,40,06-04-2023,Canada
+Avocargo,Transportation,16,06-04-2023,Germany
+Dunzo,Food,300,05-04-2023,India
+Amplitude,Data,99,05-04-2023,United States
+Talent.com,Recruiting,86,05-04-2023,Canada
+1K Kirana,Retail,600,04-04-2023,India
+Foundation Medicine,Healthcare,135,04-04-2023,United States
+Finder,Retail,40,04-04-2023,Australia
+Boost,Finance,15,04-04-2023,United States
+Cin7,Retail,,04-04-2023,New Zealand
+Hyland Software,Other,1000,03-04-2023,United States
+View,Other,170,03-04-2023,United States
+Guideline,Finance,48,03-04-2023,United States
+Textio,Recruiting,15,03-04-2023,United States
+Apple,Retail,,03-04-2023,United States
+Checkout.com,Finance,,03-04-2023,United Kingdom
+Domestika,Education,89,31-03-2023,Spain
+Airbyte,Data,,31-03-2023,United States
+Hulu,Media,200,30-03-2023,China
+Roku,Media,200,30-03-2023,United States
+LendingTree,Finance,150,30-03-2023,United States
+FanClash,Consumer,100,30-03-2023,India
+Loop,Finance,19,30-03-2023,United States
+Crossbeam,Sales,17,30-03-2023,United States
+Spotify,Media,15,30-03-2023,Sweden
+AnswerLab,Marketing,,30-03-2023,United States
+Endowus,Finance,,30-03-2023,Singapore
+GoodWorker,Recruiting,,30-03-2023,Singapore
+Kyndryl,Infrastructure,,30-03-2023,United States
+Nowports,Logistics,,30-03-2023,Mexico
+Unacademy,Education,,30-03-2023,India
+CoverMyMeds,Healthcare,800,29-03-2023,United States
+Electronic Arts,Consumer,780,29-03-2023,United States
+Seagate,Hardware,480,29-03-2023,United States
+Drizly,Retail,100,29-03-2023,United States
+iCAD,Healthcare,23,29-03-2023,United States
+Anyline,Other,,29-03-2023,Austria
+OnePipe,Finance,,29-03-2023,Nigeria
+Shift,Transportation,,29-03-2023,United States
+Lucid Motors,Transportation,1300,28-03-2023,United States
+Blue Nile,Retail,119,28-03-2023,United States
+AEye,Transportation,46,28-03-2023,United States
+Rackspace,Data,275,27-03-2023,United States
+Better Therapeutics,Healthcare,,27-03-2023,United States
+Aspiration,Finance,170,24-03-2023,United States
+The Meet Group,Consumer,,24-03-2023,United States
+Cimpress,Retail,500,23-03-2023,France
+Veeam,Data,200,23-03-2023,United States
+Glovo,Food,140,23-03-2023,Spain
+TakeOff,Retail,50,23-03-2023,Ukraine
+Slite,Other,10,23-03-2023,France
+Indeed,HR,2200,22-03-2023,United States
+Logitech,Hardware,300,22-03-2023,Switzerland
+Glassdoor,HR,140,22-03-2023,United States
+Wejo,Transportation,40,22-03-2023,United Kingdom
+Copper,Crypto,,22-03-2023,United Kingdom
+Rewind,Data,,22-03-2023,Canada
+Roofstock,Real Estate,,22-03-2023,United States
+Just Eat,Food,1700,21-03-2023,United Kingdom
+Marvell,Hardware,320,21-03-2023,United States
+Workhuman,HR,130,21-03-2023,Ireland
+FreshBooks,Finance,80,21-03-2023,Canada
+Xing,HR,68,21-03-2023,Germany
+Mr Yum,Food,40,21-03-2023,Australia
+Smallcase,Finance,15,21-03-2023,India
+Expedia,Travel,,21-03-2023,United States
+GAMURS Group,Consumer,,21-03-2023,Australia
+Grin,Marketing,,21-03-2023,United States
+Laybuy,Finance,,21-03-2023,New Zealand
+Amazon,Retail,9000,20-03-2023,United States
+Huuuge Games,Consumer,,20-03-2023,Poland
+Livspace,Retail,100,17-03-2023,India
+Symend,Other,50,17-03-2023,Canada
+Candor Technology,Real Estate,,17-03-2023,United States
+Freshworks,Support,114,16-03-2023,United States
+Coherent,Manufacturing,108,16-03-2023,United States
+Runtastic,Fitness,70,16-03-2023,Austria
+Course Hero,Education,42,16-03-2023,United States
+Leafly,Retail,40,16-03-2023,United States
+Bonusly,HR,,16-03-2023,United States
+Klaviyo,Marketing,140,15-03-2023,United States
+Dukaan,Retail,56,15-03-2023,India
+Boxed,Retail,32,15-03-2023,United States
+Nubank,Finance,30,15-03-2023,Brazil
+TradeWindow,Finance,25,15-03-2023,New Zealand
+Hometap,Real Estate,,15-03-2023,United States
+Meta,Consumer,10000,14-03-2023,United States
+Fetch,Retail,100,14-03-2023,United States
+Anchorage Digital,Crypto,75,14-03-2023,United States
+Avidbots,Hardware,50,14-03-2023,Canada
+Samsung,Hardware,30,14-03-2023,United States
+Kaleidoscope,Finance,15,14-03-2023,United States
+GoTo Group,Transportation,600,10-03-2023,Indonesia
+Cookpad,Consumer,80,10-03-2023,Japan
+Xero,Finance,800,09-03-2023,New Zealand
+Shopee,Food,200,09-03-2023,Indonesia
+Gopuff,Food,100,09-03-2023,United States
+Wave Financial,Finance,50,09-03-2023,Canada
+Morning Brew,Media,40,09-03-2023,United States
+Bonusly,HR,,09-03-2023,United States
+Neoleukin Therapeutics,Healthcare,,09-03-2023,United States
+Toucan,Education,,09-03-2023,United States
+Wattpad,Media,42,08-03-2023,Canada
+Appcues,Data,,08-03-2023,United States
+Pristyn Care,Healthcare,300,07-03-2023,India
+Zwift,Fitness,80,07-03-2023,United States
+Catch,Finance,,07-03-2023,United States
+RDX Works,Crypto,,07-03-2023,United Kingdom
+Take-Two Interactive,Consumer,,07-03-2023,United States
+Zulily,Retail,,07-03-2023,United States
+Atlassian,Other,500,06-03-2023,Australia
+SiriusXM,Media,475,06-03-2023,United States
+Alerzo,Retail,400,06-03-2023,Nigeria
+UKG,HR,265,06-03-2023,United States
+UpGrad,Education,120,06-03-2023,India
+HomeLane,Retail,30,06-03-2023,India
+Ankorstore,Retail,,06-03-2023,France
+No Fluff Jobs,HR,13,04-03-2023,Poland
+Loft,Real Estate,340,03-03-2023,Brazil
+Embark Trucks,Transportation,230,03-03-2023,United States
+Lendi,Real Estate,100,03-03-2023,Australia
+UserTesting,Marketing,63,03-03-2023,United States
+Airbnb,Travel,30,03-03-2023,United States
+Accolade,Healthcare,,03-03-2023,United States
+Indigo,Other,,03-03-2023,United States
+Zscaler,Security,177,02-03-2023,United States
+MasterClass,Education,79,02-03-2023,United States
+Ambev Tech,Food,50,02-03-2023,Brazil
+Fittr,Fitness,30,02-03-2023,India
+CNET,Media,12,02-03-2023,United States
+Comparis,Finance,,02-03-2023,Switzerland
+Flipkart,Retail,,02-03-2023,India
+Kandela,Consumer,,02-03-2023,United States
+Orchard,Real Estate,,02-03-2023,United States
+Truckstop.com,Logistics,,02-03-2023,United States
+Thoughtworks,Other,500,01-03-2023,United States
+iFood,Food,355,01-03-2023,Brazil
+Color Health,Healthcare,300,01-03-2023,United States
+Waymo,Transportation,209,01-03-2023,United States
+PayFit,HR,200,01-03-2023,France
+Yellow.ai,Support,200,01-03-2023,United States
+Sonder,Travel,100,01-03-2023,United States
+Protego Trust Bank,Crypto,,01-03-2023,United States
+Electronic Arts,Consumer,200,28-02-2023,United States
+Eventbrite,Consumer,80,28-02-2023,United States
+Ezoic,Infrastructure,10,28-02-2023,United States
+DUX Education,Education,,28-02-2023,India
+MeridianLink,Finance,,28-02-2023,United States
+Sono Motors,Transportation,300,27-02-2023,Germany
+Cerebral,Healthcare,285,27-02-2023,United States
+Amount,Finance,130,27-02-2023,United States
+Palantir,Data,75,27-02-2023,United States
+Outreach,Sales,70,27-02-2023,United States
+Stytch,Security,19,27-02-2023,United States
+BitSight,Security,40,26-02-2023,Israel
+Twitter,Consumer,200,25-02-2023,United States
+Ericsson,Other,8500,24-02-2023,Sweden
+SAP Labs,Other,300,24-02-2023,India
+Velodyne Lidar,Transportation,220,24-02-2023,United States
+Medallia,Support,59,24-02-2023,United States
+Eat Just,Food,40,24-02-2023,United States
+Lucira Health,Healthcare,26,24-02-2023,United States
+Stax,Finance,24,24-02-2023,United States
+EQRx,Healthcare,,24-02-2023,United States
+Poshmark,Retail,,24-02-2023,United States
+Merative,Healthcare,200,23-02-2023,United States
+OneFootball,Marketing,150,23-02-2023,Germany
+The Iconic,Retail,69,23-02-2023,Australia
+EVgo,Transportation,40,23-02-2023,United States
+StrongDM,Infrastructure,40,23-02-2023,United States
+Dapper Labs,Crypto,,23-02-2023,United States
+Messari,Crypto,,23-02-2023,United States
+Vibrent Health,Healthcare,,23-02-2023,United States
+Synamedia,Media,200,22-02-2023,United Kingdom
+TaskUs,Support,186,22-02-2023,United States
+Arch Oncology,Healthcare,,22-02-2023,United States
+Immutable,Crypto,,22-02-2023,Australia
+Jounce Therapeutics,Healthcare,,22-02-2023,United States
+Locomation,Transportation,,22-02-2023,United States
+Green Labs,Food,350,21-02-2023,South Korea
+Polygon,Crypto,100,21-02-2023,India
+Crunchyroll,Media,85,21-02-2023,Japan
+Ethos Life,Finance,50,21-02-2023,United States
+Basis Technologies,Marketing,40,21-02-2023,United States
+Bolt,Transportation,17,21-02-2023,Nigeria
+Criteo,Marketing,,21-02-2023,France
+PeerStreet,Real Estate,,21-02-2023,United States
+Zalando,Retail,,21-02-2023,Germany
+MyGate,Other,200,20-02-2023,India
+Fireblocks,Crypto,30,20-02-2023,United States
+Kinde,Other,8,20-02-2023,Australia
+Fipola,Food,,20-02-2023,United States
+HP,Hardware,100,19-02-2023,Israel
+Micron,Hardware,2400,17-02-2023,United States
+Tencent,Consumer,300,17-02-2023,China
+Evernote,Consumer,129,17-02-2023,United States
+Chipper Cash,Finance,100,17-02-2023,United States
+Digimarc,Other,,17-02-2023,United States
+Reserve,Crypto,,17-02-2023,United States
+DocuSign,Sales,680,16-02-2023,United States
+Pico Interactive,Other,400,16-02-2023,United States
+The RealReal,Retail,230,16-02-2023,United States
+Smartsheet,Other,85,16-02-2023,United States
+Convoy,Logistics,,16-02-2023,United States
+Wix,Marketing,370,15-02-2023,Israel
+ServiceTitan,Sales,221,15-02-2023,United States
+Neon,Finance,210,15-02-2023,Brazil
+Jellysmack,Media,208,15-02-2023,France
+DigitalOcean,Infrastructure,200,15-02-2023,United States
+Sprinklr,Support,100,15-02-2023,United States
+Betterment,Finance,28,15-02-2023,United States
+Divvy Homes,Real Estate,,15-02-2023,United States
+Milkrun,Food,,15-02-2023,Australia
+Momentive,Marketing,,15-02-2023,United States
+Observe.AI,Support,,15-02-2023,United States
+Religion of Sports,Media,,15-02-2023,United States
+Tackle,Other,,15-02-2023,United States
+Vicarious Surgical,Healthcare,,15-02-2023,United States
+Blackbaud,Other,500,14-02-2023,United States
+CommerceHub,Retail,371,14-02-2023,United States
+Dropp,Retail,60,14-02-2023,Germany
+HackerEarth,HR,,14-02-2023,United States
+PhableCare,Healthcare,,14-02-2023,India
+Udemy,Education,,14-02-2023,United States
+Twilio,Other,1500,13-02-2023,United States
+Electric,Other,141,13-02-2023,United States
+EMX Digital,Marketing,100,13-02-2023,United States
+PetLove,Retail,94,13-02-2023,Brazil
+iRobot,Consumer,85,13-02-2023,United States
+Collective Health,Healthcare,54,13-02-2023,United States
+Magic Eden,Crypto,22,13-02-2023,United States
+Casavo,Real Estate,,13-02-2023,Italy
+Foodpanda,Food,,13-02-2023,Singapore
+Getir,Food,,13-02-2023,United Kingdom
+LinkedIn,Recruiting,,13-02-2023,United States
+Moladin,Transportation,360,12-02-2023,Indonesia
+TripleLift,Marketing,100,10-02-2023,United States
+Titan Medical,Healthcare,48,10-02-2023,Canada
+TikTok India,Consumer,40,10-02-2023,India
+Syft Technologies,Manufacturing,30,10-02-2023,New Zealand
+Open Co,Finance,,10-02-2023,Brazil
+Rigetti Computing,Hardware,,10-02-2023,United States
+Wonderschool,Education,,10-02-2023,United States
+Yahoo,Consumer,1600,09-02-2023,United States
+Misfits Market,Food,649,09-02-2023,United States
+Deliveroo,Food,350,09-02-2023,United Kingdom
+Olive AI,Healthcare,215,09-02-2023,United States
+Oportun,Finance,155,09-02-2023,United States
+GitLab,Product,130,09-02-2023,United States
+Bark,Retail,126,09-02-2023,United States
+Veriff,Security,66,09-02-2023,Estonia
+REE Automotive,Transportation,31,09-02-2023,Israel
+GitHub,Product,,09-02-2023,United States
+Quillt,Media,,09-02-2023,United States
+WeTrade,Crypto,,09-02-2023,India
+GoDaddy,Marketing,530,08-02-2023,United States
+Affirm,Finance,500,08-02-2023,United States
+Gusto,HR,126,08-02-2023,United States
+Gong,Sales,80,08-02-2023,United States
+Beam Benefits,Healthcare,31,08-02-2023,United States
+Equitybee,Finance,24,08-02-2023,United States
+Baraja,Transportation,,08-02-2023,Australia
+Koho,Finance,,08-02-2023,Canada
+Medly,Healthcare,,08-02-2023,United States
+Nearmap,Construction,,08-02-2023,Australia
+Zoom,Other,1300,07-02-2023,United States
+eBay,Retail,500,07-02-2023,United States
+SecureWorks,Security,212,07-02-2023,United States
+Salesloft,Sales,100,07-02-2023,United States
+Openpay,Finance,83,07-02-2023,Australia
+LearnUpon,Education,27,07-02-2023,Ireland
+Sana Benefits,HR,,07-02-2023,United States
+Dell,Hardware,6650,06-02-2023,United States
+Loggi,Logistics,300,06-02-2023,Brazil
+Catch.com.au,Retail,100,06-02-2023,Australia
+VinFast US,Transportation,80,06-02-2023,United States
+Drift,Marketing,59,06-02-2023,United States
+Pocket Aces,Media,50,06-02-2023,India
+Clari,Sales,20,06-02-2023,United States
+C6 Bank,Finance,,06-02-2023,Brazil
+Daraz,Retail,,06-02-2023,Singapore
+TenureX,Finance,,06-02-2023,Israel
+Kyruus,Healthcare,70,05-02-2023,United States
+Lightico,Finance,20,05-02-2023,Israel
+Eightfold AI,HR,90,03-02-2023,United States
+FarEye,Logistics,90,03-02-2023,India
+Protocol Labs,Crypto,89,03-02-2023,United States
+Built Technologies copy,Construction,,03-02-2023,United States
+Finder,Retail,,03-02-2023,Australia
+Byju's,Education,1500,02-02-2023,India
+Okta,Security,300,02-02-2023,United States
+Autodesk,Other,250,02-02-2023,United States
+Mindstrong,Healthcare,127,02-02-2023,United States
+NCC Group,Security,125,02-02-2023,United Kingdom
+Miro,Other,119,02-02-2023,United States
+Getir,Food,100,02-02-2023,United States
+Highspot,Sales,100,02-02-2023,United States
+Bittrex,Crypto,80,02-02-2023,United States
+Snowplow,Data,40,02-02-2023,United States
+Articulate,Education,38,02-02-2023,United States
+Desktop Metal,Other,,02-02-2023,United States
+Getaround,Transportation,,02-02-2023,United States
+NCSoft,Consumer,,02-02-2023,South Korea
+Sharesies,Finance,,02-02-2023,New Zealand
+Talkdesk,Support,,02-02-2023,United States
+Splunk,Data,325,01-02-2023,United States
+Pinterest,Consumer,150,01-02-2023,United States
+DraftKings,Consumer,140,01-02-2023,United States
+Cyren,Security,121,01-02-2023,United States
+Workato,Other,90,01-02-2023,United States
+VerticalScope,Media,60,01-02-2023,Canada
+Wheel,Healthcare,56,01-02-2023,United States
+Chainalysis,Crypto,44,01-02-2023,United States
+Appgate,Security,34,01-02-2023,United States
+Exterro,Legal,24,01-02-2023,United States
+TheSkimm,Media,17,01-02-2023,United States
+Ada,Support,,01-02-2023,Canada
+Bustle Digital Group,Media,,01-02-2023,United States
+Frequency Therapeutics,Healthcare,,01-02-2023,United States
+MariaDB,Data,,01-02-2023,Finland
+Match Group,Consumer,,01-02-2023,United States
+Omnipresent,HR,,01-02-2023,United States
+Picnic,Food,,01-02-2023,United States
+Rivian,Transportation,,01-02-2023,United States
+PayPal,Finance,2000,31-01-2023,United States
+NetApp,Data,960,31-01-2023,United States
+Workday,HR,525,31-01-2023,United States
+HubSpot,Marketing,500,31-01-2023,United States
+Upstart,Finance,365,31-01-2023,United States
+Software AG,Data,200,31-01-2023,Germany
+Wish,Retail,150,31-01-2023,United States
+Wefox,Finance,100,31-01-2023,Germany
+Tilting Point,Consumer,60,31-01-2023,United States
+Gokada,Transportation,54,31-01-2023,Nigeria
+Nubank,Finance,40,31-01-2023,Brazil
+AU10TIX,Security,19,31-01-2023,Israel
+National Instruments,Hardware,,31-01-2023,United States
+OpenText,Data,,31-01-2023,Canada
+Philips,Healthcare,6000,30-01-2023,Netherlands
+OLX Group,Marketing,1500,30-01-2023,Netherlands
+Arrival,Transportation,800,30-01-2023,United Kingdom
+Groupon,Retail,500,30-01-2023,United States
+Intel,Hardware,343,30-01-2023,United States
+Glovo,Food,250,30-01-2023,Spain
+Delivery Hero,Food,156,30-01-2023,Germany
+Impossible Foods copy,Food,140,30-01-2023,United States
+Chrono24,Retail,65,30-01-2023,Germany
+BM Technologies,Finance,,30-01-2023,United States
+Olist,Retail,,30-01-2023,Brazil
+Oyster,HR,,30-01-2023,United States
+Prime Trust,Crypto,,30-01-2023,United States
+Quantum SI,Healthcare,,30-01-2023,United States
+SoFi,Finance,,30-01-2023,United States
+Hoxhunt,Security,,29-01-2023,Finland
+Me Poupe,Finance,60,28-01-2023,Brazil
+CoinTracker,Crypto,19,28-01-2023,United States
+SSense,Retail,138,27-01-2023,Canada
+DealShare,Retail,100,27-01-2023,India
+Ruggable,Retail,100,27-01-2023,United States
+Synopsys,Other,100,27-01-2023,United States
+Heycar,Transportation,73,27-01-2023,Germany
+Matrixport,Crypto,29,27-01-2023,Singapore
+Shakepay,Crypto,21,27-01-2023,Canada
+#Paid,Marketing,19,27-01-2023,Canada
+Decent,Healthcare,,27-01-2023,United States
+Feedzai,Finance,,27-01-2023,Portugal
+Nate,Retail,,27-01-2023,United States
+Soundwide,Other,,27-01-2023,Germany
+SAP,Other,3000,26-01-2023,Germany
+Confluent,Data,221,26-01-2023,United States
+Glisser,Travel,25,26-01-2023,United Kingdom
+DriveWealth,Finance,,26-01-2023,United States
+Mode Global,Finance,,26-01-2023,United Kingdom
+Plus One Robotics,Other,,26-01-2023,United States
+Quora,Consumer,,26-01-2023,United States
+IBM,Hardware,3900,25-01-2023,United States
+Lam Research,Hardware,1300,25-01-2023,United States
+Shutterfly,Retail,360,25-01-2023,United States
+Luno,Crypto,330,25-01-2023,United Kingdom
+Clear Capital,Real Estate,250,25-01-2023,United States
+Guardant Health,Healthcare,130,25-01-2023,United States
+SirionLabs,Legal,130,25-01-2023,United States
+Tier Mobility,Transportation,80,25-01-2023,Germany
+CareRev,Healthcare,,25-01-2023,United States
+Finastra,Finance,,25-01-2023,Israel
+Noom,Fitness,,25-01-2023,United States
+PagSeguro,Finance,,25-01-2023,Brazil
+Prosus,Other,,25-01-2023,Netherlands
+Vacasa,Travel,1300,24-01-2023,United States
+Innovaccer,Healthcare,245,24-01-2023,United States
+Bolt,Finance,50,24-01-2023,United States
+PartnerStack,Sales,40,24-01-2023,Canada
+Gitpod,Product,21,24-01-2023,Germany
+OFFOR Health,Healthcare,16,24-01-2023,United States
+Venngage,Marketing,11,24-01-2023,Canada
+CoachHub,HR,,24-01-2023,Germany
+Corvus Insurance,Finance,,24-01-2023,United States
+Icon,Construction,,24-01-2023,United States
+PagerDuty,Product,,24-01-2023,United States
+Scoro,HR,,24-01-2023,United Kingdom
+Spotify,Media,600,23-01-2023,Sweden
+Uber Freight,Logistics,150,23-01-2023,United States
+Inmobi,Marketing,50,23-01-2023,India
+Innovid,Marketing,40,23-01-2023,United States
+Booktopia,Retail,30,23-01-2023,Australia
+Ermetic,Security,30,23-01-2023,United States
+Namogoo,Marketing,20,23-01-2023,United States
+Camp K12,Education,,23-01-2023,India
+Gemini,Crypto,,23-01-2023,United States
+Yext,Marketing,,23-01-2023,United States
+BUX,Finance,,22-01-2023,Netherlands
+Google,Consumer,12000,20-01-2023,United States
+Wayfair,Retail,1750,20-01-2023,United States
+Swiggy,Food,380,20-01-2023,India
+MediBuddy,Healthcare,200,20-01-2023,India
+Vox Media,Media,130,20-01-2023,United States
+BitTorrent,Infrastructure,92,20-01-2023,United States
+Karat,HR,47,20-01-2023,United States
+Enjoei,Retail,31,20-01-2023,Brazil
+Edifecs,Healthcare,30,20-01-2023,United States
+Citrine Informatics,Data,22,20-01-2023,United States
+Avalara,Finance,,20-01-2023,United States
+Cyteir Therapeutics,Healthcare,,20-01-2023,United States
+Morning Consult,Data,,20-01-2023,United States
+TikTok,Consumer,,20-01-2023,United States
+Zappos,Retail,,20-01-2023,United States
+Capital One,Finance,1100,19-01-2023,United States
+Proterra,Transportation,300,19-01-2023,United States
+WeWork ,Real Estate,300,19-01-2023,United States
+Hubilo,Other,115,19-01-2023,United States
+Saks.com,Retail,100,19-01-2023,United States
+CS Disco,Legal,62,19-01-2023,United States
+Riot Games,Consumer,46,19-01-2023,United States
+Hydrow,Fitness,30,19-01-2023,United States
+Earth Rides,Transportation,,19-01-2023,United States
+Fandom,Media,,19-01-2023,United States
+IAM Robotics,Hardware,,19-01-2023,United States
+Icertis,Legal,,19-01-2023,United States
+Magnite,Marketing,,19-01-2023,United States
+Mudafy,Real Estate,,19-01-2023,United States
+Personalis,Healthcare,,19-01-2023,United States
+Prisma,Data,,19-01-2023,United States
+Spaceship,Finance,,19-01-2023,Australia
+Wallbox,Energy,,19-01-2023,Spain
+Microsoft,Other,10000,18-01-2023,United States
+Sophos,Security,450,18-01-2023,United States
+Teladoc Health,Healthcare,300,18-01-2023,United States
+Vroom,Transportation,275,18-01-2023,United States
+8x8,Support,155,18-01-2023,United States
+Pagaya,Finance,140,18-01-2023,Israel
+Benevity,Other,137,18-01-2023,Canada
+Inspirato,Travel,109,18-01-2023,United States
+Jumpcloud,Security,100,18-01-2023,United States
+nCino,Finance,100,18-01-2023,United States
+Starry,Other,100,18-01-2023,United States
+Hootsuite,Marketing,70,18-01-2023,Canada
+Clue,Healthcare,31,18-01-2023,Germany
+Addepar,Finance,20,18-01-2023,United States
+80 Acres Farms,Food,,18-01-2023,United States
+Aiven,Infrastructure,,18-01-2023,Finland
+Bally's Interactive,Consumer,,18-01-2023,United States
+Betterfly,Healthcare,,18-01-2023,Chile
+Cazoo,Transportation,,18-01-2023,United Kingdom
+Coda,Other,,18-01-2023,United States
+Cypress.io,Product,,18-01-2023,United States
+Lucid Diagnostics,Healthcare,,18-01-2023,United States
+Mavenir,Infrastructure,,18-01-2023,United States
+Redbubble,Retail,,18-01-2023,Australia
+Lightspeed Commerce,Retail,300,17-01-2023,Canada
+Unity,Other,284,17-01-2023,United States
+Britishvolt,Transportation,206,17-01-2023,United Kingdom
+Clutch,Transportation,150,17-01-2023,Canada
+Exotel,Support,142,17-01-2023,India
+Unico,Other,110,17-01-2023,Brazil
+Tul,Construction,100,17-01-2023,Colombia
+American Robotics,Other,50,17-01-2023,United States
+Luxury Presence,Real Estate,44,17-01-2023,United States
+RingCentral,Other,30,17-01-2023,United States
+Avaya,Other,,17-01-2023,United States
+Fishbrain,Consumer,,17-01-2023,United States
+GoMechanic,Transportation,,17-01-2023,India
+LiveVox,Support,,17-01-2023,United States
+Oracle,Other,,17-01-2023,United States
+Rappi,Food,,17-01-2023,Argentina
+RateGenius,Finance,,17-01-2023,United States
+XP,Finance,,17-01-2023,Brazil
+PagBank,Finance,500,16-01-2023,Brazil
+ShareChat,Consumer,500,16-01-2023,India
+Gramophone,Food,75,16-01-2023,India
+ClearCo,Finance,50,16-01-2023,Canada
+Dunzo,Food,,16-01-2023,India
+Ignition,Finance,,16-01-2023,Australia
+Rebel Foods,Food,,16-01-2023,India
+Captain Fresh ,Food,120,15-01-2023,India
+Snappy,Marketing,100,15-01-2023,United States
+BharatAgri,Food,40,15-01-2023,India
+DeHaat,Food,,15-01-2023,India
+Black Shark,Hardware,900,13-01-2023,China
+Ola,Transportation,200,13-01-2023,India
+Bonterra ,Other,140,13-01-2023,United States
+Vial,Healthcare,40,13-01-2023,United States
+Arch Oncology,Healthcare,,13-01-2023,United States
+Carvana,Transportation,,13-01-2023,United States
+CoSchedule,Marketing,,13-01-2023,United States
+GoCanvas,Other,,13-01-2023,United States
+Jellyfish,Product,,13-01-2023,United States
+Lending Club,Finance,225,12-01-2023,United States
+SmartNews,Media,120,12-01-2023,United States
+Skit.ai,Support,115,12-01-2023,India
+Pier,Finance,111,12-01-2023,Brazil
+Blockchain.com,Crypto,110,12-01-2023,United Kingdom
+Lattice,HR,105,12-01-2023,United States
+Greenlight,Finance,104,12-01-2023,United States
+Cashfree Payments,Finance,100,12-01-2023,India
+Mapbox,Data,64,12-01-2023,United States
+Definitive Healthcare,Healthcare,55,12-01-2023,United States
+Akili Labs,Healthcare,46,12-01-2023,United States
+Career Karma,Education,22,12-01-2023,United States
+Crypto.com,Crypto,,12-01-2023,United States
+Life360,Consumer,,12-01-2023,United States
+Rock Content,Marketing,,12-01-2023,United States
+Flexport,Logistics,640,11-01-2023,United States
+Qualtrics,Other,270,11-01-2023,United States
+Verily,Healthcare,250,11-01-2023,United States
+Tipalti,Finance,123,11-01-2023,United States
+Jumio,Security,100,11-01-2023,United States
+CoinDCX,Crypto,80,11-01-2023,India
+HashiCorp,Security,69,11-01-2023,United States
+Embark Vet,Healthcare,41,11-01-2023,United States
+Intrinsic,Other,40,11-01-2023,United States
+Citizen,Consumer,33,11-01-2023,United States
+Carta,HR,,11-01-2023,United States
+Limeade,HR,,11-01-2023,United States
+Oyster,HR,,11-01-2023,United States
+Paddle,Finance,,11-01-2023,United Kingdom
+Coinbase,Crypto,950,10-01-2023,United States
+Informatica,Data,450,10-01-2023,United States
+Blend,Finance,340,10-01-2023,United States
+Till Payments,Finance,120,10-01-2023,Australia
+ConsenSys,Crypto,100,10-01-2023,United States
+ForeScout,Security,100,10-01-2023,United States
+Thinkific,Education,76,10-01-2023,Canada
+LEAD,Education,60,10-01-2023,India
+Parler,Consumer,60,10-01-2023,United States
+GoBolt,Logistics,55,10-01-2023,Canada
+Relevel,HR,40,10-01-2023,India
+StreamElements,Media,40,10-01-2023,Israel
+Cart.com,Retail,25,10-01-2023,United States
+100 Thieves,Retail,,10-01-2023,United States
+Beamery,HR,,10-01-2023,United States
+Cart.com,Retail,,10-01-2023,United States
+Citrix,Infrastructure,,10-01-2023,United States
+Esper,Other,,10-01-2023,United States
+WHOOP,Fitness,,10-01-2023,United States
+Fate Therapeutics,Healthcare,315,09-01-2023,United States
+Century Therapeutics,Healthcare,,09-01-2023,United States
+Editas Medicine,Healthcare,,09-01-2023,United States
+Scale AI,Data,,09-01-2023,United States
+Minute Media,Media,50,08-01-2023,United Kingdom
+WalkMe,Other,43,08-01-2023,United States
+Integrate,Marketing,,07-01-2023,United States
+Huobi,Crypto,275,06-01-2023,China
+Carbon Health,Healthcare,200,06-01-2023,United States
+Bounce,Transportation,40,06-01-2023,India
+Aware,Security,,06-01-2023,United States
+CareerArc,HR,,06-01-2023,United States
+CreateMe,Manufacturing,,06-01-2023,United States
+Lantern,Retail,,06-01-2023,United States
+Mojo Vision,Hardware,,06-01-2023,United States
+SuperRare,Crypto,,06-01-2023,United States
+Cue,Healthcare,388,05-01-2023,United States
+SoundHound,Other,200,05-01-2023,United States
+Socure,Finance,104,05-01-2023,United States
+Genesis,Crypto,60,05-01-2023,United States
+Moglix,Retail,40,05-01-2023,Singapore
+Twitter,Consumer,40,05-01-2023,United States
+Everlane,Retail,30,05-01-2023,United States
+Pecan AI,Data,30,05-01-2023,Israel
+Personetics,Support,30,05-01-2023,United States
+Twine Solutions ,Hardware,30,05-01-2023,Israel
+UpScalio,Retail,25,05-01-2023,India
+Attentive,Marketing,,05-01-2023,United States
+Compass,Real Estate,,05-01-2023,United States
+Megaport,Infrastructure,,05-01-2023,Australia
+Stitch Fix,Retail,,05-01-2023,United States
+TCR2,Healthcare,,05-01-2023,United States
+Amazon,Retail,8000,04-01-2023,United States
+Salesforce,Sales,8000,04-01-2023,United States
+Astronomer,Data,76,04-01-2023,United States
+Kaltura,Media,75,04-01-2023,United States
+Augury,Manufacturing,20,04-01-2023,United States
+Butterfly Network,Healthcare,,04-01-2023,United States
+Vimeo,Consumer,,04-01-2023,United States
+Wyre,Crypto,,04-01-2023,United States
+Pegasystems,HR,245,03-01-2023,United States
+Uniphore,Support,76,03-01-2023,United States
+Harappa,Education,60,03-01-2023,India
+Bytedance,Consumer,,03-01-2023,China
+Amdocs,Support,700,02-01-2023,United States
+Micron,Hardware,4800,01-01-2023,United States
+Graphcore,Hardware,,01-01-2023,China
+Ezoic,Infrastructure,35,31-12-2022,United States
+Gousto,Food,,31-12-2022,United Kingdom
+Mara,Crypto,,31-12-2022,Kenya
+Bilibili,Media,,27-12-2022,China
+Octopus Network,Crypto,,27-12-2022,Seychelles
+PayU,Finance,150,26-12-2022,Netherlands
+Element,Other,,25-12-2022,United Kingdom
+Willow,Real Estate,99,23-12-2022,Australia
+Back Market,Retail,93,23-12-2022,France
+Zoopla,Real Estate,50,23-12-2022,United Kingdom
+Qualcomm,Hardware,153,22-12-2022,United States
+TuSimple,Transportation,350,21-12-2022,United States
+Lendis,Other,,21-12-2022,Germany
+Chope,Food,65,20-12-2022,Singapore
+Briza,Finance,26,20-12-2022,Canada
+StreetBees,Data,,20-12-2022,United Kingdom
+Zhihu,Consumer,,20-12-2022,China
+Homebot,Real Estate,18,19-12-2022,United States
+Health IQ,Healthcare,,19-12-2022,United States
+Xiaomi,Consumer,,19-12-2022,United States
+YourGrocer,Food,,19-12-2022,Australia
+Tomorrow,Finance,30,16-12-2022,Germany
+Revelate,Data,24,16-12-2022,Canada
+ E Inc.,Transportation,,16-12-2022,Canada
+Autograph,Crypto,,16-12-2022,United States
+FreshBooks,Finance,,16-12-2022,Canada
+Improbable,Other,,16-12-2022,United Kingdom
+Modern Treasury,Finance,,16-12-2022,United States
+Reach,Retail,,16-12-2022,Canada
+SonderMind,Healthcare,,16-12-2022,United States
+BigCommerce,Retail,180,15-12-2022,United States
+Freshworks,Support,90,15-12-2022,United States
+LeafLink,Other,80,15-12-2022,United States
+Workmotion,HR,60,15-12-2022,United States
+Apollo,Product,,15-12-2022,United States
+JD.ID,Retail,200,14-12-2022,Indonesia
+GoStudent,Education,100,14-12-2022,Austria
+Quanergy Systems,Transportation,72,14-12-2022,United States
+Headspace,Healthcare,50,14-12-2022,United States
+ChowNow,Food,40,14-12-2022,United States
+Landing,Real Estate,,14-12-2022,United States
+Thumbtack,Consumer,160,13-12-2022,United States
+Edgio,Infrastructure,95,13-12-2022,United States
+Komodo Health,Healthcare,78,13-12-2022,United States
+Viant,Marketing,46,13-12-2022,United States
+TaxBit,Crypto,,13-12-2022,United States
+Pluralsight,Education,400,12-12-2022,United States
+Freshly,Food,329,12-12-2022,United States
+Balto,Sales,35,12-12-2022,United States
+Caribou,Finance,,12-12-2022,United States
+Outschool,Education,43,10-12-2022,United States
+Xentral,Product,20,10-12-2022,Germany
+Autobooks,Finance,,10-12-2022,United States
+Convene,Real Estate,,10-12-2022,United States
+PharmEasy,Healthcare,,10-12-2022,India
+Playtika,Consumer,600,09-12-2022,Israel
+Bol.com,Retail,300,09-12-2022,Netherlands
+Share Now,Transportation,150,09-12-2022,Germany
+Alice,Healthcare,113,09-12-2022,Brazil
+Primer,Finance,85,09-12-2022,United Kingdom
+OneFootball,Marketing,62,09-12-2022,Germany
+C2FO,Finance,20,09-12-2022,United States
+Brodmann17,Other,,09-12-2022,Israel
+Digital Surge,Crypto,,09-12-2022,Australia
+N-able Technologies,Other,,09-12-2022,United States
+ZenLedger,Crypto,,09-12-2022,United States
+Airtable,Product,254,08-12-2022,United States
+Swiggy,Food,250,08-12-2022,India
+Glints,HR,198,08-12-2022,Singapore
+Buser,Transportation,160,08-12-2022,Brazil
+BlackLine,Finance,95,08-12-2022,United States
+Chrono24,Retail,80,08-12-2022,Germany
+Otonomo,Transportation,80,08-12-2022,Israel
+TechTarget,Marketing,60,08-12-2022,United States
+Inscripta,Healthcare,43,08-12-2022,United States
+CyCognito,Security,30,08-12-2022,United States
+Armis,Security,25,08-12-2022,United States
+Bakkt,Crypto,,08-12-2022,United States
+Blue Apron,Food,,08-12-2022,United States
+FireHydrant,Infrastructure,,08-12-2022,United States
+Lenovo,Hardware,,08-12-2022,United States
+Nerdy,Education,,08-12-2022,United States
+Vanta,Security,,08-12-2022,United States
+Vedantu,Education,385,07-12-2022,India
+Loft,Real Estate,312,07-12-2022,Brazil
+Plaid,Finance,260,07-12-2022,United States
+Motive,Transportation,237,07-12-2022,United States
+Recur Forever,Crypto,235,07-12-2022,United States
+Relativity,Legal,150,07-12-2022,United States
+Voi,Transportation,130,07-12-2022,United States
+Integral Ad Science,Marketing,120,07-12-2022,United States
+Houzz,Consumer,95,07-12-2022,United States
+Grover,Retail,40,07-12-2022,United States
+Lev,Real Estate,30,07-12-2022,United States
+Lithic,Finance,27,07-12-2022,United States
+CircleCI,Product,,07-12-2022,United States
+Detectify,Security,,07-12-2022,Sweden
+Sayurbox,Food,,07-12-2022,Indonesia
+Zywave,Finance,,07-12-2022,United States
+Doma,Finance,515,06-12-2022,United States
+Intel,Hardware,201,06-12-2022,United States
+BuzzFeed,Media,180,06-12-2022,United States
+Weedmaps,Other,175,06-12-2022,United States
+Adobe,Marketing,100,06-12-2022,United States
+Chipper Cash,Finance,50,06-12-2022,United States
+Stash,Finance,32,06-12-2022,United States
+Perimeter 81,Security,20,06-12-2022,Israel
+Koinly,Crypto,16,06-12-2022,United Kingdom
+Bridgit,Construction,13,06-12-2022,Canada
+Filevine,Legal,,06-12-2022,United States
+Moove,Transportation,,06-12-2022,Nigeria
+Nextiva,Other,,06-12-2022,United States
+OneStudyTeam,Healthcare,,06-12-2022,United States
+Zuora,Finance,,06-12-2022,United States
+Swyftx,Crypto,90,05-12-2022,Australia
+Aqua Security,Security,65,05-12-2022,United States
+DataRails,Finance,30,05-12-2022,Israel
+Elemy,Healthcare,,05-12-2022,United States
+Route,Retail,,05-12-2022,United States
+Thinkific,Education,,05-12-2022,Canada
+OYO,Travel,600,03-12-2022,India
+HealthifyMe,Fitness,150,03-12-2022,India
+Bybit,Crypto,,03-12-2022,Singapore
+Cognyte,Security,100,02-12-2022,Israel
+ShareChat,Consumer,100,02-12-2022,India
+Polly,Finance,47,02-12-2022,United States
+Homebound,Real Estate,,02-12-2022,United States
+Lora DiCarlo,Consumer,,02-12-2022,United States
+Carousell,Retail,110,01-12-2022,Singapore
+Bizzabo,Marketing,100,01-12-2022,United States
+BloomTech,Education,88,01-12-2022,United States
+Netlify,Product,48,01-12-2022,United States
+Springbig,Sales,37,01-12-2022,United States
+Podium,Support,,01-12-2022,United States
+SQZ Biotech,Healthcare,,01-12-2022,United States
+Strava,Fitness,,01-12-2022,United States
+Synlogic,Healthcare,,01-12-2022,United States
+Yapily,Finance,,01-12-2022,United Kingdom
+DoorDash,Food,1250,30-11-2022,United States
+Kraken,Crypto,1100,30-11-2022,United States
+Happy Money,Finance,158,30-11-2022,United States
+Ula,Retail,134,30-11-2022,Indonesia
+Wonder,Food,130,30-11-2022,United States
+StudySmarter,Education,70,30-11-2022,Germany
+Grin,Marketing,60,30-11-2022,United States
+Ualá,Finance,53,30-11-2022,Argentina
+Teachmint,Education,45,30-11-2022,India
+Etermax,Other,40,30-11-2022,Argentina
+Thread,Retail,30,30-11-2022,United Kingdom
+Nexar,Transportation,25,30-11-2022,United States
+Elastic,Data,,30-11-2022,United States
+Motional,Transportation,,30-11-2022,United States
+Pinterest,Consumer,,30-11-2022,United States
+Sana,Healthcare,,30-11-2022,United States
+Venafi,Security,,30-11-2022,United States
+Bitso,Crypto,100,29-11-2022,Mexico
+Lyst,Retail,50,29-11-2022,United Kingdom
+CoinJar,Crypto,10,29-11-2022,Australia
+Bitfront,Crypto,,29-11-2022,United States
+Codexis,Healthcare,,29-11-2022,United States
+Firework,Retail,,29-11-2022,United States
+Lazerpay,Crypto,,29-11-2022,Nigeria
+MessageBird,Other,,29-11-2022,Netherlands
+Plerk,Finance,,29-11-2022,Mexico
+Proton.ai,Sales,,29-11-2022,United States
+Infarm,Other,500,28-11-2022,Germany
+Wildlife Studios,Consumer,300,28-11-2022,Brazil
+Hirect,Recruiting,200,28-11-2022,India
+ApplyBoard,Education,90,28-11-2022,Canada
+Ajaib,Finance,67,28-11-2022,Indonesia
+Candy Digital,Crypto,33,28-11-2022,United States
+ResearchGate,Other,25,28-11-2022,Germany
+BlockFi,Crypto,,28-11-2022,United States
+FutureLearn,Education,,28-11-2022,United Kingdom
+Inspectify,Real Estate,,28-11-2022,United States
+Ledn,Crypto,,28-11-2022,Canada
+NCX,Energy,,28-11-2022,United States
+Spora Health,Healthcare,,28-11-2022,United States
+Change Invest,Finance,,27-11-2022,Netherlands
+Zilch,Finance,,26-11-2022,United Kingdom
+VerSe Innovation,Media,150,25-11-2022,India
+Carwow,Transportation,70,25-11-2022,United Kingdom
+Vendease,Food,27,25-11-2022,Nigeria
+Lemon,Crypto,100,24-11-2022,Argentina
+Quidax,Crypto,20,24-11-2022,Nigeria
+Menulog,Food,,24-11-2022,Australia
+Utopia Music,Media,,24-11-2022,Switzerland
+Assure,Finance,,23-11-2022,United States
+GoodGood,Retail,,23-11-2022,Canada
+Muni Tienda,Other,,23-11-2022,Colombia
+SWVL,Transportation,,23-11-2022,Egypt
+Western Digital,Hardware,251,22-11-2022,United States
+SIRCLO,Retail,160,22-11-2022,Indonesia
+Movidesk,Support,118,22-11-2022,Brazil
+Trax,Retail,80,22-11-2022,Singapore
+Flash Coffee,Food,,22-11-2022,Singapore
+Natera,Healthcare,,22-11-2022,United States
+Rapyd,Finance,,22-11-2022,Israel
+Reynen Court,Legal,,22-11-2022,Netherlands
+Jumia,Retail,900,21-11-2022,Nigeria
+Kitopi,Food,93,21-11-2022,United States
+Devo,Security,,21-11-2022,United States
+GloriFi,Finance,,21-11-2022,United States
+Zomato,Food,100,19-11-2022,India
+Carvana,Transportation,1500,18-11-2022,United States
+Nuro,Transportation,300,18-11-2022,United States
+Synthego,Healthcare,105,18-11-2022,United States
+Splyt,Transportation,57,18-11-2022,United Kingdom
+Capitolis,Finance,,18-11-2022,United States
+Kavak,Transportation,,18-11-2022,Brazil
+Metaplex,Crypto,,18-11-2022,United States
+Ruangguru,Education,,18-11-2022,Indonesia
+StoryBlocks,Media,,18-11-2022,United States
+Unchained Capital,Crypto,,18-11-2022,United States
+Roku,Media,200,17-11-2022,United States
+Orchard,Real Estate,180,17-11-2022,United States
+Homepoint,Real Estate,113,17-11-2022,United States
+Juni,Finance,72,17-11-2022,Sweden
+Chili Piper,Sales,58,17-11-2022,United States
+Capitolis,Finance,37,17-11-2022,United States
+TealBook,Other,34,17-11-2022,Canada
+Koho,Finance,15,17-11-2022,Canada
+&Open,Marketing,9,17-11-2022,Ireland
+Kandji,Other,,17-11-2022,United States
+Morning Brew,Media,,17-11-2022,United States
+Symend,Other,,17-11-2022,Canada
+Amazon,Retail,10000,16-11-2022,United States
+Cisco,Infrastructure,4100,16-11-2022,United States
+Twiga,Food,211,16-11-2022,Kenya
+Wayflyer,Marketing,200,16-11-2022,Ireland
+Similarweb,Other,120,16-11-2022,United States
+Salsify,Retail,90,16-11-2022,United States
+Lokalise,Other,76,16-11-2022,United States
+Yotpo,Marketing,70,16-11-2022,United States
+Pear Therapeutics,Healthcare,59,16-11-2022,United States
+D2L,Education,,16-11-2022,Canada
+Dance,Transportation,,16-11-2022,Germany
+Homeward,Real Estate,,16-11-2022,United States
+Hopin,Other,,16-11-2022,United Kingdom
+Infogrid,Other,,16-11-2022,United Kingdom
+Kite,Product,,16-11-2022,United States
+UiPath,Data,241,15-11-2022,United States
+Asana,Other,180,15-11-2022,United States
+OwnBackup,Security,170,15-11-2022,United States
+Deliveroo Australia,Food,120,15-11-2022,Australia
+Productboard,Product,100,15-11-2022,United States
+Properly,Real Estate,71,15-11-2022,Canada
+Protocol,Media,60,15-11-2022,United States
+Jimdo,Other,50,15-11-2022,Germany
+The Zebra,Finance,50,15-11-2022,United States
+Viber,Consumer,45,15-11-2022,Luxembourg
+CaptivateIQ,Sales,31,15-11-2022,United States
+Apollo Insurance,Finance,,15-11-2022,Canada
+Nirvana Money,Finance,,15-11-2022,United States
+Oatly,Food,,15-11-2022,Sweden
+OfferUp,Retail,,15-11-2022,United States
+Outside,Media,,15-11-2022,United States
+Rubicon Technologies,Other,,15-11-2022,United States
+Tencent,Consumer,,15-11-2022,China
+Typeform,Marketing,,15-11-2022,Spain
+Whispir,Other,,15-11-2022,Australia
+Illumina,Healthcare,500,14-11-2022,United States
+Sema4,Healthcare,500,14-11-2022,United States
+iFit,Fitness,300,14-11-2022,United States
+Ribbon,Real Estate,170,14-11-2022,United States
+Pipedrive,Sales,143,14-11-2022,Estonia
+Intercom,Support,124,14-11-2022,United States
+Science 37 ,Healthcare,90,14-11-2022,United States
+Pear Therapeutics,Healthcare,59,14-11-2022,United States
+Cardlytics,Marketing,51,14-11-2022,United States
+Cloudinary,Media,40,14-11-2022,United States
+Nestcoin,Crypto,30,14-11-2022,Nigeria
+Gokada,Transportation,20,14-11-2022,Nigeria
+Shopee,Food,,14-11-2022,Indonesia
+Tricida,Healthcare,,14-11-2022,United States
+Veev,Real Estate,100,11-11-2022,United States
+Forto,Logistics,60,11-11-2022,United States
+Chipax,Finance,,11-11-2022,Chile
+Juniper,Marketing,,11-11-2022,United States
+Offerpad,Real Estate,,11-11-2022,United States
+GoTo Group,Transportation,1300,10-11-2022,Indonesia
+Juul,Consumer,400,10-11-2022,United States
+Blend,Finance,100,10-11-2022,United States
+InfluxData,Data,65,10-11-2022,United States
+Coinbase,Crypto,60,10-11-2022,United States
+SoundHound,Other,45,10-11-2022,United States
+Wistia,Marketing,40,10-11-2022,United States
+Ocavu,Crypto,20,10-11-2022,United States
+Avast,Security,,10-11-2022,United States
+Reforge,Education,,10-11-2022,United States
+SendCloud,Logistics,,10-11-2022,United States
+Voly,Food,,10-11-2022,Australia
+Wavely,HR,,10-11-2022,United States
+ZenBusiness,Other,,10-11-2022,United States
+Meta,Consumer,11000,09-11-2022,United States
+Redfin,Real Estate,862,09-11-2022,United States
+Flyhomes,Real Estate,300,09-11-2022,United States
+AvantStay,Travel,144,09-11-2022,United States
+Root Insurance,Finance,137,09-11-2022,United States
+Liftoff,Marketing,130,09-11-2022,United States
+Cameo,Consumer,80,09-11-2022,United States
+Plum,Healthcare,36,09-11-2022,India
+Kabam,Consumer,35,09-11-2022,United States
+HighRadius,Finance,25,09-11-2022,India
+Namogoo,Marketing,25,09-11-2022,United States
+Amobee,Marketing,,09-11-2022,United States
+CloudFactory,Data,,09-11-2022,Kenya
+Coursera,Education,,09-11-2022,United States
+Faze Medicines,Healthcare,,09-11-2022,United States
+RingCentral,Other,,09-11-2022,United States
+Spotify,Media,,09-11-2022,Sweden
+EverBridge,Other,200,08-11-2022,United States
+Repertoire Immune Medicines,Healthcare,65,08-11-2022,United States
+Astra,Aerospace,,08-11-2022,United States
+Beat,Transportation,,08-11-2022,Greece
+NanoString,Healthcare,,08-11-2022,United States
+SADA,Other,,08-11-2022,United States
+Salesforce,Sales,1000,07-11-2022,United States
+Unacademy,Education,350,07-11-2022,India
+Zendesk,Support,350,07-11-2022,United States
+Dock,Finance,190,07-11-2022,Brazil
+Code42,Security,,07-11-2022,United States
+Domino Data Lab,Data,,07-11-2022,United States
+Varonis,Security,110,06-11-2022,United States
+Brainly,Education,25,06-11-2022,Poland
+Practically,Education,,06-11-2022,India
+Twitter,Consumer,3700,04-11-2022,United States
+Udaan,Retail,350,04-11-2022,India
+Planetly,Other,200,04-11-2022,Germany
+KoinWorks,Finance,70,04-11-2022,Indonesia
+Exodus,Crypto,59,04-11-2022,United States
+Benitago Group,Retail,,04-11-2022,United States
+Mythical Games,Crypto,,04-11-2022,United States
+Stripe,Finance,1000,03-11-2022,United States
+Lyft,Transportation,700,03-11-2022,United States
+LendingTree,Finance,200,03-11-2022,United States
+Pleo,Finance,150,03-11-2022,United States
+Delivery Hero,Food,100,03-11-2022,Germany
+Shippo,Logistics,60,03-11-2022,United States
+Affirm,Finance,,03-11-2022,United States
+CloudKitchens,Real Estate,,03-11-2022,United States
+LiveRamp,Marketing,,03-11-2022,United States
+Provi,Food,,03-11-2022,United States
+Rubius,Healthcare,,03-11-2022,United States
+Snapdocs,Real Estate,,03-11-2022,United States
+Studio,Education,,03-11-2022,United States
+Opendoor,Real Estate,550,02-11-2022,United States
+Chime,Finance,156,02-11-2022,United States
+Chargebee,Finance,142,02-11-2022,United States
+Dapper Labs,Crypto,134,02-11-2022,United States
+Checkmarx,Security,100,02-11-2022,Israel
+Smava,Finance,100,02-11-2022,Germany
+Iron Ox,Food,50,02-11-2022,United States
+Digital Currency Gruop,Crypto,10,02-11-2022,United States
+BitMEX,Crypto,,02-11-2022,Seychelles
+Signicat,Security,,02-11-2022,Norway
+Argo AI,Transportation,259,01-11-2022,United States
+Booking.com,Travel,226,01-11-2022,United States
+Oracle,Other,200,01-11-2022,United States
+Upstart,Finance,140,01-11-2022,United States
+Gem,Recruiting,100,01-11-2022,United States
+Oda,Food,70,01-11-2022,Sweden
+Oda,Food,70,01-11-2022,Norway
+Oda,Food,70,01-11-2022,Norway
+Hootsuite,Marketing,50,01-11-2022,Canada
+Drop,Marketing,24,01-11-2022,Canada
+Tapps Games,Consumer,10,01-11-2022,Brazil
+Brightline,Healthcare,,01-11-2022,United States
+Help Scout,Support,,01-11-2022,United States
+Kry,Healthcare,300,31-10-2022,Sweden
+Notarize,Legal,60,31-10-2022,United States
+EquityZen,Finance,30,31-10-2022,United States
+Equitybee,Finance,25,31-10-2022,United States
+Dukaan,Retail,23,31-10-2022,India
+Doubtnut,Education,,31-10-2022,India
+Amazon,Retail,150,28-10-2022,United States
+Fifth Season,Food,100,28-10-2022,United States
+Advata,Healthcare,32,28-10-2022,United States
+Springlane,Food,,28-10-2022,Germany
+RenoRun,Construction,210,27-10-2022,Canada
+Recharge,Finance,84,27-10-2022,United States
+Lattice,HR,13,27-10-2022,United States
+GoNuts,Media,,27-10-2022,India
+Spreetail,Retail,,27-10-2022,United States
+Seagate,Hardware,3000,26-10-2022,United States
+MindBody,Fitness,400,26-10-2022,United States
+Zillow,Real Estate,300,26-10-2022,United States
+Cybereason,Security,200,26-10-2022,United States
+Argo AI,Transportation,173,26-10-2022,United States
+GoFundMe,Finance,94,26-10-2022,United States
+Carbon,Hardware,,26-10-2022,United States
+Fundbox,Finance,150,25-10-2022,United States
+Embroker,Finance,30,25-10-2022,United States
+Vee,HR,17,25-10-2022,Israel
+Callisto Media,Media,,25-10-2022,United States
+Convoy,Logistics,,25-10-2022,United States
+Philips,Healthcare,4000,24-10-2022,Netherlands
+Cerebral,Healthcare,400,24-10-2022,United States
+Snyk,Security,198,24-10-2022,United States
+McMakler,Real Estate,100,24-10-2022,Germany
+Unico,Other,50,24-10-2022,Brazil
+OrCam,Healthcare,62,23-10-2022,Israel
+Antidote Health,Healthcare,23,23-10-2022,Israel
+Khoros,Sales,120,21-10-2022,United States
+F5,Security,100,21-10-2022,United States
+Elinvar,Finance,43,21-10-2022,Germany
+Synapsica,Healthcare,30,21-10-2022,India
+Volta,Transportation,,21-10-2022,United States
+Hotmart,Marketing,227,20-10-2022,Brazil
+Zeus Living,Real Estate,64,20-10-2022,United States
+Loom,Product,23,20-10-2022,United States
+Sales Boomerang,Sales,20,20-10-2022,United States
+Arrival,Transportation,,20-10-2022,United Kingdom
+Roofstock,Real Estate,,20-10-2022,United States
+Starry,Other,,20-10-2022,United States
+Gopuff,Food,250,19-10-2022,United States
+AtoB,Finance,32,19-10-2022,United States
+InfoSum,Security,20,19-10-2022,United Kingdom
+Clever Real Estate,Real Estate,,19-10-2022,United States
+Collibra,Data,,19-10-2022,Belgium
+Side,Real Estate,,19-10-2022,United States
+Faire,Retail,84,18-10-2022,United States
+Leafly,Retail,56,18-10-2022,United States
+Ada Health,Healthcare,50,17-10-2022,Germany
+Tiendanube,Marketing,50,17-10-2022,Argentina
+Microsoft,Other,,17-10-2022,United States
+Nuri,Crypto,,17-10-2022,Germany
+Flipboard,Media,24,16-10-2022,United States
+Huawei,Hardware,,16-10-2022,China
+Clear Capital,Real Estate,378,14-10-2022,United States
+Beyond Meat,Food,200,14-10-2022,United States
+Beyond Meat,Food,200,14-10-2022,United States
+Flux Systems,Finance,,14-10-2022,United Kingdom
+Qin1,Education,,14-10-2022,India
+Salesforce,Sales,90,13-10-2022,United States
+Playdots,Consumer,65,13-10-2022,United States
+ExtraHop,Security,,13-10-2022,United States
+Byju's,Education,2500,12-10-2022,India
+6sense,Sales,150,12-10-2022,United States
+Sinch,Other,150,12-10-2022,Sweden
+FrontRow,Education,130,12-10-2022,India
+Noom,Healthcare,500,11-10-2022,United States
+MX,Finance,200,11-10-2022,United States
+Brex,Finance,136,11-10-2022,United States
+Pacaso,Real Estate,100,11-10-2022,United States
+Sketch,Other,80,11-10-2022,Netherlands
+Udacity,Education,55,11-10-2022,United States
+Linkfire,Marketing,35,11-10-2022,Denmark
+Emitwise,Energy,,11-10-2022,United Kingdom
+GSR,Crypto,,11-10-2022,Hong Kong
+VanHack,HR,,11-10-2022,United States
+HelloFresh,Food,611,10-10-2022,United States
+Momentive,Marketing,180,10-10-2022,United States
+Pavilion Data,Infrastructure,96,10-10-2022,United States
+Redesign Health,Healthcare,67,10-10-2022,United States
+Nyriad,Infrastructure,,10-10-2022,United States
+Collage.com,Retail,,09-10-2022,United States
+BioMarin,Healthcare,120,07-10-2022,United States
+Rev.com,Data,85,07-10-2022,United States
+Crypto.com,Crypto,2000,06-10-2022,Singapore
+Peloton,Fitness,500,06-10-2022,United States
+Landing,Real Estate,110,06-10-2022,United States
+Turnitin,Education,51,06-10-2022,United States
+Impossible Foods,Food,50,06-10-2022,United States
+Atome,Finance,,06-10-2022,Singapore
+First AML,Finance,,06-10-2022,New Zealand
+Foresight Insurance,Finance,,06-10-2022,United States
+Spotify,Media,,06-10-2022,Sweden
+Built In,Recruiting,50,05-10-2022,United States
+TwinStrand,Healthcare,,05-10-2022,United States
+8x8,Support,200,04-10-2022,United States
+Zoomo,Transportation,65,04-10-2022,Australia
+Homie,Real Estate,40,04-10-2022,United States
+Fivetran,Data,,04-10-2022,United States
+Xendit,Finance,,04-10-2022,Indonesia
+ActiveCampaign,Marketing,,03-10-2022,United States
+Tempo,Fitness,,03-10-2022,United States
+WazirX,Crypto,60,02-10-2022,India
+Spin,Transportation,78,30-09-2022,United States
+Carsome,Transportation,,30-09-2022,Malaysia
+Pastel,Food,,30-09-2022,United States
+Truepill,Healthcare,,30-09-2022,United States
+Westwing,Retail,125,29-09-2022,Germany
+Mux,Infrastructure,40,29-09-2022,United States
+Solarisbank,Finance,,29-09-2022,Germany
+Zenjob,HR,,29-09-2022,Germany
+DocuSign,Sales,671,28-09-2022,United States
+Front,Support,,28-09-2022,United States
+Volta,Transportation,,28-09-2022,United States
+Divvy Homes,Real Estate,40,27-09-2022,United States
+Graphcore,Data,,27-09-2022,United Kingdom
+Instacart,Food,,24-09-2022,United States
+Konfio,Finance,180,23-09-2022,United States
+Moss,Finance,70,23-09-2022,Germany
+Foxtrot,Food,26,23-09-2022,United States
+Truiloo,Security,24,23-09-2022,Canada
+Pesto,Other,,23-09-2022,United States
+NYDIG,Crypto,110,22-09-2022,United States
+Klarna,Finance,100,22-09-2022,Sweden
+Made.com,Retail,,22-09-2022,United Kingdom
+Kitty Hawk,Aerospace,100,21-09-2022,United States
+Candidate Labs,HR,,21-09-2022,United States
+Compass,Real Estate,271,20-09-2022,United States
+Curative,Healthcare,109,20-09-2022,United States
+Ada,Support,78,20-09-2022,Canada
+99,Transportation,75,20-09-2022,Brazil
+Ouster,Transportation,,20-09-2022,United States
+Zappos,Retail,,20-09-2022,United States
+Ola,Transportation,200,19-09-2022,India
+Vesalius Therapeutics,Healthcare,29,19-09-2022,United States
+VideoAmp,Marketing,,19-09-2022,United States
+Shopee,Food,,18-09-2022,Indonesia
+Clear,Finance,190,16-09-2022,India
+TrueLayer,Finance,40,16-09-2022,United States
+LivePerson,Support,193,15-09-2022,United States
+Acast,Media,70,15-09-2022,Sweden
+WorkRamp,HR,35,15-09-2022,United States
+DayTwo,Healthcare,,15-09-2022,United States
+NextRoll,Marketing,,15-09-2022,United States
+Twilio,Other,800,14-09-2022,United States
+Pitch,Marketing,59,14-09-2022,Germany
+Infarm,Other,50,14-09-2022,Germany
+Netflix,Media,30,14-09-2022,United States
+Bitrise,Infrastructure,,14-09-2022,Hungary
+Rubius,Healthcare,160,13-09-2022,United States
+Checkout.com,Finance,100,13-09-2022,United Kingdom
+Taboola,Marketing,100,13-09-2022,United States
+Patreon,Media,80,13-09-2022,United States
+FullStory,Marketing,,13-09-2022,United States
+Propzy,Real Estate,,13-09-2022,Vietnam
+Quicko,Transportation,60,12-09-2022,Brazil
+Mode Analytics,Data,25,12-09-2022,United States
+Compete,HR,11,12-09-2022,Israel
+Karbon,Other,,12-09-2022,United States
+Rent the Runway,Retail,,12-09-2022,United States
+Sama,Data,,12-09-2022,United States
+SkipTheDishes,Food,350,09-09-2022,Canada
+Brighte,Energy,58,09-09-2022,Australia
+Patreon,Media,5,09-09-2022,United States
+Amber Group,Crypto,,09-09-2022,Hong Kong
+Capiter,Finance,,09-09-2022,Egypt
+CommonBond,Finance,,09-09-2022,United States
+DreamBox Learning,Education,,09-09-2022,United States
+Flowhub,Retail,,09-09-2022,United States
+Lido Learning,Education,,09-09-2022,India
+GoStudent,Education,200,08-09-2022,Austria
+Pomelo Fashion,Retail,55,08-09-2022,Thailand
+Genome Medical,Healthcare,23,08-09-2022,United States
+BigBear.ai,Data,,08-09-2022,United States
+Realtor.com,Real Estate,,08-09-2022,United States
+Simple Feast,Food,150,07-09-2022,Denmark
+Foodpanda,Food,60,07-09-2022,Singapore
+Uber,Transportation,60,07-09-2022,Lithuania
+Rupeek,Finance,50,07-09-2022,India
+Intercom,Support,49,07-09-2022,United States
+Pendo,Product,45,07-09-2022,United States
+Demandbase,Sales,27,07-09-2022,United States
+Firebolt,Data,,07-09-2022,Israel
+Medly,Healthcare,,07-09-2022,United States
+Xsight Labs,Other,,07-09-2022,Israel
+Brave Care,Healthcare,40,06-09-2022,United States
+Lawgeex,Legal,30,06-09-2022,Israel
+Juniper Square,Real Estate,,06-09-2022,United States
+Medium,Media,,06-09-2022,United States
+Kuda,Finance,23,02-09-2022,Nigeria
+Alerzo,Retail,,02-09-2022,Nigeria
+Sea,Consumer,,02-09-2022,Singapore
+2TM,Crypto,100,01-09-2022,Brazil
+Innovaccer,Healthcare,90,01-09-2022,United States
+Shopify,Retail,70,01-09-2022,Canada
+Urban Sports Club,Fitness,55,01-09-2022,Germany
+Hedvig,Finance,12,01-09-2022,Sweden
+Snap,Consumer,1280,31-08-2022,United States
+GoodRx,Healthcare,140,31-08-2022,United States
+Smava,Finance,100,31-08-2022,Germany
+Hippo Insurance,Finance,70,31-08-2022,United States
+Clari,Sales,45,31-08-2022,United States
+Koo,Consumer,40,31-08-2022,India
+TCR2,Healthcare,30,31-08-2022,United States
+Apartment List,Real Estate,29,31-08-2022,United States
+Artnight,Retail,26,31-08-2022,Germany
+Snagajob,HR,,31-08-2022,United States
+The Wing,Real Estate,,31-08-2022,United States
+Viamo,Other,,31-08-2022,Ghana
+Electric,Other,81,30-08-2022,United States
+Immersive Labs,Security,38,30-08-2022,United Kingdom
+Nate,Retail,30,30-08-2022,United States
+Meesho,Retail,300,29-08-2022,India
+54gene,Healthcare,95,29-08-2022,United States
+Fungible,Crypto,,29-08-2022,United States
+Skillz,Consumer,,29-08-2022,United States
+Otonomo,Transportation,,28-08-2022,Israel
+Zymergen,Other,80,26-08-2022,United States
+Okta,Security,24,26-08-2022,United States
+Argyle,Finance,20,26-08-2022,United States
+Better.com,Real Estate,,26-08-2022,United States
+FreshDirect,Food,40,25-08-2022,United States
+Loja Integrada,Retail,25,25-08-2022,Brazil
+Impact.com,Marketing,,25-08-2022,United States
+ShipBob,Logistics,,25-08-2022,United States
+Reali,Real Estate,140,24-08-2022,United States
+Loop,Finance,15,24-08-2022,United States
+Pix,Food,,24-08-2022,United States
+Tier Mobility,Transportation,180,23-08-2022,Germany
+Packable,Retail,138,23-08-2022,United States
+Q4,Other,50,23-08-2022,Canada
+Skedulo,HR,31,23-08-2022,United States
+Plato,HR,29,23-08-2022,United States
+DataRobot,Data,,23-08-2022,United States
+Kogan,Retail,,23-08-2022,Australia
+Skillshare,Education,,23-08-2022,United States
+Mr. Yum,Food,,22-08-2022,United States
+ShopX,Retail,,22-08-2022,India
+NSO,Security,100,21-08-2022,Israel
+Tufin,Security,55,21-08-2022,United States
+Amperity,Marketing,13,20-08-2022,United States
+Wayfair,Retail,870,19-08-2022,United States
+Stripe,Finance,50,19-08-2022,United States
+Hodlnaut,Crypto,40,19-08-2022,Singapore
+New Relic,Infrastructure,110,18-08-2022,United States
+Wheel,Healthcare,35,18-08-2022,United States
+Petal,Finance,,18-08-2022,United States
+Thirty Madison,Healthcare,,18-08-2022,United States
+Vendasta,Marketing,,18-08-2022,Canada
+Malwarebytes,Security,125,17-08-2022,United States
+Fluke,Other,83,17-08-2022,Brazil
+Swyftx,Crypto,74,17-08-2022,Australia
+Tempo Automation,Other,54,17-08-2022,United States
+Genesis,Crypto,52,17-08-2022,United States
+Warren,Finance,50,17-08-2022,Brazil
+AlayaCare,Healthcare,80,16-08-2022,Canada
+Pliops,Data,12,16-08-2022,Israel
+Woven,HR,5,16-08-2022,United States
+Crypto.com,Crypto,,16-08-2022,Singapore
+Edmodo,Education,,16-08-2022,United States
+Snapdocs,Real Estate,,16-08-2022,United States
+Updater,Other,,16-08-2022,United States
+Sema4,Healthcare,250,15-08-2022,United States
+Blend,Finance,220,15-08-2022,United States
+ContraFect,Healthcare,16,15-08-2022,United States
+ThredUp,Retail,,15-08-2022,United States
+Anywell,Real Estate,11,14-08-2022,Israel
+Almanac,Other,,13-08-2022,United States
+Peloton,Fitness,784,12-08-2022,United States
+Core Scientific,Crypto,,12-08-2022,United States
+Orbit,Other,,12-08-2022,United States
+Truepill,Healthcare,175,11-08-2022,United States
+Calm,Healthcare,90,11-08-2022,United States
+FourKites,Logistics,60,11-08-2022,United States
+Marketforce,Retail,54,11-08-2022,Kenya
+Betterfly,Healthcare,30,11-08-2022,Chile
+Expert360,Recruiting,7,11-08-2022,Australia
+Guidewire,Finance,,11-08-2022,United States
+Trybe,Education,47,10-08-2022,Brazil
+Permutive,Marketing,30,10-08-2022,United Kingdom
+Homeward,Real Estate,,10-08-2022,United States
+Pollen,Marketing,,10-08-2022,United Kingdom
+Vedanta Biosciences,Healthcare,,10-08-2022,United States
+GoHealth,Healthcare,800,09-08-2022,United States
+Hootsuite,Marketing,400,09-08-2022,Canada
+Nutanix,Infrastructure,270,09-08-2022,United States
+Quanterix,Healthcare,130,09-08-2022,United States
+Wix,Marketing,100,09-08-2022,Israel
+MadeiraMadeira,Retail,60,09-08-2022,Brazil
+Melio,Finance,60,09-08-2022,United States
+Linktree,Consumer,50,09-08-2022,Australia
+Shogun,Retail,48,09-08-2022,United States
+Absci,Healthcare,40,09-08-2022,United States
+Dooly,Sales,12,09-08-2022,Canada
+Berkeley Lights,Healthcare,,09-08-2022,United States
+DailyPay,Finance,,09-08-2022,United States
+Haus,Food,,09-08-2022,United States
+Kaltura,Media,,09-08-2022,United States
+Shift,Transportation,,09-08-2022,United States
+Sweetgreen,Food,,09-08-2022,United States
+Groupon,Retail,500,08-08-2022,United States
+Loggi,Logistics,500,08-08-2022,Brazil
+Vroom,Transportation,337,08-08-2022,United States
+Warby Parker,Consumer,63,08-08-2022,United States
+Labelbox,Data,36,08-08-2022,United States
+Perion,Marketing,20,08-08-2022,Israel
+Daily Harvest,Food,,08-08-2022,United States
+DataRobot,Data,,08-08-2022,United States
+iRobot,Consumer,140,05-08-2022,United States
+Mejuri,Retail,50,05-08-2022,Canada
+Uberflip,Marketing,31,05-08-2022,Canada
+Slync,Logistics,,05-08-2022,United States
+Talkdesk,Support,,05-08-2022,United States
+Doma,Finance,250,04-08-2022,United States
+Article,Retail,216,04-08-2022,Canada
+Jam City,Consumer,200,04-08-2022,United States
+10X Genomics,Healthcare,100,04-08-2022,United States
+LEAD,Education,80,04-08-2022,India
+Zendesk,Support,80,04-08-2022,United States
+On Deck,Education,73,04-08-2022,United States
+RenoRun,Construction,70,04-08-2022,Canada
+RingCentral,Support,50,04-08-2022,United States
+Medly,Healthcare,,04-08-2022,United States
+Nomad,Finance,,04-08-2022,Brazil
+StubHub,Consumer,,04-08-2022,United States
+Weedmaps,Other,,04-08-2022,United States
+Zenius,Education,,04-08-2022,Indonesia
+Healthcare.com,Healthcare,149,03-08-2022,United States
+Unbounce,Marketing,47,03-08-2022,Canada
+Beyond Meat,Food,40,03-08-2022,United States
+The Org,HR,13,03-08-2022,United States
+CarDekho,Transportation,,03-08-2022,India
+Puppet,Infrastructure,,03-08-2022,United States
+SoundCloud,Consumer,,03-08-2022,Germany
+Talkwalker,Marketing,,03-08-2022,Luxembourg
+Robinhood,Finance,713,02-08-2022,United States
+Latch,Security,115,02-08-2022,United States
+Vedantu,Education,100,02-08-2022,India
+Seegrid,Logistics,90,02-08-2022,United States
+Nylas,Product,80,02-08-2022,United States
+Outreach,Sales,60,02-08-2022,United States
+Sendy,Logistics,54,02-08-2022,Kenya
+The Predictive Index,HR,40,02-08-2022,United States
+Sendy,Logistics,30,02-08-2022,Kenya
+Stedi,Product,23,02-08-2022,United States
+Glossier,Retail,19,02-08-2022,United States
+Butterfly Network,Healthcare,,02-08-2022,United States
+FuboTV,Media,,02-08-2022,United States
+Hash,Finance,58,01-08-2022,Brazil
+Classkick,Education,,01-08-2022,United States
+DeHaat,Food,,01-08-2022,India
+OnlyFans,Media,,01-08-2022,United Kingdom
+Oracle,Other,,01-08-2022,United States
+Perceptive Automata,Transportation,,01-08-2022,United States
+Whereby,Other,,01-08-2022,Norway
+Metigy,Marketing,75,31-07-2022,Australia
+Vee,HR,16,31-07-2022,Israel
+Gatherly,Marketing,,31-07-2022,United States
+Ola,Transportation,1000,29-07-2022,India
+Clearco,Finance,125,29-07-2022,Canada
+Imperfect Foods,Food,50,29-07-2022,United States
+Shelf Engine,Food,43,29-07-2022,United States
+Quantcast,Marketing,40,29-07-2022,United States
+Sherpa,Travel,22,29-07-2022,Canada
+CoinFLEX,Crypto,,29-07-2022,Seychelles
+MissFresh,Food,,29-07-2022,China
+Yabonza,Real Estate,,29-07-2022,Australia
+Ribbon,Real Estate,136,28-07-2022,United States
+Career Karma,Education,60,28-07-2022,United States
+Metromile,Finance,60,28-07-2022,United States
+Laybuy,Finance,45,28-07-2022,New Zealand
+Allbirds,Retail,23,28-07-2022,United States
+TextNow,Consumer,22,28-07-2022,Canada
+2U,Education,,28-07-2022,United States
+Bikayi,Retail,,28-07-2022,India
+Brainbase,Sales,,28-07-2022,United States
+Change.org,Other,,28-07-2022,United States
+Tapas Media,Media,,28-07-2022,United States
+Turntide,Energy,,28-07-2022,United States
+Rivian,Transportation,840,27-07-2022,United States
+Vox Media,Media,39,27-07-2022,United States
+Coinsquare,Crypto,30,27-07-2022,Canada
+Skai,Marketing,30,27-07-2022,Israel
+Shopify,Retail,1000,26-07-2022,Canada
+McMakler,Real Estate,90,26-07-2022,Germany
+Fiverr,Other,60,26-07-2022,Israel
+InDebted,Finance,40,26-07-2022,Australia
+Outbrain,Marketing,38,26-07-2022,United States
+Dover,Recruiting,23,26-07-2022,United States
+Immutable,Crypto,20,26-07-2022,Australia
+Zymergen,Other,80,25-07-2022,United States
+Pear Therapeutics ,Healthcare,25,25-07-2022,United States
+ Included Health,Healthcare,,25-07-2022,United States
+Soluto,Support,120,24-07-2022,Israel
+Eucalyptus,Healthcare,50,22-07-2022,United States
+Workstream,HR,45,22-07-2022,United States
+Quanto,Finance,28,22-07-2022,Brazil
+Clarify Health,Healthcare,15,22-07-2022,United States
+Arete,Security,,22-07-2022,United States
+Boosted Commerce,Retail,,22-07-2022,United States
+Owlet,Healthcare,,22-07-2022,United States
+People.ai,Sales,,22-07-2022,United States
+Wizeline,Product,,22-07-2022,United States
+Blockchain.com,Crypto,150,21-07-2022,United Kingdom
+Callisto Media,Media,140,21-07-2022,United States
+AppGate,Security,130,21-07-2022,United States
+WHOOP,Fitness,95,21-07-2022,United States
+Rad Power Bikes,Transportation,63,21-07-2022,United States
+Lunchbox,Food,60,21-07-2022,United States
+RealSelf,Healthcare,11,21-07-2022,United States
+98point6,Healthcare,,21-07-2022,United States
+Catalyst,Support,,21-07-2022,United States
+InVision,Product,,21-07-2022,United States
+Mural,Product,,21-07-2022,United States
+Smarsh,Other,,21-07-2022,United States
+Just Eat Takeaway,Food,390,20-07-2022,Netherlands
+Flyhomes,Real Estate,200,20-07-2022,United States
+Varo,Finance,75,20-07-2022,United States
+BlueStacks,Other,60,20-07-2022,United States
+Lyft,Transportation,60,20-07-2022,United States
+Introhive,Sales,57,20-07-2022,Canada
+Zencity,Other,30,20-07-2022,Israel
+Splice,Media,23,20-07-2022,United States
+Forma.ai,Sales,15,20-07-2022,Canada
+Arc,HR,13,20-07-2022,United States
+Invitae,Healthcare,1000,19-07-2022,United States
+Olive,Healthcare,450,19-07-2022,United States
+M1,Finance,38,19-07-2022,United States
+SellerX,Retail,28,19-07-2022,Germany
+Stint,HR,28,19-07-2022,United Kingdom
+Capsule,Healthcare,,19-07-2022,United States
+PACT Pharma,Healthcare,94,18-07-2022,United States
+Gemini,Crypto,68,18-07-2022,United States
+Lusha,Marketing,30,18-07-2022,United States
+Elemy,Healthcare,,18-07-2022,United States
+Freshly,Food,,18-07-2022,United States
+Hydrow,Fitness,,18-07-2022,United States
+TikTok,Consumer,,18-07-2022,United States
+Vimeo,Consumer,,18-07-2022,United States
+Bright Money,Finance,100,15-07-2022,India
+Project44,Logistics,63,15-07-2022,United States
+Heroes,Retail,24,15-07-2022,United States
+Aspire,Marketing,23,15-07-2022,United States
+StyleSeat,Consumer,,15-07-2022,United States
+Zego,Finance,85,14-07-2022,United Kingdom
+The Mom Project,HR,54,14-07-2022,United States
+Unstoppable Domains,Crypto,42,14-07-2022,United States
+Kiavi,Real Estate,39,14-07-2022,United States
+Alto Pharmacy,Healthcare,,14-07-2022,United States
+Cosuno,Construction,,14-07-2022,Germany
+OpenSea,Crypto,,14-07-2022,United States
+Wave,Finance,300,13-07-2022,Senegal
+Tonal,Fitness,262,13-07-2022,United States
+Fabric,Logistics,120,13-07-2022,United States
+Bryter,Product,100,13-07-2022,Germany
+ChowNow,Food,100,13-07-2022,United States
+Involves,Retail,70,13-07-2022,Brazil
+100 Thieves,Consumer,12,13-07-2022,United States
+Nuro,Transportation,7,13-07-2022,United States
+Arrival,Transportation,,13-07-2022,United Kingdom
+CircleUp,Finance,,13-07-2022,United States
+Papa,Other,,13-07-2022,United States
+Gopuff,Food,1500,12-07-2022,United States
+Fraazo,Food,150,12-07-2022,India
+Babylon,Healthcare,100,12-07-2022,United Kingdom
+Hubilo,Marketing,45,12-07-2022,United States
+Airlift,Logistics,,12-07-2022,Pakistan
+Microsoft,Other,,12-07-2022,United States
+Spring,Retail,,12-07-2022,United States
+Hopin,Other,242,11-07-2022,United Kingdom
+Alice,Healthcare,63,11-07-2022,Brazil
+SundaySky,Marketing,24,11-07-2022,United States
+Apeel Sciences,Food,,11-07-2022,United States
+Forward,Healthcare,,11-07-2022,United States
+Ignite,Crypto,,11-07-2022,United States
+Nextbite,Food,,09-07-2022,United States
+PuduTech,Other,1500,08-07-2022,China
+Butler Hospitality,Food,1000,08-07-2022,United States
+Calibrate,Healthcare,156,08-07-2022,United States
+NextRoll,Marketing,,08-07-2022,United States
+Argo AI,Transportation,150,07-07-2022,United States
+Next Insurance,Finance,150,07-07-2022,United States
+Adwerx,Marketing,40,07-07-2022,United States
+Emotive,Marketing,30,07-07-2022,United States
+Cedar,Healthcare,,07-07-2022,United States
+Twitter,Consumer,,07-07-2022,United States
+Remote,HR,100,06-07-2022,United States
+Shopify,Retail,50,06-07-2022,Canada
+Anodot,Data,35,06-07-2022,United States
+SQream,Data,30,06-07-2022,United States
+Anodot,Data,15,06-07-2022,United States
+Motif Foodworks,Food,,06-07-2022,United States
+Loft,Real Estate,384,05-07-2022,Brazil
+Bizzabo,Marketing,120,05-07-2022,United States
+eToro,Finance,100,05-07-2022,Israel
+Verbit,Data,80,05-07-2022,United States
+Outschool,Education,31,05-07-2022,United States
+Bullish,Crypto,30,05-07-2022,Hong Kong
+Transmit Security,Security,27,05-07-2022,United States
+Thimble,Finance,20,05-07-2022,United States
+Syte,Retail,13,05-07-2022,Israel
+Lightricks,Consumer,80,04-07-2022,Israel
+Chessable,Consumer,29,04-07-2022,United Kingdom
+Sendle,Logistics,27,04-07-2022,Australia
+Lendis,Other,18,04-07-2022,Germany
+Airtasker,Consumer,,04-07-2022,Australia
+Gorillas,Food,540,03-07-2022,Germany
+Celsius,Crypto,150,03-07-2022,United States
+LetsGetChecked,Healthcare,,02-07-2022,United States
+Perx Health,Healthcare,,02-07-2022,Australia
+Zepto,Finance,,02-07-2022,Australia
+WanderJaunt,Travel,85,01-07-2022,United States
+Canoo,Transportation,58,01-07-2022,United States
+Bamboo Health,Healthcare,52,01-07-2022,United States
+Teleport,Infrastructure,15,01-07-2022,United States
+Remesh,Support,,01-07-2022,United States
+Enjoy,Retail,400,30-06-2022,United States
+Crejo.Fun,Education,170,30-06-2022,India
+Stash Financial,Finance,40,30-06-2022,United States
+Nate,Retail,30,30-06-2022,United States
+Snyk,Security,30,30-06-2022,United States
+Stream,Product,20,30-06-2022,United States
+Finleap Connect,Finance,14,30-06-2022,Germany
+Abra,Crypto,12,30-06-2022,United States
+Gavelytics,Legal,,30-06-2022,United States
+Secfi,Finance,,30-06-2022,United States
+Sundae,Real Estate,,30-06-2022,United States
+Toppr,Education,350,29-06-2022,India
+Unity,Other,200,29-06-2022,United States
+Niantic,Consumer,85,29-06-2022,United States
+AvantStay,Travel,80,29-06-2022,United States
+Qumulo,Data,80,29-06-2022,United States
+Clutch,Transportation,76,29-06-2022,Canada
+Parallel Wireless,Infrastructure,60,29-06-2022,United States
+Oye Rickshaw,Transportation,40,29-06-2022,India
+Rows,Other,18,29-06-2022,Germany
+Baton,Transportation,16,29-06-2022,United States
+Substack,Media,13,29-06-2022,United States
+CommentSold,Retail,,29-06-2022,United States
+Degreed,Education,,29-06-2022,United States
+HomeLight,Real Estate,,29-06-2022,United States
+Modsy,Retail,,29-06-2022,United States
+Volt Bank,Finance,,29-06-2022,Australia
+Huobi,Crypto,300,28-06-2022,China
+WhiteHat Jr,Education,300,28-06-2022,India
+StockX,Retail,120,28-06-2022,United States
+Sidecar Health,Healthcare,110,28-06-2022,United States
+StockX,Retail,80,28-06-2022,United States
+Vezeeta,Healthcare,50,28-06-2022,United Arab Emirates
+Bright Machines,Data,30,28-06-2022,Israel
+HealthMatch,Healthcare,18,28-06-2022,Australia
+Booktopia,Retail,,28-06-2022,Australia
+Nova Benefits,Healthcare,,28-06-2022,India
+Una Brands,Retail,,28-06-2022,Singapore
+AppLovin,Marketing,300,27-06-2022,United States
+UiPath,Data,210,27-06-2022,United States
+Udaan,Retail,180,27-06-2022,India
+Cue,Healthcare,170,27-06-2022,United States
+Banxa,Crypto,70,27-06-2022,Australia
+SafeGraph,Data,27,27-06-2022,United States
+Amount,Finance,,27-06-2022,United States
+Postscript,Marketing,43,26-06-2022,United States
+Bitpanda,Crypto,270,24-06-2022,Austria
+Sunday,Finance,90,24-06-2022,United States
+Bestow,Finance,41,24-06-2022,United States
+Ethos Life,Finance,40,24-06-2022,United States
+Feather,Retail,,24-06-2022,United States
+Give Legacy,Healthcare,,24-06-2022,United States
+Netflix,Media,300,23-06-2022,United States
+Aura,Security,70,23-06-2022,United States
+Pipl,Security,22,23-06-2022,United States
+Vouch,Finance,15,23-06-2022,United States
+Voyage SMS,Marketing,8,23-06-2022,United States
+Esper,Other,,23-06-2022,United States
+Kune,Food,,23-06-2022,Kenya
+Mark43,Other,,23-06-2022,United States
+Orchard,Real Estate,,23-06-2022,United States
+Ro,Healthcare,,23-06-2022,United States
+StreamElements,Media,,23-06-2022,Israel
+MasterClass,Education,120,22-06-2022,United States
+IronNet,Security,90,22-06-2022,United States
+Bungalow,Real Estate,70,22-06-2022,United States
+IronNet,Security,55,22-06-2022,United States
+Sprinklr,Support,50,22-06-2022,United States
+Superpedestrian,Transportation,35,22-06-2022,United States
+Voi,Transportation,35,22-06-2022,United States
+Balto,Sales,30,22-06-2022,United States
+Ritual,Food,23,22-06-2022,Canada
+Mindgeek,Media,,22-06-2022,Luxembourg
+Voly,Food,,22-06-2022,Australia
+Ebanx,Finance,340,21-06-2022,Brazil
+TaskUs,Support,52,21-06-2022,United States
+Community,Marketing,40,21-06-2022,United States
+Sourcegraph,Product,24,21-06-2022,United States
+Frubana,Food,,21-06-2022,Colombia
+SuperLearn,Education,,21-06-2022,India
+Tray.io,Data,,21-06-2022,United States
+Bybit,Crypto,600,20-06-2022,Singapore
+SummerBio,Healthcare,101,20-06-2022,United States
+Trax,Retail,100,20-06-2022,Singapore
+Aqgromalin,Food,80,20-06-2022,India
+Bonsai,Retail,30,20-06-2022,Canada
+Brighte,Energy,30,20-06-2022,Australia
+Buzzer,Media,,20-06-2022,United States
+Bybit,Crypto,,20-06-2022,Singapore
+CityMall,Retail,191,19-06-2022,India
+BitOasis,Crypto,9,19-06-2022,United Arab Emirates
+Unacademy,Education,150,18-06-2022,India
+Bytedance,Consumer,150,17-06-2022,China
+Socure,Finance,69,17-06-2022,United States
+Finite State,Security,16,17-06-2022,United States
+JOKR,Food,50,16-06-2022,United States
+Zumper,Real Estate,45,16-06-2022,United States
+PharmEasy,Healthcare,40,16-06-2022,India
+Circulo Health,Healthcare,,16-06-2022,United States
+Swappie,Retail,250,15-06-2022,Finland
+Wealthsimple,Finance,159,15-06-2022,Canada
+Weee!,Food,150,15-06-2022,United States
+Notarize,Legal,110,15-06-2022,United States
+Elementor,Media,60,15-06-2022,Israel
+Tonkean,Other,23,15-06-2022,United States
+Airtame,Consumer,15,15-06-2022,Denmark
+OpenWeb,Media,14,15-06-2022,Israel
+Swyft,Logistics,10,15-06-2022,Canada
+Crehana,Education,,15-06-2022,Peru
+JetClosing,Real Estate,,15-06-2022,United States
+Coinbase,Crypto,1100,14-06-2022,United States
+Redfin,Real Estate,470,14-06-2022,United States
+Compass,Real Estate,450,14-06-2022,United States
+Sami,Healthcare,75,14-06-2022,Brazil
+Breathe,Healthcare,50,14-06-2022,India
+Hunty,HR,30,14-06-2022,Colombia
+TIFIN,Crypto,24,14-06-2022,United States
+Addi,Finance,,14-06-2022,Colombia
+Shopee,Food,,14-06-2022,Singapore
+BlockFi,Crypto,250,13-06-2022,United States
+Wave Sports and Entertainment,Media,56,13-06-2022,United States
+Studio,Education,33,13-06-2022,United States
+Automox,Infrastructure,,13-06-2022,United States
+Desktop Metal,Other,,13-06-2022,United States
+Crypto.com,Crypto,260,10-06-2022,Singapore
+FarEye,Logistics,250,10-06-2022,India
+Berlin Brands Group,Retail,100,10-06-2022,Germany
+Sanar,Healthcare,60,10-06-2022,Brazil
+Freetrade,Finance,45,10-06-2022,United Kingdom
+Albert,Finance,20,10-06-2022,United States
+Keepe,Real Estate,,10-06-2022,United States
+Liongard,Infrastructure,,10-06-2022,United States
+Ziroom,Real Estate,,10-06-2022,China
+OneTrust,Security,950,09-06-2022,United States
+Stitch Fix,Retail,330,09-06-2022,United States
+Daniel Wellington,Retail,200,09-06-2022,Sweden
+Convoy,Logistics,90,09-06-2022,United States
+Hologram,Infrastructure,80,09-06-2022,United States
+Boozt,Retail,70,09-06-2022,Sweden
+The Grommet,Retail,40,09-06-2022,United States
+Stashaway,Finance,31,09-06-2022,Singapore
+Preply,Education,26,09-06-2022,United States
+Jellysmack,Media,,09-06-2022,United States
+Starship,Transportation,,09-06-2022,United States
+Trade Republic,Finance,,09-06-2022,Germany
+Sonder,Travel,250,08-06-2022,United States
+Kavak,Transportation,150,08-06-2022,Brazil
+Truepill,Healthcare,150,08-06-2022,United States
+iPrice Group,Retail,50,08-06-2022,Malaysia
+Memmo,Consumer,,08-06-2022,Sweden
+Cazoo,Transportation,750,07-06-2022,United Kingdom
+Cazoo,Transportation,750,07-06-2022,United Kingdom
+Rupeek,Finance,180,07-06-2022,India
+Lummo,Marketing,150,07-06-2022,Indonesia
+Bird,Transportation,138,07-06-2022,United States
+ID.me,Security,130,07-06-2022,United States
+KiwiCo,Retail,40,07-06-2022,United States
+Bond,Finance,,07-06-2022,United States
+CyberCube,Finance,,07-06-2022,United States
+Propzy,Real Estate,,07-06-2022,Vietnam
+Clearco,Finance,60,06-06-2022,Canada
+Dutchie,Other,50,06-06-2022,United States
+Clearco,Finance,,06-06-2022,Ireland
+Deep Instinct,Security,,06-06-2022,United States
+Sendoso,Marketing,,06-06-2022,United States
+Eruditus,Education,40,04-06-2022,India
+Afterverse,Consumer,60,03-06-2022,Brazil
+Superhuman,Consumer,23,03-06-2022,United States
+Food52,Food,21,03-06-2022,United States
+5B Solar,Energy,,03-06-2022,Australia
+Clubhouse,Consumer,,03-06-2022,United States
+Tesla,Transportation,,03-06-2022,United States
+Carbon Health,Healthcare,250,02-06-2022,United States
+Favo,Food,170,02-06-2022,Brazil
+PolicyGenius,Finance,170,02-06-2022,United States
+Yojak,Construction,140,02-06-2022,India
+Envato,Marketing,100,02-06-2022,Australia
+Gemini,Crypto,100,02-06-2022,United States
+Stord,Logistics,59,02-06-2022,United States
+Gather,Consumer,30,02-06-2022,United States
+Shef,Food,29,02-06-2022,United States
+IRL,Consumer,25,02-06-2022,United States
+Esme Learning,Education,,02-06-2022,United States
+Kaodim,Consumer,,02-06-2022,United States
+Rain,Finance,,02-06-2022,Bahrain
+TomTom,Transportation,500,01-06-2022,Netherlands
+Cybereason,Security,100,01-06-2022,United States
+Udayy,Education,100,01-06-2022,India
+2TM,Crypto,90,01-06-2022,Brazil
+Curve,Finance,65,01-06-2022,United Kingdom
+Loom,Product,34,01-06-2022,United States
+Skillshare,Education,31,01-06-2022,United States
+Impala,Travel,30,01-06-2022,United Kingdom
+Eaze,Consumer,25,01-06-2022,United States
+Side,Real Estate,,01-06-2022,United States
+Truck It In,Logistics,,01-06-2022,Pakistan
+Playtika,Consumer,250,31-05-2022,Israel
+Replicated,Infrastructure,50,31-05-2022,United States
+Tomo,Finance,44,31-05-2022,United States
+Getta,Transportation,30,31-05-2022,Israel
+BookClub,Education,12,31-05-2022,United States
+Cerebral,Healthcare,,31-05-2022,United States
+SWVL,Transportation,400,30-05-2022,United Arab Emirates
+Mobile Premier League,Consumer,100,30-05-2022,India
+SumUp,Finance,100,30-05-2022,Brazil
+Tempus Ex,Data,,30-05-2022,United States
+FrontRow,Education,145,27-05-2022,India
+Daloopa,Data,40,27-05-2022,India
+Uncapped,Finance,29,27-05-2022,United Kingdom
+Akerna,Logistics,,27-05-2022,United States
+Terminus,Marketing,,27-05-2022,United States
+Terminus,Marketing,,27-05-2022,United States
+VTEX,Retail,200,26-05-2022,Brazil
+Bitso,Crypto,80,26-05-2022,Mexico
+Foodpanda,Food,80,26-05-2022,Romania
+Dazn,Consumer,50,26-05-2022,United Kingdom
+Lacework,Security,300,25-05-2022,United States
+Bolt,Finance,240,25-05-2022,United States
+PeerStreet,Finance,75,25-05-2022,United States
+Kontist,Finance,50,25-05-2022,Germany
+Nuri,Finance,45,25-05-2022,Germany
+Coterie Insurance,Finance,30,25-05-2022,United States
+Airlift,Logistics,,25-05-2022,Pakistan
+Getir,Food,,25-05-2022,Turkey
+Zapp,Food,,25-05-2022,United Kingdom
+Gorillas,Food,300,24-05-2022,Germany
+Zenius,Education,200,24-05-2022,Indonesia
+The Zebra,Finance,40,24-05-2022,United States
+Klarna,Finance,700,23-05-2022,Sweden
+PayPal,Finance,83,23-05-2022,United States
+Buenbit,Crypto,80,23-05-2022,Argentina
+BeyondMinds,Data,65,23-05-2022,Israel
+ClickUp,Other,60,23-05-2022,United States
+Airtime,Consumer,30,23-05-2022,United States
+Olist,Retail,,23-05-2022,Brazil
+MFine,Healthcare,600,21-05-2022,India
+Latch,Security,130,20-05-2022,United States
+Outside,Media,87,20-05-2022,United States
+Skillz,Consumer,70,20-05-2022,United States
+Cars24,Transportation,600,19-05-2022,India
+Vedantu,Education,424,18-05-2022,India
+Netflix,Media,150,17-05-2022,United States
+Kry,Healthcare,100,17-05-2022,Sweden
+Picsart,Consumer,90,17-05-2022,United States
+Zak,Food,100,16-05-2022,United States
+Zulily,Retail,,16-05-2022,United States
+AliExpress Russia,Retail,400,14-05-2022,Russia
+Thirty Madison,Healthcare,24,14-05-2022,United States
+CommonBond,Finance,22,13-05-2022,United States
+Subspace,Infrastructure,,13-05-2022,United States
+Zwift,Fitness,150,12-05-2022,United States
+Section4,Education,32,12-05-2022,United States
+Tripwire,Security,,12-05-2022,United States
+DataRobot,Data,70,11-05-2022,United States
+Carvana,Transportation,2500,10-05-2022,United States
+Doma,Finance,310,10-05-2022,United States
+Pollen,Travel,200,10-05-2022,United Kingdom
+Latch,Security,30,10-05-2022,United States
+Meero,Other,350,09-05-2022,France
+Vroom,Transportation,270,09-05-2022,United States
+Reef,Transportation,750,06-05-2022,United States
+divvyDOSE,Healthcare,62,06-05-2022,United States
+Vedantu,Education,200,05-05-2022,India
+Progrexion,Finance,100,05-05-2022,United States
+Mural,Product,90,05-05-2022,United States
+On Deck,Education,72,05-05-2022,United States
+SEND,Food,300,04-05-2022,Australia
+Colossus,Energy,97,04-05-2022,United States
+Cameo,Consumer,87,04-05-2022,United States
+Mainstreet,Finance,45,04-05-2022,United States
+Ideoclick,Retail,40,04-05-2022,United States
+Vise,Finance,25,04-05-2022,United States
+Bizpay,Finance,,04-05-2022,Australia
+Thrasio,Retail,,02-05-2022,United States
+Avo,Food,500,01-05-2022,Israel
+Noom,Healthcare,495,29-04-2022,United States
+Domestika,Education,150,28-04-2022,United States
+Netflix,Media,25,28-04-2022,United States
+Wahoo Fitness,Fitness,50,27-04-2022,United States
+Robinhood,Finance,340,26-04-2022,United States
+Bonsai,Retail,29,26-04-2022,Canada
+Sigfox,Other,64,25-04-2022,France
+Clyde,Marketing,22,25-04-2022,United States
+Xiaohongshu,Consumer,180,21-04-2022,China
+Facily,Retail,260,20-04-2022,Brazil
+Lemonade,Finance,52,20-04-2022,United States
+Blend,Finance,200,19-04-2022,United States
+QuintoAndar,Real Estate,160,19-04-2022,Brazil
+Loft,Real Estate,159,19-04-2022,Brazil
+Better.com,Real Estate,,19-04-2022,United States
+Automox,Infrastructure,,18-04-2022,United States
+Humble,Media,10,15-04-2022,United States
+Halcyon Health,Healthcare,,15-04-2022,United States
+Ahead,Healthcare,44,14-04-2022,United States
+Truepill,Healthcare,,14-04-2022,United States
+Rad Power Bikes,Transportation,100,12-04-2022,United States
+Meesho,Retail,150,11-04-2022,India
+Food52,Food,20,08-04-2022,United States
+Unacademy,Education,1000,07-04-2022,India
+Goodfood,Food,70,07-04-2022,Canada
+Workrise,Energy,450,05-04-2022,United States
+Fast,Finance,,05-04-2022,United States
+BitMEX,Crypto,75,04-04-2022,Seychelles
+Legible,Media,23,04-04-2022,Canada
+Lightico,Finance,20,31-03-2022,Israel
+Sea,Retail,350,30-03-2022,India
+Rasa,Data,59,30-03-2022,Germany
+Gopuff,Food,450,29-03-2022,United States
+Thinkific,Education,100,29-03-2022,Canada
+Furlenco,Retail,180,26-03-2022,India
+Grove Collaborative,Retail,,19-03-2022,United States
+Storytel,Media,100,17-03-2022,Sweden
+Curology,Healthcare,150,16-03-2022,United States
+Trell,Retail,300,15-03-2022,India
+Knock,Real Estate,115,15-03-2022,United States
+Talis Biomedical,Healthcare,,15-03-2022,United States
+Sezzle,Finance,,10-03-2022,United States
+Better.com,Real Estate,3000,08-03-2022,United States
+Adaptive Biotechnologies,Healthcare,100,08-03-2022,United States
+Hyperscience,Data,100,03-03-2022,United States
+WeDoctor,Healthcare,500,02-03-2022,China
+Wish,Retail,190,01-03-2022,United States
+iFit,Fitness,,25-02-2022,United States
+OKCredit,Finance,30,24-02-2022,India
+Lido,Education,150,21-02-2022,India
+Virgin Hyperloop,Transportation,111,21-02-2022,United States
+Trustly,Finance,120,17-02-2022,Sweden
+Liv Up,Food,100,16-02-2022,Brazil
+Homie,Real Estate,119,14-02-2022,United States
+Hopin,Other,138,10-02-2022,United States
+Daily Harvest,Food,60,10-02-2022,United States
+Peloton,Fitness,2800,08-02-2022,United States
+Defined.ai,Data,,07-02-2022,United States
+Rhino,Real Estate,57,03-02-2022,United States
+Gopuff,Food,100,26-01-2022,United States
+Glossier,Consumer,80,26-01-2022,United States
+Root Insurance,Finance,330,20-01-2022,United States
+Protonn,Other,,20-01-2022,India
+Spin,Transportation,,08-01-2022,United States
+Delivery Hero,Food,300,22-12-2021,Germany
+iFit,Fitness,,08-12-2021,United States
+Better.com,Real Estate,900,01-12-2021,United States
+BitTitan,Data,70,18-11-2021,United States
+Zillow,Real Estate,2000,02-11-2021,United States
+InVision,Product,22,05-10-2021,United States
+Ozy Media,Media,,01-10-2021,United States
+Zymergen,Other,120,23-09-2021,United States
+Imperfect Foods,Food,,22-09-2021,United States
+Genius,Consumer,,15-09-2021,United States
+Treehouse,Education,41,14-09-2021,United States
+Casper,Retail,,14-09-2021,United States
+Tanium,Security,30,30-08-2021,United States
+Flockjay,Education,37,24-08-2021,United States
+Bytedance,Consumer,1800,05-08-2021,China
+Pagarbook,HR,80,26-07-2021,India
+Katerra,Construction,2434,01-06-2021,United States
+SumUp,Finance,,05-05-2021,United Kingdom
+Lambda School,Education,65,29-04-2021,United States
+Madefire,Media,,29-04-2021,United States
+Patreon,Media,36,26-04-2021,United States
+New Relic,Infrastructure,160,06-04-2021,United States
+Medium,Media,,24-03-2021,United States
+HuffPo,Media,47,09-03-2021,United States
+Subspace,Infrastructure,,03-03-2021,United States
+Clumio,Data,,01-03-2021,United States
+DJI,Consumer,,24-02-2021,United States
+Ninjacart,Food,200,23-02-2021,India
+Bounce,Transportation,200,22-02-2021,India
+ThredUp,Retail,243,09-02-2021,United States
+Indigo,Other,80,09-02-2021,United States
+Limelight,Recruiting,13,04-02-2021,United States
+Quandoo,Food,87,03-02-2021,Germany
+Hubba,Retail,45,01-02-2021,Canada
+Bytedance,Consumer,1800,27-01-2021,India
+Privitar,Data,20,27-01-2021,United Kingdom
+Shutterfly,Retail,800,25-01-2021,United States
+Postmates,Food,180,23-01-2021,United States
+Instacart,Food,1877,21-01-2021,United States
+Pocketmath,Marketing,21,20-01-2021,Singapore
+Dropbox,Other,315,13-01-2021,United States
+Aura Financial,Finance,,11-01-2021,United States
+Simple,Finance,,07-01-2021,United States
+WhiteHat Jr,Education,1800,06-01-2021,India
+Pulse Secure,Security,78,23-12-2020,United States
+Breather,Real Estate,120,16-12-2020,Canada
+Actifio,Data,54,16-12-2020,United States
+OYO,Travel,600,08-12-2020,India
+Zinier,HR,,25-11-2020,United States
+Aya,Finance,5,19-11-2020,United States
+Domio,Real Estate,,18-11-2020,United States
+Bridge Connector,Healthcare,154,17-11-2020,United States
+Tidepool,Healthcare,18,17-11-2020,United States
+Igenous,Data,,17-11-2020,United States
+Scoop,Transportation,,17-11-2020,United States
+Worksmith,Retail,30,09-11-2020,United States
+Rubica,Security,,05-11-2020,United States
+Bossa Nova,Retail,,02-11-2020,United States
+LivePerson,Support,30,01-11-2020,United States
+Remedy,Healthcare,82,29-10-2020,United States
+Knotel,Real Estate,20,29-10-2020,United States
+Cheetah,Food,,25-10-2020,United States
+CodeCombat,Education,8,23-10-2020,United States
+Quibi,Media,,21-10-2020,United States
+Zomato,Food,,20-10-2020,Indonesia
+GetYourGuide,Travel,90,14-10-2020,Germany
+OLX India,Marketing,250,10-10-2020,India
+Chef,Infrastructure,,08-10-2020,United States
+Alto Pharmacy,Healthcare,47,29-09-2020,United States
+TheWrap,Media,,29-09-2020,United States
+HumanForest,Transportation,,25-09-2020,United Kingdom
+WeWork ,Real Estate,,23-09-2020,China
+Air,Marketing,,16-09-2020,United States
+NS8,Data,240,11-09-2020,United States
+Bleacher Report,Media,20,11-09-2020,United Kingdom
+HubHaus,Real Estate,,11-09-2020,United States
+Waze,Transportation,30,09-09-2020,United States
+Ouster,Transportation,,08-09-2020,United States
+Swing Education,Education,,05-09-2020,United States
+Akerna,Logistics,,02-09-2020,United States
+Awok,Retail,,02-09-2020,United Arab Emirates
+Big Fish Games,Media,250,01-09-2020,United States
+GoBear,Finance,22,01-09-2020,Singapore
+MakeMyTrip,Travel,350,31-08-2020,India
+Salesforce,Sales,1000,26-08-2020,United States
+kununu,Recruiting,,26-08-2020,United States
+Superloop,Infrastructure,30,24-08-2020,Australia
+Spaces,Media,,24-08-2020,United States
+StreamSets,Data,,20-08-2020,United States
+Docly,Healthcare,8,19-08-2020,United Kingdom
+Mapify,Travel,,19-08-2020,Germany
+Lumina Networks,Infrastructure,,18-08-2020,United States
+DJI,Consumer,,17-08-2020,China
+Shopify,Retail,30,14-08-2020,Canada
+InVision,Product,,14-08-2020,United States
+HopSkipDrive,Transportation,,12-08-2020,United States
+Mozilla,Consumer,250,11-08-2020,United States
+Eatsy,Food,20,08-08-2020,Singapore
+Glossier,Retail,150,07-08-2020,United States
+The Appraisal Lane,Transportation,,07-08-2020,Uruguay
+Thriver,Food,75,06-08-2020,Canada
+Vesta,Sales,56,05-08-2020,United States
+Booking.com,Travel,4375,30-07-2020,Netherlands
+Buy.com / Rakuten,Retail,87,30-07-2020,United States
+tZero,Finance,,30-07-2020,United States
+Pared,Food,,29-07-2020,United States
+Procore,Construction,180,28-07-2020,United States
+Swiggy,Food,350,27-07-2020,India
+Zeitgold,Finance,75,27-07-2020,Germany
+Perkbox,HR,,27-07-2020,United Kingdom
+Checkr,HR,64,23-07-2020,United States
+Sorabel,Retail,,23-07-2020,Indonesia
+LinkedIn,Recruiting,960,21-07-2020,United States
+Lighter Capital,Finance,22,20-07-2020,United States
+Curefit,Fitness,120,17-07-2020,India
+Snaptravel,Travel,,16-07-2020,Canada
+Optimizely,Marketing,60,15-07-2020,United States
+Skyscanner,Travel,300,14-07-2020,United Kingdom
+Vox Media,Media,,14-07-2020,United States
+Yelp,Consumer,63,13-07-2020,United States
+Bizongo,Logistics,140,10-07-2020,India
+Zilingo,Retail,100,09-07-2020,Singapore
+PaySense,Finance,40,09-07-2020,India
+Funding Circle,Finance,85,08-07-2020,United States
+OnDeck,Finance,,08-07-2020,United States
+The Wing,Real Estate,56,01-07-2020,United States
+Sharethrough,Marketing,18,01-07-2020,United States
+Kongregate,Media,12,01-07-2020,United States
+Havenly,Consumer,5,01-07-2020,United States
+G2,Marketing,17,30-06-2020,United States
+Hired,Recruiting,,30-06-2020,United States
+Katerra,Construction,400,29-06-2020,United States
+Bounce,Transportation,130,29-06-2020,India
+Argo AI,Transportation,100,29-06-2020,Germany
+Bossa Nova,Retail,61,29-06-2020,United States
+New Relic,Infrastructure,20,29-06-2020,United States
+Engine eCommerce,Retail,,28-06-2020,United States
+Byton,Transportation,,27-06-2020,United States
+Sprinklr,Support,,25-06-2020,United States
+GoDaddy,Marketing,451,24-06-2020,United States
+Sonos,Consumer,174,24-06-2020,United States
+OYO,Travel,,24-06-2020,United States
+Gojek,Transportation,430,23-06-2020,Indonesia
+ScaleFactor,Finance,90,23-06-2020,United States
+Dark,Product,6,23-06-2020,United States
+Intuit,Finance,715,22-06-2020,United States
+WeWork,Real Estate,200,19-06-2020,United Kingdom
+Atlas Obscura ,Media,15,18-06-2020,United States
+Navi,Finance,40,17-06-2020,India
+PaisaBazaar,Finance,1500,16-06-2020,India
+Grab,Transportation,360,16-06-2020,Singapore
+Splunk,Data,70,16-06-2020,United States
+Redox,Healthcare,44,16-06-2020,United States
+Conga,Data,,15-06-2020,United States
+Stockwell AI,Retail,,15-06-2020,United States
+Uber,Transportation,225,12-06-2020,Netherlands
+SynapseFI,Finance,63,12-06-2020,United States
+ScaleFocus,Infrastructure,120,11-06-2020,Bulgaria
+Branch,Retail,3,11-06-2020,United States
+Her Campus Media,Media,10,10-06-2020,United States
+Integrate.ai,Support,26,09-06-2020,Canada
+The Athletic,Media,46,05-06-2020,United States
+Ethos Life,Finance,18,05-06-2020,United States
+Lastline,Security,50,04-06-2020,United States
+Builder,Product,39,04-06-2020,United States
+Outdoorsy,Transportation,,04-06-2020,United States
+Monzo,Finance,120,03-06-2020,United Kingdom
+Kitty Hawk,Aerospace,70,03-06-2020,United States
+SpotHero,Transportation,40,03-06-2020,United States
+Credit Sesame,Finance,22,03-06-2020,United States
+Circ,Transportation,100,02-06-2020,Germany
+Rivian,Transportation,40,02-06-2020,United States
+Fundbox,Finance,14,02-06-2020,United States
+Descartes Labs,Data,12,02-06-2020,United States
+MakerBot,Consumer,12,02-06-2020,United States
+Stitch Fix,Retail,1400,01-06-2020,United States
+MakeMyTrip,Travel,350,01-06-2020,India
+CrowdStreet,Real Estate,24,01-06-2020,United States
+Brex,Finance,62,29-05-2020,United States
+Loftium,Real Estate,32,29-05-2020,United States
+BookMyShow,Consumer,270,28-05-2020,India
+TrueCar,Transportation,219,28-05-2020,United States
+StubHub,Consumer,200,28-05-2020,United States
+Culture Amp,HR,36,28-05-2020,Australia
+The Sill,Retail,20,28-05-2020,United States
+Instructure,Education,150,27-05-2020,United States
+Ebanx,Finance,62,27-05-2020,Brazil
+Uber,Transportation,600,26-05-2020,India
+Bluprint,Education,137,26-05-2020,United States
+Acorns,Finance,50,26-05-2020,United States
+CarDekho,Transportation,200,25-05-2020,India
+Teamwork,Other,21,22-05-2020,Ireland
+Cvent,Marketing,400,21-05-2020,United States
+PickYourTrail,Travel,70,21-05-2020,India
+Glitch,Product,18,21-05-2020,United States
+Kapten / Free Now,Transportation,,21-05-2020,France
+Ola,Transportation,1400,20-05-2020,India
+Samsara,Logistics,300,20-05-2020,United States
+Stay Alfred,Travel,221,20-05-2020,United States
+SoFi,Finance,112,20-05-2020,United States
+ShareChat,Marketing,101,20-05-2020,India
+Intercom,Support,39,20-05-2020,United States
+Livspace,Retail,450,19-05-2020,India
+Pollen,Travel,69,19-05-2020,United Kingdom
+Dotscience,Product,10,19-05-2020,United Kingdom
+Divvy,Finance,,19-05-2020,United States
+Uber,Transportation,3000,18-05-2020,United States
+Agoda,Travel,1500,18-05-2020,Singapore
+Swiggy,Food,1100,18-05-2020,India
+WeWork,Real Estate,100,18-05-2020,India
+Rubrik,Infrastructure,57,18-05-2020,United States
+Intapp,Legal,45,18-05-2020,United States
+Checkmarx,Security,,18-05-2020,Israel
+Datera,Infrastructure,,18-05-2020,United States
+Magicbricks,Real Estate,250,17-05-2020,India
+Zomato,Food,520,15-05-2020,India
+Lendingkart,Finance,500,15-05-2020,India
+Lattice,HR,16,15-05-2020,United States
+Masse,Retail,,15-05-2020,United States
+Cruise,Transportation,150,14-05-2020,United States
+Quartz,Media,80,14-05-2020,United States
+Integral Ad Science,Marketing,70,14-05-2020,United States
+Ridecell,Transportation,35,14-05-2020,United States
+Veem,Finance,30,14-05-2020,United States
+Sift,Security,,14-05-2020,United States
+TicketSwap,Consumer,,14-05-2020,Netherlands
+Workfront,Marketing,,14-05-2020,United States
+Deliv,Retail,669,13-05-2020,United States
+Mercos,Sales,51,13-05-2020,Brazil
+Kickstarter,Finance,25,13-05-2020,United States
+Intersect,Product,19,13-05-2020,Canada
+Mode Analytics,Data,17,13-05-2020,United States
+BetterCloud,Security,,13-05-2020,United States
+WeFit,Fitness,,13-05-2020,Vietnam
+Zymergen ,Other,,13-05-2020,United States
+Stone,Finance,1300,12-05-2020,Brazil
+Zeus Living,Real Estate,73,12-05-2020,United States
+Mixpanel,Data,65,12-05-2020,United States
+Hireology,Recruiting,36,12-05-2020,United States
+Top Hat,Education,16,12-05-2020,Canada
+Datto,Infrastructure,,12-05-2020,United States
+Petal,Finance,,12-05-2020,United States
+Revolut,Finance,60,11-05-2020,United Kingdom
+Cadre,Real Estate,28,11-05-2020,United States
+N26,Finance,9,08-05-2020,United States
+Jump,Transportation,500,07-05-2020,United States
+Glassdoor,Recruiting,300,07-05-2020,United States
+Numbrs,Finance,62,07-05-2020,Switzerland
+Flywire,Finance,60,07-05-2020,United States
+SalesLoft,Sales,55,07-05-2020,United States
+Tally,Finance,28,07-05-2020,United States
+Airy Rooms,Travel,,07-05-2020,Indonesia
+Uber,Transportation,3700,06-05-2020,United States
+Validity,Data,130,06-05-2020,United States
+Flatiron School,Education,100,06-05-2020,United States
+Rubicon Project,Marketing,50,06-05-2020,United States
+Segment,Data,50,06-05-2020,United States
+OPay,Finance,,06-05-2020,Nigeria
+ThoughtSpot,Data,,06-05-2020,United States
+Airbnb,Travel,1900,05-05-2020,United States
+Juul,Consumer,900,05-05-2020,United States
+Andela,Recruiting,135,05-05-2020,United States
+Stack Overflow,Recruiting,40,05-05-2020,United States
+Pipedrive,Sales,31,05-05-2020,Estonia
+Workable,Recruiting,25,05-05-2020,United States
+Cloudera,Infrastructure,,05-05-2020,United States
+Handshake,Recruiting,,05-05-2020,United States
+League,Healthcare,,05-05-2020,Canada
+Curefit,Fitness,800,04-05-2020,India
+Careem,Transportation,536,04-05-2020,United Arab Emirates
+Oriente,Finance,400,04-05-2020,Hong Kong
+Veriff,Security,63,04-05-2020,Estonia
+Element AI,Other,62,04-05-2020,Canada
+Deputy,HR,60,04-05-2020,Australia
+Loopio,Sales,11,04-05-2020,Canada
+Castlight Health,Healthcare,,04-05-2020,United States
+Trivago,Travel,,04-05-2020,Germany
+Trax,Retail,120,03-05-2020,Israel
+LiveTiles,Other,50,03-05-2020,United States
+OYO,Travel,150,01-05-2020,United Kingdom
+Namely,HR,110,01-05-2020,United States
+Culture Trip,Media,95,01-05-2020,United Kingdom
+Sandbox VR,Consumer,80,01-05-2020,United States
+Virtudent,Healthcare,70,01-05-2020,United States
+Monese,Finance,35,01-05-2020,Portugal
+TheSkimm,Media,26,01-05-2020,United States
+Automatic,Transportation,,01-05-2020,United States
+Flynote,Travel,,01-05-2020,India
+Bullhorn,Sales,100,30-04-2020,United States
+Care.com,Consumer,81,30-04-2020,United States
+AirMap,Aerospace,,30-04-2020,United States
+Cohesity,Data,,30-04-2020,United States
+Fandom,Media,,30-04-2020,United States
+PicoBrew,Food,,30-04-2020,United States
+Lyft,Transportation,982,29-04-2020,United States
+WeWork,Real Estate,300,29-04-2020,United States
+Kayak / OpenTable,Travel,160,29-04-2020,United States
+Kitopi,Food,124,29-04-2020,United States
+Lime,Transportation,80,29-04-2020,United States
+Transfix,Logistics,24,29-04-2020,United States
+Yoco,Finance,,29-04-2020,South Africa
+TripAdvisor,Travel,900,28-04-2020,United States
+Renmoney,Finance,391,28-04-2020,Nigeria
+Deliveroo,Food,367,28-04-2020,United Kingdom
+App Annie,Data,80,28-04-2020,United States
+OpenX,Marketing,35,28-04-2020,United States
+PayJoy,Finance,27,28-04-2020,United States
+Shipsi,Retail,20,28-04-2020,United States
+Desktop Metal,Other,,28-04-2020,United States
+Migo,Finance,,28-04-2020,United States
+Automation Anywhere,Other,260,27-04-2020,United States
+JetClosing,Real Estate,20,27-04-2020,United States
+Qwick,Recruiting,,27-04-2020,United States
+OYO,Travel,500,25-04-2020,Brazil
+Stoqo,Food,250,25-04-2020,Indonesia
+Submittable,Other,30,25-04-2020,United States
+Divergent 3D,Transportation,57,24-04-2020,United States
+Ada Support,Support,36,24-04-2020,Canada
+UPshow,Marketing,19,24-04-2020,United States
+Lighter Capital,Finance,18,24-04-2020,United States
+Horizn Studios,Travel,15,24-04-2020,Germany
+Welkin Health,Healthcare,10,24-04-2020,United States
+Jiobit,Consumer,6,24-04-2020,United States
+TutorMundi,Education,4,24-04-2020,Brazil
+Cheddar,Media,,24-04-2020,United States
+GoCardless,Finance,,24-04-2020,United Kingdom
+StockX,Retail,100,23-04-2020,United States
+Zenefits,HR,87,23-04-2020,United States
+Sisense,Data,80,23-04-2020,United States
+Oscar Health,Healthcare,70,23-04-2020,United States
+Simon Data,Marketing,6,23-04-2020,United States
+Convoy,Logistics,,23-04-2020,United States
+PowerReviews,Retail,,23-04-2020,United States
+Singular,Marketing,,23-04-2020,United States
+Magic Leap,Consumer,1000,22-04-2020,United States
+When I Work,HR,55,22-04-2020,United States
+Ike,Transportation,10,22-04-2020,United States
+Airy Rooms,Travel,,22-04-2020,Indonesia
+Clearbit,Data,,22-04-2020,United States
+ExtraHop,Security,,22-04-2020,United States
+Nearmap,Construction,,22-04-2020,Australia
+Swiggy,Food,800,21-04-2020,India
+Paytm,Finance,500,21-04-2020,India
+Lending Club,Finance,460,21-04-2020,United States
+Houzz,Consumer,155,21-04-2020,United States
+Casper,Retail,78,21-04-2020,United States
+RealSelf,Healthcare,40,21-04-2020,United States
+Freshbooks,Finance,38,21-04-2020,Canada
+Patreon,Media,30,21-04-2020,United States
+Lambda School,Education,19,21-04-2020,United States
+Politico / Protocol,Media,13,21-04-2020,United States
+Bringg,Logistics,10,21-04-2020,Israel
+Klook,Travel,300,20-04-2020,Hong Kong
+ConsenSys,Crypto,91,20-04-2020,United States
+GumGum,Marketing,90,20-04-2020,United States
+Kueski,Finance,90,20-04-2020,Mexico
+Movidesk,Support,33,20-04-2020,Brazil
+Zum,Transportation,28,20-04-2020,United States
+Komodo Health,Healthcare,23,20-04-2020,United States
+Forward,Healthcare,10,20-04-2020,United States
+Hipcamp,Travel,,20-04-2020,United States
+Motif Investing,Finance,,18-04-2020,United States
+BlackBuck,Logistics,200,17-04-2020,India
+ContaAzul,Education,140,17-04-2020,Brazil
+Greenhouse,Recruiting,120,17-04-2020,United States
+QuintoAndar,Real Estate,88,17-04-2020,Brazil
+Loft,Real Estate,47,17-04-2020,Brazil
+Zilingo,Retail,44,17-04-2020,Singapore
+Labster,Education,40,17-04-2020,Denmark
+Sweetgreen,Food,35,17-04-2020,United States
+People.ai,Marketing,30,17-04-2020,United States
+Tor,Security,13,17-04-2020,United States
+BitGo,Crypto,,17-04-2020,United States
+Dispatch,Other,,17-04-2020,United States
+Food52,Food,,17-04-2020,United States
+Influitive,Marketing,,17-04-2020,Canada
+CarGurus,Transportation,130,16-04-2020,United States
+Funding Societies,Finance,65,16-04-2020,Singapore
+CleverTap,Marketing,60,16-04-2020,India
+CrowdRiff,Marketing,,16-04-2020,Canada
+FullStory,Marketing,,16-04-2020,United States
+Grailed,Retail,,16-04-2020,United States
+LumenAd,Marketing,,16-04-2020,United States
+Purse,Crypto,,16-04-2020,United States
+SquadVoice,Real Estate,,16-04-2020,United States
+Opendoor,Real Estate,600,15-04-2020,United States
+GoPro,Consumer,200,15-04-2020,United States
+Shop101,Retail,200,15-04-2020,India
+Zume,Food,200,15-04-2020,United States
+Carta,Finance,161,15-04-2020,United States
+Akulaku,Finance,100,15-04-2020,Indonesia
+Parsable,HR,40,15-04-2020,United States
+Kodiak Robotics,Transportation,15,15-04-2020,United States
+Tulip Retail,Retail,14,15-04-2020,Canada
+Trove Recommerce,Retail,13,15-04-2020,United States
+Dude Solutions,Other,,15-04-2020,United States
+SweetEscape,Consumer,,15-04-2020,Indonesia
+View,Energy,,15-04-2020,United States
+The RealReal,Retail,235,14-04-2020,United States
+TouchBistro,Food,131,14-04-2020,Canada
+Envoy,HR,58,14-04-2020,United States
+VSCO,Consumer,45,14-04-2020,United States
+Skillz,Consumer,21,14-04-2020,United States
+DataStax,Data,15,14-04-2020,United States
+Xerpa,HR,10,14-04-2020,Brazil
+Aura Financial,Finance,,14-04-2020,United States
+RedDoorz,Travel,,14-04-2020,Singapore
+Groupon,Retail,2800,13-04-2020,United States
+Zoox,Transportation,100,13-04-2020,United States
+Neon,Finance,70,13-04-2020,Brazil
+EasyPost,Logistics,50,13-04-2020,United States
+Clearbanc,Finance,17,13-04-2020,Canada
+Meow Wolf,Media,201,10-04-2020,United States
+Frontdesk,Travel,35,10-04-2020,United States
+BeeTech,Finance,30,10-04-2020,Brazil
+Built In,Recruiting,28,10-04-2020,United States
+NuoDB,Data,20,10-04-2020,United States
+Rhumbix,Construction,16,10-04-2020,United States
+Atsu,Infrastructure,6,10-04-2020,United States
+Geekwire,Media,5,10-04-2020,United States
+FloQast,Finance,,10-04-2020,United States
+Yelp,Consumer,1000,09-04-2020,United States
+Monzo,Finance,165,09-04-2020,United States
+OneTrust,Legal,150,09-04-2020,United States
+Omie,Finance,136,09-04-2020,Brazil
+Domo,Data,90,09-04-2020,United States
+Matterport,Data,90,09-04-2020,United States
+Clinc,Support,40,09-04-2020,United States
+Mejuri,Retail,36,09-04-2020,Canada
+Code42,Data,25,09-04-2020,United States
+Lighthouse Labs,Education,14,09-04-2020,Canada
+LoopMe,Marketing,8,09-04-2020,United Kingdom
+CipherTrace,Crypto,,09-04-2020,United States
+Elliptic,Crypto,,09-04-2020,United Kingdom
+Zest AI,Finance,,09-04-2020,United States
+Eventbrite,Consumer,500,08-04-2020,United States
+Meesho,Retail,200,08-04-2020,India
+Scoop,Transportation,92,08-04-2020,United States
+Unison,Finance,89,08-04-2020,United States
+Lever,Recruiting,86,08-04-2020,United States
+Unbabel,Support,80,08-04-2020,Portugal
+Button,Marketing,48,08-04-2020,United States
+Eden / Managed By Q,Real Estate,40,08-04-2020,United States
+Quantcast,Marketing,30,08-04-2020,United States
+BVAccel,Marketing,25,08-04-2020,United States
+VideoAmp,Marketing,21,08-04-2020,United States
+Kenoby,Recruiting,18,08-04-2020,Brazil
+Connected,Product,17,08-04-2020,Canada
+GetNinjas,Consumer,11,08-04-2020,Brazil
+Spyce,Food,4,08-04-2020,United States
+Creditas,Finance,,08-04-2020,Brazil
+Lytics,Marketing,,08-04-2020,United States
+RedDoorz,Travel,,08-04-2020,Singapore
+Slice Labs,Finance,,08-04-2020,United States
+TechAdvance,Finance,,08-04-2020,Nigeria
+Zola,Retail,,08-04-2020,United States
+Toast,Food,1300,07-04-2020,United States
+ezCater,Food,400,07-04-2020,United States
+Sage Therapeutics,Healthcare,340,07-04-2020,United States
+Redfin,Real Estate,236,07-04-2020,United States
+Branch Metrics,Marketing,100,07-04-2020,United States
+Newfront Insurance,Finance,94,07-04-2020,United States
+Ibotta,Retail,87,07-04-2020,United States
+Virta Health,Healthcare,65,07-04-2020,United States
+Away,Retail,60,07-04-2020,United States
+MediaMath,Marketing,53,07-04-2020,United States
+Group Nine Media,Media,50,07-04-2020,United States
+Payfactors,HR,46,07-04-2020,United States
+Nav,Finance,30,07-04-2020,United States
+AskNicely,Support,,07-04-2020,United States
+RainFocus,Marketing,,07-04-2020,United States
+Metromile,Finance,100,06-04-2020,United States
+Rock Content,Marketing,100,06-04-2020,Brazil
+BounceX,Marketing,77,06-04-2020,United States
+C6 Bank,Finance,60,06-04-2020,Brazil
+Wordstream,Marketing,26,06-04-2020,United States
+Cogito,Support,24,06-04-2020,United States
+BusBud,Transportation,23,06-04-2020,Canada
+Borrowell,Finance,15,06-04-2020,Canada
+PerkSpot,HR,10,06-04-2020,United States
+Bitfarms,Crypto,,06-04-2020,Canada
+Hopper,Travel,,06-04-2020,United States
+Mapbox,Data,,06-04-2020,United States
+Astra,Aerospace,40,05-04-2020,United States
+Iflix,Consumer,50,04-04-2020,Malaysia
+Gympass,Fitness,467,03-04-2020,Brazil
+Sojern,Marketing,300,03-04-2020,United States
+MaxMilhas,Travel,167,03-04-2020,Brazil
+Minted,Retail,147,03-04-2020,United States
+Velodyne Lidar,Transportation,140,03-04-2020,United States
+Zoox,Transportation,120,03-04-2020,United States
+Traveloka,Travel,100,03-04-2020,Indonesia
+Arrive Logistics,Logistics,75,03-04-2020,United States
+Salsify,Retail,60,03-04-2020,United States
+Jetty,Finance,35,03-04-2020,United States
+D2iQ,Infrastructure,34,03-04-2020,United States
+Bustle Digital Group,Media,24,03-04-2020,United States
+Bustle Digital Group,Media,19,03-04-2020,United States
+Opencare,Healthcare,18,03-04-2020,Canada
+Anagram,Healthcare,17,03-04-2020,United States
+G/O Media Group,Media,14,03-04-2020,United States
+DSCO,Retail,12,03-04-2020,United States
+Tripbam,Travel,10,03-04-2020,United States
+Avantage Entertainment,Media,5,03-04-2020,United States
+Alegion,Data,,03-04-2020,United States
+AllyO,HR,,03-04-2020,United States
+Mews,Travel,,03-04-2020,Czech Republic
+PeopleGrove,HR,,03-04-2020,United States
+The Muse,Recruiting,,03-04-2020,United States
+The Wing,Real Estate,,03-04-2020,United States
+MindBody,Fitness,700,02-04-2020,United States
+Katerra,Construction,240,02-04-2020,United States
+Ritual,Food,196,02-04-2020,Canada
+ClassPass,Fitness,154,02-04-2020,United States
+eGym,Fitness,100,02-04-2020,Germany
+Voi,Transportation,100,02-04-2020,Sweden
+Industrious,Real Estate,90,02-04-2020,United States
+1stdibs,Retail,70,02-04-2020,United States
+ThirdLove,Retail,65,02-04-2020,United States
+Latch,Security,60,02-04-2020,United States
+The Predictive Index,HR,59,02-04-2020,United States
+Shuttl,Transportation,40,02-04-2020,India
+Jobcase,Recruiting,39,02-04-2020,United States
+Copper,Marketing,35,02-04-2020,United States
+Dynamic Signal,HR,35,02-04-2020,United States
+FiscalNote,Media,30,02-04-2020,United States
+Sauce Labs,Infrastructure,30,02-04-2020,United States
+Humu,HR,26,02-04-2020,United States
+TripleLift,Marketing,23,02-04-2020,United States
+Coding Dojo,Education,7,02-04-2020,United States
+Instamojo,Finance,6,02-04-2020,India
+Synergysuite,Food,5,02-04-2020,United States
+Atlanta Tech Village,Real Estate,,02-04-2020,United States
+Capillary,Retail,,02-04-2020,India
+Modsy,Retail,,02-04-2020,United States
+The Modist,Retail,,02-04-2020,United Arab Emirates
+Wonder,Other,,02-04-2020,United States
+Booksy,Consumer,200,01-04-2020,United States
+Flymya,Travel,200,01-04-2020,Myanmar
+PatientPop,Healthcare,100,01-04-2020,United States
+Showpad,Marketing,52,01-04-2020,United States
+Highsnobiety,Media,51,01-04-2020,Germany
+Earnin,Finance,50,01-04-2020,United States
+Wonolo,Recruiting,46,01-04-2020,United States
+Acko,Finance,45,01-04-2020,India
+Moovel,Transportation,28,01-04-2020,United States
+Aqua Security,Security,24,01-04-2020,Israel
+Crayon,Marketing,20,01-04-2020,United States
+Pana,Travel,18,01-04-2020,United States
+Sensibill,Finance,17,01-04-2020,Canada
+Usermind,Marketing,15,01-04-2020,United States
+Incredible Health,Healthcare,9,01-04-2020,United States
+Currency,Finance,,01-04-2020,United States
+GOAT Group,Retail,,01-04-2020,United States
+Le Tote,Retail,,01-04-2020,United States
+Levelset,Construction,,01-04-2020,United States
+Pebblepost,Marketing,,01-04-2020,United States
+WhyHotel,Travel,,01-04-2020,United States
+KeepTruckin,Logistics,349,31-03-2020,United States
+AdRoll,Marketing,210,31-03-2020,United States
+Rover,Consumer,194,31-03-2020,United States
+Turo,Transportation,108,31-03-2020,United States
+uShip,Logistics,65,31-03-2020,United States
+SkySlope,Real Estate,50,31-03-2020,United States
+Siteimprove,Marketing,40,31-03-2020,United States
+AngelList,Recruiting,20,31-03-2020,United States
+Zenoti,Fitness,17,31-03-2020,United States
+DialSource,Marketing,5,31-03-2020,United States
+Adara,Travel,,31-03-2020,United States
+Claravine,Marketing,,31-03-2020,United States
+Domio,Travel,,31-03-2020,United States
+Kazoo,HR,,31-03-2020,United States
+Snap Finance,Finance,,31-03-2020,United States
+Zerto,Infrastructure,,31-03-2020,United States
+Thumbtack,Consumer,250,30-03-2020,United States
+RigUp,Energy,120,30-03-2020,United States
+FabHotels,Travel,80,30-03-2020,India
+Hibob,HR,70,30-03-2020,Israel
+PeerStreet,Finance,51,30-03-2020,United States
+Maven,Media,31,30-03-2020,United States
+Blume Global,Logistics,30,30-03-2020,United States
+Catalant,Other,30,30-03-2020,United States
+Starship Technologies,Transportation,30,30-03-2020,Estonia
+Loftsmart,Real Estate,25,30-03-2020,United States
+Caliva,Retail,20,30-03-2020,United States
+Iris Nova,Food,9,30-03-2020,United States
+Cuyana,Retail,,30-03-2020,United States
+ZipRecruiter,Recruiting,400,29-03-2020,United States
+Amplero,Marketing,17,29-03-2020,United States
+Polarr,Consumer,10,29-03-2020,United States
+TravelTriangle,Travel,250,28-03-2020,India
+WeWork,Real Estate,250,28-03-2020,United States
+Rent the Runway,Retail,,28-03-2020,United States
+OneWeb,Aerospace,451,27-03-2020,United Kingdom
+Bird,Transportation,406,27-03-2020,United States
+HOOQ,Consumer,250,27-03-2020,Singapore
+Everlane,Retail,227,27-03-2020,United States
+DataRobot,Data,200,27-03-2020,United States
+Restaurant365,Food,175,27-03-2020,United States
+Blueground,Real Estate,130,27-03-2020,United States
+Knotel,Real Estate,127,27-03-2020,United States
+Getaround,Transportation,100,27-03-2020,United States
+Zipcar,Transportation,100,27-03-2020,United States
+Mogo,Finance,78,27-03-2020,Canada
+DISCO,Legal,75,27-03-2020,United States
+Raken,Construction,60,27-03-2020,United States
+Bench,Finance,47,27-03-2020,Canada
+Loft,Real Estate,47,27-03-2020,Brazil
+Oh My Green,Food,40,27-03-2020,United States
+Bevi,Food,30,27-03-2020,United States
+Textio,Recruiting,30,27-03-2020,United States
+Opal,Marketing,20,27-03-2020,United States
+ThirdLove,Retail,10,27-03-2020,United States
+Bcredi,Finance,,27-03-2020,Brazil
+Make School,Education,,27-03-2020,United States
+Pivot3,Infrastructure,,27-03-2020,United States
+B8ta,Retail,250,26-03-2020,United States
+Fareportal,Travel,200,26-03-2020,India
+Puppet,Infrastructure,50,26-03-2020,United States
+Ecobee,Energy,47,26-03-2020,Canada
+Passport,Transportation,44,26-03-2020,United States
+Peerspace,Real Estate,41,26-03-2020,United States
+GoSpotCheck,Retail,23,26-03-2020,United States
+Consider.co,Other,13,26-03-2020,United States
+Nativo,Marketing,,26-03-2020,United States
+TripActions,Travel,300,25-03-2020,United States
+Lyric,Real Estate,100,25-03-2020,United States
+Rangle,Product,78,25-03-2020,Canada
+O'Reilly Media,Media,75,25-03-2020,United States
+WanderJaunt,Travel,56,25-03-2020,United States
+OutboundEngine,Marketing,52,25-03-2020,United States
+Wonderschool,Education,50,25-03-2020,United States
+Overtime,Media,30,25-03-2020,United States
+Jama,Product,12,25-03-2020,United States
+Element Analytics,Data,10,25-03-2020,United States
+Clever Real Estate,Real Estate,,25-03-2020,United States
+Clutter,Consumer,,25-03-2020,United States
+Divvy Homes,Real Estate,,25-03-2020,United States
+Universal Standard,Retail,,25-03-2020,United States
+Sonder,Travel,400,24-03-2020,United States
+Takl,Consumer,130,24-03-2020,United States
+Foodsby,Food,87,24-03-2020,United States
+Zeus Living,Real Estate,80,24-03-2020,United States
+TravelBank,Travel,20,24-03-2020,United States
+Flowr,Retail,,24-03-2020,Canada
+Peerfit,HR,,24-03-2020,United States
+SpotHero,Transportation,,24-03-2020,United States
+Compass,Real Estate,375,23-03-2020,United States
+Convene,Real Estate,150,23-03-2020,United States
+Leafly,Retail,91,23-03-2020,United States
+The Guild,Travel,38,23-03-2020,United States
+Drip,Marketing,20,23-03-2020,United States
+GrayMeta,Data,20,23-03-2020,United States
+Triplebyte,Recruiting,15,23-03-2020,United States
+Ladder Life,Finance,13,23-03-2020,United States
+Cabin,Travel,,23-03-2020,United States
+Eight Sleep,Retail,,23-03-2020,United States
+Zwift,Fitness,,23-03-2020,United States
+Flywheel Sports,Fitness,784,20-03-2020,United States
+Peek,Travel,45,20-03-2020,United States
+CTO.ai,Infrastructure,30,20-03-2020,Canada
+Yonder,Media,18,20-03-2020,United States
+Service,Travel,,20-03-2020,United States
+Vacasa,Travel,,20-03-2020,United States
+Bounce,Transportation,120,19-03-2020,India
+Ejento,Recruiting,84,19-03-2020,United States
+Remote Year,Travel,50,19-03-2020,United States
+Lola,Travel,34,19-03-2020,United States
+Anyvision,Security,,19-03-2020,Israel
+Popin,Fitness,,19-03-2020,United States
+Tuft & Needle,Retail,,19-03-2020,United States
+Flytedesk,Marketing,4,18-03-2020,United States
+Inspirato,Travel,130,16-03-2020,United States
+Help.com,Support,16,16-03-2020,United States
+Service,Travel,,16-03-2020,United States
+HopSkipDrive,Transportation,8,13-03-2020,United States
+Panda Squad,Consumer,6,13-03-2020,United States
+Tamara Mellon,Retail,20,12-03-2020,United States
+EasyPost,Logistics,75,11-03-2020,United States

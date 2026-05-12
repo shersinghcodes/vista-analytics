@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Vista Analytics Dashboard</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <div class="sidebar-brand">
+
+            <h2 class="brand-title">
+
+                Vista Analytics
+
+            </h2>
+
+        </div>
+
+        <a
+            href="{{ url_for('dashboard') }}"
+            class="active"
+        >
+
+            Dashboard
+
+        </a>
+
+        <a href="{{ url_for('layoff_analytics') }}">
+
+            Layoff Analytics
+
+        </a>
+
+        <a href="{{ url_for('job_market') }}">
+
+            Job Market Insights
+
+        </a>
+
+        <a href="{{ url_for('reports') }}">
+
+            Reports & Insights
+
+        </a>
+
+        <a
+            href="{{ url_for('logout') }}"
+            class="logout-link"
+        >
+
+            Logout
+
+        </a>
+
+    </div>
+
+    <!-- Main Content -->
+
+    <div class="main-content">
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+
+            <div>
+
+                <h1 class="mb-1">
+
+                    Vista Analytics Dashboard
+
+                </h1>
+
+                <p class="text-muted mb-0">
+
+                    Welcome, {{ user_name }}
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Search Form -->
+
+        <div class="card shadow-sm p-4 mb-4">
+
+            <form
+                method="GET"
+                action="{{ url_for('dashboard') }}"
+            >
+
+                <div class="row g-3 align-items-end">
+
+                    <!-- Company Search -->
+
+                    <div class="col-md-4">
+
+                        <div class="input-group">
+
+                            <span class="input-group-text">
+
+                                🔍
+
+                            </span>
+
+                            <input
+                                type="text"
+                                name="company"
+                                class="form-control"
+                                placeholder="Search Company"
+                            >
+
+                        </div>
+
+                    </div>
+
+                    <!-- Country Filter -->
+
+                    <div class="col-md-2">
+
+                        <select
+                            name="country"
+                            class="form-select"
+                        >
+
+                            <option value="">
+
+                                Select Country
+
+                            </option>
+
+                            {% for country in countries %}
+
+                            <option value="{{ country[0] }}">
+
+                                {{ country[0] }}
+
+                            </option>
+
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+                    <!-- Industry Filter -->
+
+                    <div class="col-md-2">
+
+                        <select
+                            name="industry"
+                            class="form-select"
+                        >
+
+                            <option value="">
+
+                                Select Industry
+
+                            </option>
+
+                            {% for industry in industries %}
+
+                            <option value="{{ industry[0] }}">
+
+                                {{ industry[0] }}
+
+                            </option>
+
+                            {% endfor %}
+
+                        </select>
+
+                    </div>
+
+                    <!-- Buttons -->
+
+                    <div class="col-md-4 d-flex gap-3 px-2">
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary flex-fill"
+                        >
+
+                            Search
+
+                        </button>
+
+                        <a
+                            href="{{ url_for('dashboard') }}"
+                            class="btn btn-secondary flex-fill text-center"
+                        >
+
+                            Reset
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </form>
+
+        </div>
+
+        <!-- Analytics Cards -->
+
+        <div class="row g-4 mt-4">
+
+            <div class="col-md-3">
+
+                <div class="analytics-card bg-blue">
+
+                    <h5>Total Layoffs</h5>
+
+                    <h2>
+
+                        {{ "{:,}".format(total_layoffs) }}
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="analytics-card bg-green">
+
+                    <h5>Companies Affected</h5>
+
+                    <h2>
+
+                        {{ "{:,}".format(total_companies) }}
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="analytics-card bg-orange">
+
+                    <h5>Total Industries</h5>
+
+                    <h2>
+
+                        {{ "{:,}".format(total_industries) }}
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="analytics-card bg-red">
+
+                    <h5>Total Countries</h5>
+
+                    <h2>
+
+                        {{ "{:,}".format(total_countries) }}
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Top Companies Table -->
+
+        <div class="chart-container w-100">
+
+            <h2 class="mb-4 text-center">
+
+                Top Companies by Layoffs
+
+            </h2>
+
+            <table class="table table-hover table-bordered text-center align-middle shadow-sm">
+
+                <thead class="table-primary">
+
+                    <tr>
+
+                        <th>Rank</th>
+
+                        <th>Company</th>
+
+                        <th>Total Layoffs</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    {% if top_companies %}
+
+                        {% for company in top_companies %}
+
+                        <tr>
+
+                            <td>
+
+                                <span class="badge bg-dark">
+
+                                    {{ loop.index }}
+
+                                </span>
+
+                            </td>
+
+                            <td class="ps-4">
+
+                                {{ company[0] }}
+
+                            </td>
+
+                            <td class="fw-bold text-danger">
+
+                                {{ "{:,}".format(company[1]) }}
+
+                            </td>
+
+                        </tr>
+
+                        {% endfor %}
+
+                    {% else %}
+
+                        <tr>
+
+                            <td
+                                colspan="3"
+                                class="text-center text-danger fw-bold"
+                            >
+
+                                No Data Found
+
+                            </td>
+
+                        </tr>
+
+                    {% endif %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Company Layoff Chart -->
+
+        <div class="chart-container mt-5">
+
+            <h2 class="text-center mb-3">
+
+                Company Layoffs Analytics
+
+            </h2>
+
+            <canvas id="layoffChart"></canvas>
+
+        </div>
+
+        <!-- Industry Chart -->
+
+        <div class="chart-container mt-5">
+
+            <h2 class="text-center mb-3">
+
+                Industry Wise Layoffs
+
+            </h2>
+
+            <div class="pie-chart-box">
+
+                <canvas
+                    id="industryChart"
+                    style="max-width: 500px;"
+                ></canvas>
+
+            </div>
+
+        </div>
+
+        <!-- Year Wise Chart -->
+
+        <div class="chart-container mt-5">
+
+            <h2 class="text-center mb-4">
+
+                Year Wise Layoff Trends
+
+            </h2>
+
+            <canvas id="yearChart"></canvas>
+
+        </div>
+
+    </div>
+
+    <!-- Chart JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+
+        // Bar Chart - Company Layoffs
+
+        const ctx =
+            document.getElementById('layoffChart');
+
+        if (ctx) {
+
+            new Chart(ctx, {
+
+                type: 'bar',
+
+                data: {
+
+                    labels: {{ companies | tojson }},
+
+                    datasets: [{
+
+                        label: 'Layoffs',
+
+                        data: {{ layoffs | tojson }},
+
+                        backgroundColor: [
+
+                            '#0d6efd',
+                            '#198754',
+                            '#fd7e14',
+                            '#dc3545',
+                            '#6f42c1',
+                            '#20c997'
+
+                        ],
+
+                        borderRadius: 10,
+
+                        borderWidth: 1
+
+                    }]
+
+                },
+
+                options: {
+
+                    responsive: true,
+
+                    maintainAspectRatio: false,
+
+                    scales: {
+
+                        y: {
+
+                            beginAtZero: true
+
+                        }
+
+                    }
+
+                }
+
+            });
+
+        }
+
+        // Pie Chart - Industry Wise Layoffs
+
+        const industryCtx =
+            document.getElementById('industryChart');
+
+        if (industryCtx) {
+
+            new Chart(industryCtx, {
+
+                type: 'pie',
+
+                data: {
+
+                    labels: {{ industry_labels | tojson }},
+
+                    datasets: [{
+
+                        data: {{ industry_layoffs | tojson }},
+
+                        backgroundColor: [
+
+                            '#0d6efd',
+                            '#198754',
+                            '#fd7e14',
+                            '#dc3545',
+                            '#6f42c1',
+                            '#20c997',
+                            '#ffc107',
+                            '#0dcaf0'
+
+                        ]
+
+                    }]
+
+                },
+
+                options: {
+
+                    responsive: true,
+
+                    maintainAspectRatio: false,
+
+                    aspectRatio: 1.5
+
+                }
+
+            });
+
+        }
+
+        // Line Chart - Year Wise Layoff Trends
+
+        const yearCtx =
+            document.getElementById('yearChart');
+
+        if (yearCtx) {
+
+            new Chart(yearCtx, {
+
+                type: 'line',
+
+                data: {
+
+                    labels: {{ year_labels | tojson }},
+
+                    datasets: [{
+
+                        label: 'Yearly Layoffs',
+
+                        data: {{ year_layoffs | tojson }},
+
+                        borderColor: '#dc3545',
+
+                        backgroundColor: '#dc3545',
+
+                        borderWidth: 3,
+
+                        tension: 0.3,
+
+                        pointRadius: 5,
+
+                        pointHoverRadius: 7,
+
+                        fill: false
+
+                    }]
+
+                },
+
+                options: {
+
+                    responsive: true
+
+                }
+
+            });
+
+        }
+
+    </script>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
+
+</body>
+
+</html>
