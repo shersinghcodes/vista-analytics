@@ -1,4 +1,4 @@
-# Vista Analytics
+# Vista Analytics — Layoff & Job Market Analytics Platform
 
 A web-based analytics dashboard built using Flask and MySQL to analyze global layoff trends, industry insights, and job market data through interactive charts and reports.
 
@@ -6,42 +6,46 @@ A web-based analytics dashboard built using Flask and MySQL to analyze global la
 
 # Features
 
-- User Authentication (Login & Signup)
-- Secure Password Hashing using bcrypt
-- Interactive Dashboard
-- Layoff Analytics Visualization
-- Industry Wise Layoff Analysis
-- Job Market Insights
-- Reports & Insights Module
-- CSV Report Download
-- Search & Filter Functionality
-- Responsive UI using Bootstrap
-- Chart Visualizations using Chart.js
-- Session Management
-- Dynamic Data Rendering with Flask & Jinja2
+* User Authentication (Login & Signup)
+* Secure Password Hashing using bcrypt
+* Interactive Dashboard
+* Layoff Analytics Visualization
+* Industry Wise Layoff Analysis
+* Job Market Insights
+* Reports & Insights Module
+* CSV Report Download
+* Search & Filter Functionality
+* Responsive UI using Bootstrap
+* Chart Visualizations using Chart.js
+* Session Management
+* Dynamic Data Rendering with Flask & Jinja2
 
 ---
 
 # Tech Stack
 
 ## Frontend
-- HTML5
-- CSS3
-- Bootstrap 5
-- JavaScript
-- Chart.js
+
+* HTML5
+* CSS3
+* Bootstrap 5
+* JavaScript
+* Chart.js
 
 ## Backend
-- Python
-- Flask
+
+* Python
+* Flask
 
 ## Database
-- MySQL
+
+* MySQL
 
 ## Additional Tools
-- bcrypt
-- python-dotenv
-- gunicorn
+
+* bcrypt
+* python-dotenv
+* gunicorn
 
 ---
 
@@ -60,6 +64,14 @@ vista-analytics/
 ├── database/
 │
 ├── services/
+│
+├── screenshots/
+│   ├── signup-page.png
+│   ├── login-page.png
+│   ├── dashboard-overview.png
+│   ├── layoff-analytics.png
+│   ├── job-market-insights.png
+│   └── reports-dashboard.png
 │
 ├── app.py
 ├── requirements.txt
@@ -145,53 +157,96 @@ python app.py
 # Modules
 
 ## Authentication Module
+
 Handles user registration, login, logout, and session management.
 
 ## Dashboard Module
+
 Displays analytics cards, charts, and key insights related to layoffs and industries.
 
 ## Layoff Analytics Module
+
 Provides detailed industry-wise and year-wise layoff analysis.
 
 ## Job Market Insights Module
+
 Displays trends and insights related to the job market and layoffs.
 
 ## Reports Module
+
 Generates reports and allows CSV data download.
 
 ---
 
 # Key Functionalities
 
-- Dynamic chart rendering
-- Industry-based analysis
-- Year-wise layoff trends
-- Secure authentication system
-- Data visualization dashboard
-- Report generation and export
+* Dynamic chart rendering
+* Industry-based analysis
+* Year-wise layoff trends
+* Secure authentication system
+* Data visualization dashboard
+* Report generation and export
 
 ---
 
 # Future Scope
 
-- AI-based predictive analytics
-- Real-time data integration
-- Advanced filtering & search
-- User role management
-- Cloud deployment
-- Machine Learning integration
+* Advanced filtering & search
+* Cloud database integration
+* Improved dashboard visualizations
+* Real-time dataset updates
+* Role-based authentication system
+* Enhanced analytics reporting
 
 ---
 
-# Screenshots
+# Project Screenshots
 
-Add project screenshots here:
+## Signup Page
 
-- Login Page
-- Signup Page
-- Dashboard
-- Layoff Analytics
-- Reports & Insights
+Displays user registration form with full name, email, and password fields.
+
+![Signup Page](screenshots/signup-page.png)
+
+---
+
+## Login Page
+
+Secure login interface with session-based authentication and bcrypt password validation.
+
+![Login Page](screenshots/login-page.png)
+
+---
+
+## Dashboard Overview
+
+Main analytics dashboard featuring KPI cards, charts, filters, and company layoff statistics.
+
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+---
+
+## Layoff Analytics
+
+Industry-wise and year-wise layoff analysis using interactive charts and visualization.
+
+![Layoff Analytics](screenshots/layoff-analytics.png)
+
+---
+
+## Job Market Insights
+
+Displays job market trends, sector-wise insights, and analytics summaries.
+
+![Job Market Insights](screenshots/job-market-insights.png)
+
+---
+
+## Reports Dashboard
+
+Reports module with CSV export functionality, analytics summaries, and reports table.
+
+![Reports Dashboard](screenshots/reports-dashboard.png)
 
 ---
 
@@ -199,8 +254,8 @@ Add project screenshots here:
 
 **Sher Singh Rao**
 
-- GitHub: https://github.com/shersinghcodes
-- LinkedIn: https://www.linkedin.com/in/sher-singh-rao-82a9b2283
+* GitHub: https://github.com/shersinghcodes
+* LinkedIn: https://www.linkedin.com/in/sher-singh-rao-82a9b2283
 
 ---
 
